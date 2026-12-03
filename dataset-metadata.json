@@ -1,0 +1,162 @@
+{
+  "title": "Folkroom Living Cultural Traditions & Vitality Dataset",
+  "subtitle": "120 source-cited world folk arts with Wikidata QIDs, UNESCO status & geo-coords",
+  "id": "folkroom/folkroom-living-cultural-traditions-v1-0",
+  "licenses": [
+    {
+      "name": "CC-BY-SA-4.0"
+    }
+  ],
+  "keywords": [
+    "history",
+    "arts and entertainment",
+    "music",
+    "anthropology",
+    "linguistics",
+    "geospatial analysis"
+  ],
+  "collaborators": [],
+  "data": [
+    {
+      "path": "folkroom-living-traditions-120.csv",
+      "description": "120 flagship living cultural traditions across 6 continents with native scripts, verified Wikidata QIDs, WGS84 coordinates, vitality assessments, UNESCO lists, instruments, and materials.",
+      "totalBytes": 87876,
+      "columns": [
+        {
+          "name": "id",
+          "type": "number",
+          "description": "1-indexed canonical record number"
+        },
+        {
+          "name": "slug",
+          "type": "string",
+          "description": "Unique URL slug on folkroom.org"
+        },
+        {
+          "name": "title",
+          "type": "string",
+          "description": "Canonical English tradition name"
+        },
+        {
+          "name": "native_name",
+          "type": "string",
+          "description": "Endonym in native script"
+        },
+        {
+          "name": "native_lang",
+          "type": "string",
+          "description": "ISO 639 language code"
+        },
+        {
+          "name": "discipline",
+          "type": "string",
+          "description": "Tradition family (dance, music, textile, craft, painting, food, oral)"
+        },
+        {
+          "name": "place",
+          "type": "string",
+          "description": "Originating city, state, or cultural region"
+        },
+        {
+          "name": "country",
+          "type": "string",
+          "description": "Primary country name"
+        },
+        {
+          "name": "country_code",
+          "type": "string",
+          "description": "ISO 3166-1 alpha-2 country code"
+        },
+        {
+          "name": "continent_region",
+          "type": "string",
+          "description": "World macro-region"
+        },
+        {
+          "name": "latitude",
+          "type": "number",
+          "description": "WGS84 latitude"
+        },
+        {
+          "name": "longitude",
+          "type": "number",
+          "description": "WGS84 longitude"
+        },
+        {
+          "name": "vitality_condition",
+          "type": "string",
+          "description": "Transmission vitality tier (thriving, stable, fading, critical)"
+        },
+        {
+          "name": "unesco_year",
+          "type": "number",
+          "description": "UNESCO ICH inscription year if listed"
+        },
+        {
+          "name": "unesco_list",
+          "type": "string",
+          "description": "UNESCO ICH list or National Inventory"
+        },
+        {
+          "name": "first_attested",
+          "type": "string",
+          "description": "Earliest historical attestation"
+        },
+        {
+          "name": "summary",
+          "type": "string",
+          "description": "Concise cited archival summary"
+        },
+        {
+          "name": "instruments",
+          "type": "string",
+          "description": "Pipe-separated acoustic instruments"
+        },
+        {
+          "name": "materials",
+          "type": "string",
+          "description": "Pipe-separated craft materials"
+        },
+        {
+          "name": "practitioners",
+          "type": "string",
+          "description": "Custodian guilds or institutions"
+        },
+        {
+          "name": "cited_sources_count",
+          "type": "number",
+          "description": "Number of primary bibliographic sources cited"
+        },
+        {
+          "name": "wikidata_qid",
+          "type": "string",
+          "description": "Verified Wikidata entity QID"
+        },
+        {
+          "name": "wikidata_url",
+          "type": "string",
+          "description": "Full Wikidata entity URL"
+        },
+        {
+          "name": "canonical_url",
+          "type": "string",
+          "description": "Full dossier URL on folkroom.org"
+        },
+        {
+          "name": "license",
+          "type": "string",
+          "description": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "path": "folkroom-living-traditions-120.jsonl",
+      "description": "JSON Lines edition for Python, DuckDB, Spark, and RAG evaluation.",
+      "totalBytes": 138468
+    },
+    {
+      "path": "croissant.json",
+      "description": "MLCommons Croissant 1.0 JSON-LD machine-actionable dataset descriptor."
+    }
+  ]
+}

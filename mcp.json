@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "folkroom": {
+      "type": "http",
+      "url": "https://folkroom.org/api/mcp",
+      "description": "Zero-auth MCP server for Folkroom — 13,440+ source-cited living cultural traditions, master artists, UNESCO ICH inscriptions, and vitality assessments (CC BY-SA 4.0)."
+    }
+  }
+}

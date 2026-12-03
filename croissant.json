@@ -1,0 +1,242 @@
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "citeAs": "cr:citeAs",
+    "column": "cr:column",
+    "conformsTo": "dct:conformsTo",
+    "cr": "http://mlcommons.org/croissant/",
+    "data": {
+      "@id": "cr:data",
+      "@type": "@json"
+    },
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "dct": "http://purl.org/dc/terms/",
+    "extract": "cr:extract",
+    "field": "cr:field",
+    "fileObject": "cr:fileObject",
+    "fileSet": "cr:fileSet",
+    "format": "cr:format",
+    "includes": "cr:includes",
+    "isLiveDataset": "cr:isLiveDataset",
+    "jsonPath": "cr:jsonPath",
+    "key": "cr:key",
+    "md5": "cr:md5",
+    "parentField": "cr:parentField",
+    "path": "cr:path",
+    "recordSet": "cr:recordSet",
+    "references": "cr:references",
+    "regex": "cr:regex",
+    "repeated": "cr:repeated",
+    "replace": "cr:replace",
+    "sc": "https://schema.org/",
+    "separator": "cr:separator",
+    "source": "cr:source",
+    "subField": "cr:subField",
+    "transform": "cr:transform"
+  },
+  "@type": "sc:Dataset",
+  "name": "Folkroom Living Cultural Traditions & Vitality Dataset",
+  "conformsTo": "http://mlcommons.org/croissant/1.0",
+  "description": "Open-access CC BY-SA 4.0 dataset of 120 flagship living cultural traditions across all 6 inhabited continents and 7 heritage disciplines, cross-linked 100% with verified Wikidata QIDs, UNESCO ICH statuses, IUCN-modeled vitality tiers, geographic coordinates, instruments, and materials.",
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "url": "https://folkroom.org/data",
+  "version": "1.1.0",
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-12-03",
+  "sameAs": [
+    "https://www.wikidata.org/wiki/Q142154447",
+    "https://doi.org/10.5281/zenodo.24751326",
+    "https://huggingface.co/datasets/folkroom/living-traditions-v1",
+    "https://www.kaggle.com/datasets/folkroom/folkroom-living-cultural-traditions-v1-0"
+  ],
+  "citeAs": "@dataset{folkroom_2026_living_traditions, author={{Folkroom Editorial & Ethnographic Collective}}, title={Folkroom Living Cultural Traditions & Vitality Dataset}, year={2026}, version={1.1.0}, publisher={Zenodo / folkroom.org}, doi={10.5281/zenodo.24751326}, url={https://folkroom.org/data}}",
+  "creator": {
+    "@type": "sc:Organization",
+    "name": "Folkroom Editorial, Design & Engineering Collective",
+    "url": "https://folkroom.org"
+  },
+  "distribution": [
+    {
+      "@type": "cr:FileObject",
+      "@id": "living-traditions-csv",
+      "name": "folkroom-living-traditions-120.csv",
+      "contentUrl": "https://folkroom.org/api/v1/export?format=csv",
+      "encodingFormat": "text/csv",
+      "sha256": "e3bb4642c574ef42d581be784bbc7fb91f3fa83aed7b92179a8ba7dffb269038"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "living-traditions-jsonl",
+      "name": "folkroom-living-traditions-120.jsonl",
+      "contentUrl": "https://folkroom.org/api/v1/export?format=jsonl",
+      "encodingFormat": "application/x-ndjson",
+      "sha256": "55f4b7d0111d880390f19dc54e086e440ffec30f08d4f0ff9e153b9ac1031863"
+    }
+  ],
+  "recordSet": [
+    {
+      "@type": "cr:RecordSet",
+      "@id": "living_traditions",
+      "name": "living_traditions",
+      "key": {
+        "@id": "living_traditions/slug"
+      },
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "living_traditions/slug",
+          "name": "slug",
+          "description": "Canonical URL slug on folkroom.org",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "living-traditions-csv"
+            },
+            "extract": {
+              "column": "slug"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "living_traditions/title",
+          "name": "title",
+          "description": "English canonical title of the living tradition",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "living-traditions-csv"
+            },
+            "extract": {
+              "column": "title"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "living_traditions/native_name",
+          "name": "native_name",
+          "description": "Endonym / native-script orthography",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "living-traditions-csv"
+            },
+            "extract": {
+              "column": "native_name"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "living_traditions/wikidata_qid",
+          "name": "wikidata_qid",
+          "description": "Verified Wikidata entity QID (100% coverage across all 120 records)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "living-traditions-csv"
+            },
+            "extract": {
+              "column": "wikidata_qid"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "living_traditions/discipline",
+          "name": "discipline",
+          "description": "Seven-family taxonomy key (dance, music, textile, craft, painting, food, oral)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "living-traditions-csv"
+            },
+            "extract": {
+              "column": "discipline"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "living_traditions/country",
+          "name": "country",
+          "description": "Country or primary cultural nation",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "living-traditions-csv"
+            },
+            "extract": {
+              "column": "country"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "living_traditions/latitude",
+          "name": "latitude",
+          "description": "WGS84 latitude coordinate",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "living-traditions-csv"
+            },
+            "extract": {
+              "column": "latitude"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "living_traditions/longitude",
+          "name": "longitude",
+          "description": "WGS84 longitude coordinate",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "living-traditions-csv"
+            },
+            "extract": {
+              "column": "longitude"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "living_traditions/vitality_condition",
+          "name": "vitality_condition",
+          "description": "IUCN-modeled transmission vitality tier (thriving, stable, fading, critical)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "living-traditions-csv"
+            },
+            "extract": {
+              "column": "vitality_condition"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "living_traditions/canonical_url",
+          "name": "canonical_url",
+          "description": "Full primary-source dossier URL on folkroom.org",
+          "dataType": "sc:URL",
+          "source": {
+            "fileObject": {
+              "@id": "living-traditions-csv"
+            },
+            "extract": {
+              "column": "canonical_url"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
