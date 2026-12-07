@@ -94,7 +94,7 @@ AI agents (Claude Desktop, Claude Code, Cursor, Windsurf, VS Code Copilot, OpenA
 
 # Folkroom Living Cultural Traditions & Vitality Dataset (v1.2.0)
 
-Structured, open-access dataset of **120 flagship living cultural traditions** across all 6 inhabited continents, 7 heritage disciplines (*dance, music, textile, craft, painting, food, storytelling*), and **15 global language editions** curated by **[folkroom.org](https://folkroom.org)** (Wikidata [`Q142154447`](https://www.wikidata.org/wiki/Q142154447)) — with **100% verified Wikidata QID coverage (120/120)**, **IIIF Presentation 3.0** museum manifests, and **OAI-PMH 2.0** library harvesting identifiers.
+Structured, open-access dataset of **120 flagship living cultural traditions** across all 6 inhabited continents, 7 heritage disciplines (_dance, music, textile, craft, painting, food, storytelling_), and **15 global language editions** curated by **[folkroom.org](https://folkroom.org)** (Wikidata [`Q142154447`](https://www.wikidata.org/wiki/Q142154447)) — with **100% verified Wikidata QID coverage (120/120)**, **IIIF Presentation 3.0** museum manifests, and **OAI-PMH 2.0** library harvesting identifiers.
 
 - **Official Zenodo / OpenAIRE Concept DOI:** [`10.5281/zenodo.24751325`](https://doi.org/10.5281/zenodo.24751325) (v1 DOI: [`10.5281/zenodo.24751326`](https://doi.org/10.5281/zenodo.24751326))
 - **Hugging Face Hub Mirror:** [`folkroom/living-traditions-v1`](https://huggingface.co/datasets/folkroom/living-traditions-v1)
@@ -103,17 +103,17 @@ Structured, open-access dataset of **120 flagship living cultural traditions** a
 
 ## Files Included in This Bundle
 
-| File | Standard / Consumer | Description |
-| :--- | :--- | :--- |
-| `folkroom-living-traditions-120.parquet` | Apache Parquet (Snappy) | Typed columnar dataset for DuckDB, Polars, PyArrow, Spark, BigQuery, and Hugging Face |
-| `folkroom-living-traditions-120.csv` | RFC 4180 UTF-8 CSV | Powers spreadsheets, pandas, R, DuckDB, and Kaggle |
-| `folkroom-living-traditions-120.jsonl` | JSON Lines (`application/x-ndjson`) | Streaming-ready records for LLM RAG, Spark, and `datasets` |
-| `folkroom-living-traditions-120.json` | Structured JSON | Full dataset with provenance, language matrix & DOI header |
-| `croissant.json` | MLCommons Croissant 1.0 | Machine-actionable JSON-LD for Google Dataset Search & OpenML |
-| `dataset-metadata.json` | Kaggle CLI Schema | 1-command `kaggle datasets version` manifest with column types |
-| `.zenodo.json` | CERN Zenodo Schema | Zenodo REST API & GitHub-Zenodo archival deposit metadata |
-| `CITATION.cff` | Citation File Format 1.2 | GitHub, Zotero & Google Scholar academic citation file |
-| `docs/WIKIDATA_PROPERTY_PROPOSAL.md` | Wikidata Authority Control | Ready-to-submit Wikidata External Identifier Property Proposal specification |
+| File                                     | Standard / Consumer                 | Description                                                                           |
+| :--------------------------------------- | :---------------------------------- | :------------------------------------------------------------------------------------ |
+| `folkroom-living-traditions-120.parquet` | Apache Parquet (Snappy)             | Typed columnar dataset for DuckDB, Polars, PyArrow, Spark, BigQuery, and Hugging Face |
+| `folkroom-living-traditions-120.csv`     | RFC 4180 UTF-8 CSV                  | Powers spreadsheets, pandas, R, DuckDB, and Kaggle                                    |
+| `folkroom-living-traditions-120.jsonl`   | JSON Lines (`application/x-ndjson`) | Streaming-ready records for LLM RAG, Spark, and `datasets`                            |
+| `folkroom-living-traditions-120.json`    | Structured JSON                     | Full dataset with provenance, language matrix & DOI header                            |
+| `croissant.json`                         | MLCommons Croissant 1.0             | Machine-actionable JSON-LD for Google Dataset Search & OpenML                         |
+| `dataset-metadata.json`                  | Kaggle CLI Schema                   | 1-command `kaggle datasets version` manifest with column types                        |
+| `.zenodo.json`                           | CERN Zenodo Schema                  | Zenodo REST API & GitHub-Zenodo archival deposit metadata                             |
+| `CITATION.cff`                           | Citation File Format 1.2            | GitHub, Zotero & Google Scholar academic citation file                                |
+| `docs/WIKIDATA_PROPERTY_PROPOSAL.md`     | Wikidata Authority Control          | Ready-to-submit Wikidata External Identifier Property Proposal specification          |
 
 ## Quick Start (Apache Parquet / DuckDB / Python / Hugging Face)
 

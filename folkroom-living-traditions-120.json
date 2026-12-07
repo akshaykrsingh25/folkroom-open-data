@@ -59,17 +59,8 @@
       "unesco_list": "National Inventory",
       "first_attested": "17th century",
       "summary": "Classical dance-drama of Kerala told entirely through mudra hand-gestures, facial expression, and percussion, without a single word spoken by the actor.",
-      "instruments": [
-        "Chenda",
-        "Maddalam",
-        "Chengila",
-        "Ilathalam"
-      ],
-      "materials": [
-        "Chutti rice paste",
-        "Natural mineral pigments",
-        "Carved wood crown"
-      ],
+      "instruments": ["Chenda", "Maddalam", "Chengila", "Ilathalam"],
+      "materials": ["Chutti rice paste", "Natural mineral pigments", "Carved wood crown"],
       "practitioners": "Kerala Kalamandalam · Kottakkal PSV Natyasangham",
       "cited_sources_count": 14,
       "wikidata_qid": "Q839500",
@@ -98,15 +89,8 @@
       "unesco_list": "Representative List",
       "first_attested": "Pre-Columbian",
       "summary": "Totonac ritual ceremony in which four flyers descend headfirst by ropes from a thirty-metre rotating pole while the caporal plays flute and drum atop the mast.",
-      "instruments": [
-        "Reed three-hole flute",
-        "Tabor hand drum"
-      ],
-      "materials": [
-        "Forest timber mast",
-        "Hemp waist ropes",
-        "Embroidered ceremonial regalia"
-      ],
+      "instruments": ["Reed three-hole flute", "Tabor hand drum"],
+      "materials": ["Forest timber mast", "Hemp waist ropes", "Embroidered ceremonial regalia"],
       "practitioners": "Totonac Ritual Council of Papantla",
       "cited_sources_count": 9,
       "wikidata_qid": "Q1165268",
@@ -135,15 +119,8 @@
       "unesco_list": "Representative List",
       "first_attested": "9th century",
       "summary": "All-night Javanese shadow puppet theatre directed by a single dalang master behind a lit linen kelir screen with bronze gamelan orchestra.",
-      "instruments": [
-        "Javanese Gamelan",
-        "Cempala",
-        "Kepyak"
-      ],
-      "materials": [
-        "Perforated water-buffalo parchment",
-        "Horn control rods"
-      ],
+      "instruments": ["Javanese Gamelan", "Cempala", "Kepyak"],
+      "materials": ["Perforated water-buffalo parchment", "Horn control rods"],
       "practitioners": "Kraton Ngayogyakarta & Surakarta Dalang Guilds",
       "cited_sources_count": 14,
       "wikidata_qid": "Q12524367",
@@ -177,11 +154,7 @@
         "Gazelle-horn beater (mansaf)",
         "Drop spindle (maghzal)"
       ],
-      "materials": [
-        "Hand-spun sheep wool",
-        "Camel hair",
-        "Desert plant dyes"
-      ],
+      "materials": ["Hand-spun sheep wool", "Camel hair", "Desert plant dyes"],
       "practitioners": "Sadu House & Badia Women's Weaving Cooperatives",
       "cited_sources_count": 9,
       "wikidata_qid": "Q12215629",
@@ -210,15 +183,8 @@
       "unesco_list": "Representative List",
       "first_attested": "16th century",
       "summary": "Quechua ritual competition dance of the southern Peruvian Andes performed with polished iron blades clashed in the dancer's right hand to violin and harp.",
-      "instruments": [
-        "Iron scissor blades",
-        "Andean harp",
-        "Violin"
-      ],
-      "materials": [
-        "Tempered steel blades",
-        "Metallic-thread embroidered velvet"
-      ],
+      "instruments": ["Iron scissor blades", "Andean harp", "Violin"],
+      "materials": ["Tempered steel blades", "Metallic-thread embroidered velvet"],
       "practitioners": "Danzantes de Tijeras of Ayacucho & Huancavelica",
       "cited_sources_count": 8,
       "wikidata_qid": "Q5221455",
@@ -247,17 +213,8 @@
       "unesco_list": "Representative List",
       "first_attested": "18th century",
       "summary": "Martial and folk dance of eastern India performed during the spring Chaitra Parva festival in three regional schools: Seraikela, Mayurbhanj, and Purulia.",
-      "instruments": [
-        "Dhumsa",
-        "Dhol",
-        "Mahuri",
-        "Chadchadi"
-      ],
-      "materials": [
-        "River clay",
-        "Cotton gauze",
-        "Shola pith ornaments"
-      ],
+      "instruments": ["Dhumsa", "Dhol", "Mahuri", "Chadchadi"],
+      "materials": ["River clay", "Cotton gauze", "Shola pith ornaments"],
       "practitioners": "Seraikela Chhau Acharya Troupes · Chorida Mask Makers",
       "cited_sources_count": 11,
       "wikidata_qid": "Q1071518",
@@ -286,13 +243,8 @@
       "unesco_list": "Urgent Safeguarding",
       "first_attested": "14th century",
       "summary": "Gayo highland polyrhythmic kneeling chant and body-percussion dance performed without musical instruments along a single tightly packed row.",
-      "instruments": [
-        "Unaccompanied voice",
-        "Chest & palm percussion"
-      ],
-      "materials": [
-        "Kerawang Gayo embroidered vest and headband"
-      ],
+      "instruments": ["Unaccompanied voice", "Chest & palm percussion"],
+      "materials": ["Kerawang Gayo embroidered vest and headband"],
       "practitioners": "Gayo Lues Community Ensembles",
       "cited_sources_count": 8,
       "wikidata_qid": "Q2367252",
@@ -321,18 +273,8 @@
       "unesco_list": "Representative List",
       "first_attested": "16th century",
       "summary": "Afro-Brazilian circle of fight, dance, acrobatics, and call-and-response song governed by the single-string berimbau bow.",
-      "instruments": [
-        "Berimbau",
-        "Atabaque",
-        "Pandeiro",
-        "Agogô",
-        "Reco-reco"
-      ],
-      "materials": [
-        "Biriba wood bow",
-        "Cabaça gourd resonator",
-        "Steel wire"
-      ],
+      "instruments": ["Berimbau", "Atabaque", "Pandeiro", "Agogô", "Reco-reco"],
+      "materials": ["Biriba wood bow", "Cabaça gourd resonator", "Steel wire"],
       "practitioners": "Mestres Pastinha & Bimba Lineages · Bahia Rodas",
       "cited_sources_count": 15,
       "wikidata_qid": "Q159452",
@@ -361,12 +303,7 @@
       "unesco_list": "Representative List",
       "first_attested": "19th century",
       "summary": "Urban music, poetry, and improvised close-embrace social dance born in the working-class port tenements of the Río de la Plata basin.",
-      "instruments": [
-        "Bandoneón",
-        "Violin",
-        "Piano",
-        "Contrabass"
-      ],
+      "instruments": ["Bandoneón", "Violin", "Piano", "Contrabass"],
       "materials": [],
       "practitioners": "Milongueros & Orquestas Típicas of the Río de la Plata",
       "cited_sources_count": 13,
@@ -396,17 +333,8 @@
       "unesco_list": "Representative List",
       "first_attested": "1950s",
       "summary": "Gouro masked homage to feminine beauty in central Côte d'Ivoire, famed for lightning-fast footwork while the upper torso remains completely still.",
-      "instruments": [
-        "Kra flutes",
-        "Djembe",
-        "Talking drums",
-        "Seed-pod rattles"
-      ],
-      "materials": [
-        "Carved softwood mask",
-        "Woven raffia skirt",
-        "Kaolin & natural pigments"
-      ],
+      "instruments": ["Kra flutes", "Djembe", "Talking drums", "Seed-pod rattles"],
+      "materials": ["Carved softwood mask", "Woven raffia skirt", "Kaolin & natural pigments"],
       "practitioners": "Gouro Sculptors & Mask Dancers of Manfla",
       "cited_sources_count": 7,
       "wikidata_qid": "Q3574796",
@@ -435,15 +363,8 @@
       "unesco_list": "Representative List",
       "first_attested": "17th century",
       "summary": "Three-puppeteer classical narrative drama from Osaka accompanied by a single tayu chanter and futozao shamisen lute.",
-      "instruments": [
-        "Futozao Shamisen",
-        "Hyōshigi wooden clappers"
-      ],
-      "materials": [
-        "Japanese cypress (hinoki)",
-        "Nishijin silk brocade",
-        "Whalebone springs"
-      ],
+      "instruments": ["Futozao Shamisen", "Hyōshigi wooden clappers"],
+      "materials": ["Japanese cypress (hinoki)", "Nishijin silk brocade", "Whalebone springs"],
       "practitioners": "National Bunraku Theatre · Bunraku Kyōkai",
       "cited_sources_count": 11,
       "wikidata_qid": "Q243170",
@@ -506,17 +427,8 @@
       "unesco_list": "Urgent Safeguarding",
       "first_attested": "15th century",
       "summary": "East Javanese open-air ritual dance drama anchored by the towering Singa Barong lion-peacock mask carried solely by the strength of the dancer's teeth.",
-      "instruments": [
-        "Selompret",
-        "Kendang Ponorogo",
-        "Kenong",
-        "Angklung Reog"
-      ],
-      "materials": [
-        "Peacock feathers",
-        "Bamboo frame",
-        "Carved dadap wood"
-      ],
+      "instruments": ["Selompret", "Kendang Ponorogo", "Kenong", "Angklung Reog"],
+      "materials": ["Peacock feathers", "Bamboo frame", "Carved dadap wood"],
       "practitioners": "Warok & Reog Paguyuban of Ponorogo",
       "cited_sources_count": 7,
       "wikidata_qid": "Q5263743",
@@ -545,16 +457,8 @@
       "unesco_list": "National Inventory",
       "first_attested": "Pre-Columbian",
       "summary": "Purépecha masked dance of Lake Pátzcuaro in which dancers bent over wooden canes erupt into thunderous wooden-soled zapateado footwork.",
-      "instruments": [
-        "Guitarra séptima",
-        "Violin",
-        "Tololoche"
-      ],
-      "materials": [
-        "Carved colorín wood mask",
-        "Woven palm hat",
-        "Wooden-soled huaraches"
-      ],
+      "instruments": ["Guitarra séptima", "Violin", "Tololoche"],
+      "materials": ["Carved colorín wood mask", "Woven palm hat", "Wooden-soled huaraches"],
       "practitioners": "Purépecha Ensembles of Lake Pátzcuaro",
       "cited_sources_count": 6,
       "wikidata_qid": "Q5221451",
@@ -583,16 +487,8 @@
       "unesco_list": "Representative List",
       "first_attested": "Medieval",
       "summary": "Whirling desert dance and improvised folk songs of the nomadic Kalbelia community of Rajasthan, accompanied by the pungi gourd reed pipe and khanjari.",
-      "instruments": [
-        "Pungi (Been)",
-        "Khanjari",
-        "Morchang",
-        "Dholak"
-      ],
-      "materials": [
-        "Mirror-embroidered black cotton skirt",
-        "Silver thread (gota)"
-      ],
+      "instruments": ["Pungi (Been)", "Khanjari", "Morchang", "Dholak"],
+      "materials": ["Mirror-embroidered black cotton skirt", "Silver thread (gota)"],
       "practitioners": "Kalbelia Nomadic Troupes of Jodhpur & Jaisalmer",
       "cited_sources_count": 9,
       "wikidata_qid": "Q6351763",
@@ -621,14 +517,8 @@
       "unesco_list": "National Inventory",
       "first_attested": "17th century",
       "summary": "Winter carnival procession and open-air pastoral theatre of the Basque province of Soule, opposing the graceful Gorriak ('Reds') and unruly Beltzeria ('Blacks').",
-      "instruments": [
-        "Xirula three-hole flute",
-        "Ttun-ttun stringed tambor"
-      ],
-      "materials": [
-        "Embroidered wool tunics",
-        "Wicker hobby-horse frame"
-      ],
+      "instruments": ["Xirula three-hole flute", "Ttun-ttun stringed tambor"],
+      "materials": ["Embroidered wool tunics", "Wicker hobby-horse frame"],
       "practitioners": "Youth Associations of Zuberoa (Soule)",
       "cited_sources_count": 7,
       "wikidata_qid": "Q6783397",
@@ -657,12 +547,7 @@
       "unesco_list": "Representative List",
       "first_attested": "18th century",
       "summary": "Andalusian triad of cante song, baile dance, and toque guitar rooted in Gitano, Moorish, Sephardic, and Castilian traditions.",
-      "instruments": [
-        "Flamenco guitar",
-        "Cajón",
-        "Castañuelas",
-        "Palmas"
-      ],
+      "instruments": ["Flamenco guitar", "Cajón", "Castañuelas", "Palmas"],
       "materials": [],
       "practitioners": "Peñas Flamencas of Andalusia",
       "cited_sources_count": 16,
@@ -692,16 +577,8 @@
       "unesco_list": "Representative List",
       "first_attested": "16th century",
       "summary": "Moroccan brotherhood music and all-night Lila therapeutic ceremony led by a Maâlem on the three-stringed guembri lute and iron qraqeb.",
-      "instruments": [
-        "Guembri (Sintir)",
-        "Qraqeb iron castanets",
-        "Tbel drum"
-      ],
-      "materials": [
-        "Carved walnut body",
-        "Camel-neck hide",
-        "Cowrie shells"
-      ],
+      "instruments": ["Guembri (Sintir)", "Qraqeb iron castanets", "Tbel drum"],
+      "materials": ["Carved walnut body", "Camel-neck hide", "Cowrie shells"],
       "practitioners": "Maâlem Brotherhoods of Essaouira & Marrakech",
       "cited_sources_count": 10,
       "wikidata_qid": "Q1533184",
@@ -730,11 +607,7 @@
       "unesco_list": "Representative List",
       "first_attested": "4th century",
       "summary": "Three-part secular and liturgical vocal polyphony of the Caucasus featuring untempered fifths, sharp dissonances, and Gurian krimanchuli yodeling.",
-      "instruments": [
-        "Unaccompanied 3-part chorus",
-        "Chonguri",
-        "Panduri"
-      ],
+      "instruments": ["Unaccompanied 3-part chorus", "Chonguri", "Panduri"],
       "materials": [],
       "practitioners": "Rustavi & Basiani State Ensembles · Village Choirs",
       "cited_sources_count": 11,
@@ -764,15 +637,8 @@
       "unesco_list": "National Inventory",
       "first_attested": "16th century",
       "summary": "Acrobatic temple dance of Odisha performed by young boys dressed as Radha and Krishna, and the direct historical precursor of classical Odissi.",
-      "instruments": [
-        "Mardala",
-        "Gini cymbals",
-        "Bansuri flute"
-      ],
-      "materials": [
-        "Kanhapa silk dhoti",
-        "Filigree silver ornaments (Tarakasi)"
-      ],
+      "instruments": ["Mardala", "Gini cymbals", "Bansuri flute"],
+      "materials": ["Kanhapa silk dhoti", "Filigree silver ornaments (Tarakasi)"],
       "practitioners": "Raghurajpur Gotipua Gurukulas",
       "cited_sources_count": 8,
       "wikidata_qid": "Q5587904",
@@ -801,14 +667,8 @@
       "unesco_list": "National Inventory",
       "first_attested": "11th century",
       "summary": "English village custom danced each Wakes Monday in Staffordshire with six sets of reindeer antlers radiocarbon-dated to circa 1065 CE.",
-      "instruments": [
-        "Melodeon",
-        "Triangle"
-      ],
-      "materials": [
-        "11th-century Scandinavian reindeer antlers",
-        "Carved wooden hobby-horse"
-      ],
+      "instruments": ["Melodeon", "Triangle"],
+      "materials": ["11th-century Scandinavian reindeer antlers", "Carved wooden hobby-horse"],
       "practitioners": "Abbots Bromley Horn Dancers",
       "cited_sources_count": 7,
       "wikidata_qid": "Q4664265",
@@ -837,13 +697,7 @@
       "unesco_list": "Representative List",
       "first_attested": "19th century",
       "summary": "Explosive street carnival brass music and acrobatic passo dance of Recife and Olinda performed with colourful miniature parasols.",
-      "instruments": [
-        "Trombone",
-        "Trumpet",
-        "Saxophone",
-        "Surdo",
-        "Caixa"
-      ],
+      "instruments": ["Trombone", "Trumpet", "Saxophone", "Surdo", "Caixa"],
       "materials": [],
       "practitioners": "Passistas & Orquestras de Frevo of Recife and Olinda",
       "cited_sources_count": 9,
@@ -873,18 +727,8 @@
       "unesco_list": "Representative List",
       "first_attested": "8th century",
       "summary": "Hand-forged bronze percussion orchestra of gongs, metallophones, drums, flute, and bowed lute tuned to sléndro and pélog scales.",
-      "instruments": [
-        "Gong Ageng",
-        "Bonang",
-        "Saron",
-        "Gender",
-        "Kendhang",
-        "Rebab"
-      ],
-      "materials": [
-        "Hand-forged tin-copper bronze",
-        "Carved teakwood"
-      ],
+      "instruments": ["Gong Ageng", "Bonang", "Saron", "Gender", "Kendhang", "Rebab"],
+      "materials": ["Hand-forged tin-copper bronze", "Carved teakwood"],
       "practitioners": "Karawitan Conservatories of Surakarta & Yogyakarta",
       "cited_sources_count": 12,
       "wikidata_qid": "Q194492",
@@ -913,15 +757,8 @@
       "unesco_list": "National Inventory",
       "first_attested": "16th century",
       "summary": "Handloom silk-weaving tradition of Kanchipuram combining mulberry silk from Karnataka with silver-gilt zari thread from Surat using the three-shuttle korvai technique.",
-      "instruments": [
-        "Throw-shuttle pit loom",
-        "Adai harness system",
-        "Three-shuttle korvai"
-      ],
-      "materials": [
-        "Three-ply mulberry silk",
-        "Silver-gilt zari thread"
-      ],
+      "instruments": ["Throw-shuttle pit loom", "Adai harness system", "Three-shuttle korvai"],
+      "materials": ["Three-ply mulberry silk", "Silver-gilt zari thread"],
       "practitioners": "Devanga and Saligar Weavers of Kanchipuram",
       "cited_sources_count": 10,
       "wikidata_qid": "Q6361073",
@@ -950,11 +787,7 @@
       "unesco_list": "Representative List",
       "first_attested": "10th century",
       "summary": "Two-thousand-year-old Sanskrit temple drama of Kerala performed inside Koothambalam theatre halls by Chakyar actors and Nangiar actresses.",
-      "instruments": [
-        "Mizhavu copper pot drum",
-        "Edakka",
-        "Kuzhithalam cymbals"
-      ],
+      "instruments": ["Mizhavu copper pot drum", "Edakka", "Kuzhithalam cymbals"],
       "materials": [],
       "practitioners": "Ammannur Chachu Chakyar Smaraka Gurukulam · Margi",
       "cited_sources_count": 9,
@@ -1018,15 +851,8 @@
       "unesco_list": "National Inventory",
       "first_attested": "Medieval",
       "summary": "All-night Tulu spirit-worship ritual and communal harvest offering of coastal Karnataka in which the medium wears a palm-leaf ani halo and recites paddana epics.",
-      "instruments": [
-        "Tempe drum",
-        "Nadaswaram",
-        "Gaggara bronze anklets"
-      ],
-      "materials": [
-        "Tender coconut fronds (siri)",
-        "Brass & silver mukha masks"
-      ],
+      "instruments": ["Tempe drum", "Nadaswaram", "Gaggara bronze anklets"],
+      "materials": ["Tender coconut fronds (siri)", "Brass & silver mukha masks"],
       "practitioners": "Nalike, Parava & Pambada Ritual Specialists of Tulu Nadu",
       "cited_sources_count": 8,
       "wikidata_qid": "Q4902233",
@@ -1055,15 +881,8 @@
       "unesco_list": "National Inventory",
       "first_attested": "13th century",
       "summary": "Hereditary West African jali (griot) oral history and twenty-one-string calabash harp-lute music of Senegal, Mali, The Gambia, and Guinea.",
-      "instruments": [
-        "21-string Kora",
-        "Balo xylophone"
-      ],
-      "materials": [
-        "Calabash gourd",
-        "Cowhide soundboard",
-        "African rosewood (koni)"
-      ],
+      "instruments": ["21-string Kora", "Balo xylophone"],
+      "materials": ["Calabash gourd", "Cowhide soundboard", "African rosewood (koni)"],
       "practitioners": "Diabaté, Kouyaté & Cissoko Griot Lineages",
       "cited_sources_count": 10,
       "wikidata_qid": "Q585969",
@@ -1092,16 +911,8 @@
       "unesco_list": "Representative List",
       "first_attested": "Medieval",
       "summary": "Nine-night Navaratri circle dance of Gujarat performed counterclockwise around a perforated clay garbi lamp and image of the Mother Goddess.",
-      "instruments": [
-        "Dhol",
-        "Dholak",
-        "Shehnai",
-        "Manjira cymbals"
-      ],
-      "materials": [
-        "Perforated clay garbo pot",
-        "Chaniya choli mirror-work embroidery"
-      ],
+      "instruments": ["Dhol", "Dholak", "Shehnai", "Manjira cymbals"],
+      "materials": ["Perforated clay garbo pot", "Chaniya choli mirror-work embroidery"],
       "practitioners": "Navaratri Garba Mandals of Gujarat",
       "cited_sources_count": 9,
       "wikidata_qid": "Q882985",
@@ -1130,16 +941,8 @@
       "unesco_list": "National Inventory",
       "first_attested": "17th century",
       "summary": "Vernal Rongali Bihu harvest dance of Assam performed to the buffalo-horn pepa pipe, bamboo gagana jaw harp, and two-headed dhol.",
-      "instruments": [
-        "Dhol",
-        "Pepa buffalo-horn pipe",
-        "Gagana bamboo harp",
-        "Toka clapper"
-      ],
-      "materials": [
-        "Assam Muga golden silk",
-        "Handwoven Gamosa"
-      ],
+      "instruments": ["Dhol", "Pepa buffalo-horn pipe", "Gagana bamboo harp", "Toka clapper"],
+      "materials": ["Assam Muga golden silk", "Handwoven Gamosa"],
       "practitioners": "Bihu Husori Troupes of Assam",
       "cited_sources_count": 8,
       "wikidata_qid": "Q3351768",
@@ -1168,17 +971,8 @@
       "unesco_list": "National Inventory",
       "first_attested": "Ancient / Pre-Brahmanical",
       "summary": "Sacred ritual dance and living deity embodiment of North Malabar in which the performer wears towering bamboo-and-cloth mudi headgear inside kavu shrine groves.",
-      "instruments": [
-        "Chenda",
-        "Veekkan chenda",
-        "Ilathalam",
-        "Kurumkuzhal"
-      ],
-      "materials": [
-        "Areca palm spathe",
-        "Bamboo & red cloth mudi crown",
-        "Turmeric & rice paste"
-      ],
+      "instruments": ["Chenda", "Veekkan chenda", "Ilathalam", "Kurumkuzhal"],
+      "materials": ["Areca palm spathe", "Bamboo & red cloth mudi crown", "Turmeric & rice paste"],
       "practitioners": "Vannan, Malayan & Velan Hereditary Lineages of North Malabar",
       "cited_sources_count": 10,
       "wikidata_qid": "Q1639582",
@@ -1207,16 +1001,8 @@
       "unesco_list": "National Inventory",
       "first_attested": "14th century",
       "summary": "Rajasthani equilibrium dance in which women balance seven to eleven brass or earthen pitchers on their heads while pirouetting on the rim of a brass plate.",
-      "instruments": [
-        "Sarangi",
-        "Dholak",
-        "Manjira",
-        "Harmonium"
-      ],
-      "materials": [
-        "Spun brass kalash pitchers",
-        "Painted terracotta matka pots"
-      ],
+      "instruments": ["Sarangi", "Dholak", "Manjira", "Harmonium"],
+      "materials": ["Spun brass kalash pitchers", "Painted terracotta matka pots"],
       "practitioners": "Bhavai Performers of Udaipur, Chittorgarh & Jodhpur",
       "cited_sources_count": 7,
       "wikidata_qid": "Q4901494",
@@ -1245,16 +1031,8 @@
       "unesco_list": "National Inventory",
       "first_attested": "10th century",
       "summary": "Kumaoni sword-and-shield martial procession dance of the central Himalayas performed at Rajput wedding barat processions with brass turi horns.",
-      "instruments": [
-        "Dhol-Damau",
-        "Ransingha copper horn",
-        "Turi",
-        "Masakbeen"
-      ],
-      "materials": [
-        "Forged brass shield (dhal)",
-        "Curved steel sword"
-      ],
+      "instruments": ["Dhol-Damau", "Ransingha copper horn", "Turi", "Masakbeen"],
+      "materials": ["Forged brass shield (dhal)", "Curved steel sword"],
       "practitioners": "Kumaon Chholiya Troupes of Almora, Bageshwar & Pithoragarh",
       "cited_sources_count": 6,
       "wikidata_qid": "Q5094924",
@@ -1283,11 +1061,7 @@
       "unesco_list": "Representative List",
       "first_attested": "Pre-modern",
       "summary": "Hejazi group performance danced with fire-hardened shoum staffs around a central fire to the piercing double-reed mizmar oboe and drums.",
-      "instruments": [
-        "Mizmar double-reed shawm",
-        "Mirwas",
-        "Tabl"
-      ],
+      "instruments": ["Mizmar double-reed shawm", "Mirwas", "Tabl"],
       "materials": [],
       "practitioners": "Hejazi Folk Troupes of Jeddah & Medina",
       "cited_sources_count": 7,
@@ -1317,10 +1091,7 @@
       "unesco_list": "Urgent Safeguarding",
       "first_attested": "13th century",
       "summary": "Nomadic upper-body dance performed half-seated inside the narrow space of the Mongolian ger tent to the two-stringed ikel lute.",
-      "instruments": [
-        "Ikel two-stringed fiddle",
-        "Tovshuur lute"
-      ],
+      "instruments": ["Ikel two-stringed fiddle", "Tovshuur lute"],
       "materials": [],
       "practitioners": "Dörvöd, Bayad & Zahchin Bearers of Khovd and Uvs",
       "cited_sources_count": 6,
@@ -1350,15 +1121,8 @@
       "unesco_list": "National Inventory",
       "first_attested": "16th century",
       "summary": "Hand-carded wool rug and serape weaving of Oaxaca dyed with fermented añil indigo, wild marigold, and crushed cochineal scale insects.",
-      "instruments": [
-        "Spanish-introduced wooden treadle loom",
-        "Hand carding paddles"
-      ],
-      "materials": [
-        "Churro sheep wool",
-        "Grana cochineal (Dactylopius coccus)",
-        "Añil indigo"
-      ],
+      "instruments": ["Spanish-introduced wooden treadle loom", "Hand carding paddles"],
+      "materials": ["Churro sheep wool", "Grana cochineal (Dactylopius coccus)", "Añil indigo"],
       "practitioners": "Master Weavers of Teotitlán del Valle & Santa Ana del Valle",
       "cited_sources_count": 4,
       "wikidata_qid": "Q7708495",
@@ -1421,10 +1185,7 @@
       "unesco_list": "National Inventory",
       "first_attested": "18th century",
       "summary": "Lathe-turned ivory-wood (Wrightia tinctoria) craft coated on the spinning mandrel with sticks of shellac compounded with turmeric, indigo, and kumkum.",
-      "instruments": [
-        "Hand bow-lathe (patti)",
-        "Gouge & skew chisels"
-      ],
+      "instruments": ["Hand bow-lathe (patti)", "Gouge & skew chisels"],
       "materials": [
         "Aale mara ivory-wood (Wrightia tinctoria)",
         "Natural shellac",
@@ -1497,11 +1258,7 @@
       "unesco_list": "Representative List",
       "first_attested": "17th century (1603)",
       "summary": "Edo-period classical Japanese dance-drama renowned for kumadori bold facial makeup, dynamic mie poses, revolving stages, and hanamichi runway entrances.",
-      "instruments": [
-        "Shamisen",
-        "Hyōshigi wooden clappers",
-        "Geza offstage percussion"
-      ],
+      "instruments": ["Shamisen", "Hyōshigi wooden clappers", "Geza offstage percussion"],
       "materials": [
         "Kumadori pigment makeup",
         "Embroidered silk kimono",
@@ -1540,10 +1297,7 @@
         "Viola de fado (classical guitar)",
         "Bajo acústico"
       ],
-      "materials": [
-        "Spruce & rosewood soundboard",
-        "Black woollen xale (shawl)"
-      ],
+      "materials": ["Spruce & rosewood soundboard", "Black woollen xale (shawl)"],
       "practitioners": "Casas de Fado of Alfama, Mouraria & Bairro Alto",
       "cited_sources_count": 11,
       "wikidata_qid": "Q185676",
@@ -1579,10 +1333,7 @@
         "Trumpet",
         "Guitarra de golpe"
       ],
-      "materials": [
-        "Tacote & cedar wood",
-        "Silver-mounted traje de charro"
-      ],
+      "materials": ["Tacote & cedar wood", "Silver-mounted traje de charro"],
       "practitioners": "Mariachi Ensembles of Jalisco & Plaza Garibaldi",
       "cited_sources_count": 11,
       "wikidata_qid": "Q464129",
@@ -1611,11 +1362,7 @@
       "unesco_list": "Representative List",
       "first_attested": "Pre-Columbian / 16th century syncretism",
       "summary": "Annual autumn return of ancestral souls celebrated across Purépecha, Nahua, Zapotec, and Mixtec communities with cempasúchil marigold paths, copal incense, sugar skulls, and pan de muerto offerings.",
-      "instruments": [
-        "Purépechapirekua guitar & violin",
-        "Teponaztli slit drum",
-        "Church bells"
-      ],
+      "instruments": ["Purépechapirekua guitar & violin", "Teponaztli slit drum", "Church bells"],
       "materials": [
         "Cempasúchil marigold (Tagetes erecta)",
         "Copal tree resin",
@@ -1765,14 +1512,8 @@
       "unesco_list": "Representative List",
       "first_attested": "17th century",
       "summary": "Korean musical storytelling in which a single vocalist (sorikkun) holding a folding fan and handkerchief performs multi-hour dramatic epics accompanied by one barrel drummer (gosu).",
-      "instruments": [
-        "Soribuk barrel drum",
-        "Buchae folding paper fan"
-      ],
-      "materials": [
-        "Pine-framed cowhide buk drum",
-        "Hanji bamboo-ribbed fan"
-      ],
+      "instruments": ["Soribuk barrel drum", "Buchae folding paper fan"],
+      "materials": ["Pine-framed cowhide buk drum", "Hanji bamboo-ribbed fan"],
       "practitioners": "Dongpyeonje & Seopyeonje Pansori Lineages of Jeolla",
       "cited_sources_count": 11,
       "wikidata_qid": "Q482981",
@@ -1807,10 +1548,7 @@
         "Diatonic accordion",
         "Kan ha diskan voice"
       ],
-      "materials": [
-        "Boxwood & ebony bombarde",
-        "Turned fruitwood reeds"
-      ],
+      "materials": ["Boxwood & ebony bombarde", "Turned fruitwood reeds"],
       "practitioners": "Breton Parish Associations & Dastum Archive Bearers",
       "cited_sources_count": 10,
       "wikidata_qid": "Q1408378",
@@ -1839,10 +1577,7 @@
       "unesco_list": "Representative List",
       "first_attested": "17th century (1651 Jaastad fiddle)",
       "summary": "Norwegian eight- or nine-stringed sympathetic-resonating fiddle tradition paired with bygdedans couple dances, stev four-line balladry, and carved bone-and-mother-of-pearl luthiery.",
-      "instruments": [
-        "Hardingfele (8/9-string sympathetic fiddle)",
-        "Jew's harp (Munnharpe)"
-      ],
+      "instruments": ["Hardingfele (8/9-string sympathetic fiddle)", "Jew's harp (Munnharpe)"],
       "materials": [
         "Spruce & curly maple",
         "Mother-of-pearl & bone inlay",
@@ -1921,10 +1656,7 @@
         "Bongó",
         "Güira metal scraper"
       ],
-      "materials": [
-        "Steel-string acoustic/amplified guitar",
-        "Hammered sheet-metal güira"
-      ],
+      "materials": ["Steel-string acoustic/amplified guitar", "Hammered sheet-metal güira"],
       "practitioners": "Dominican Bachateros & Colmado Ensembles",
       "cited_sources_count": 9,
       "wikidata_qid": "Q12414569",
@@ -1953,11 +1685,7 @@
       "unesco_list": "Representative List",
       "first_attested": "16th century",
       "summary": "Ottoman translucent camel-hide shadow theatre pitting the blunt, witty commoner Karagöz against the pedantic, educated Hacivat behind an oil-lit cotton screen.",
-      "instruments": [
-        "Def frame drum",
-        "Nareke reed kazoo",
-        "Zil cymbals"
-      ],
+      "instruments": ["Def frame drum", "Nareke reed kazoo", "Zil cymbals"],
       "materials": [
         "Translucent camel or water-buffalo rawhide",
         "Vegetable root dyes",
@@ -2113,10 +1841,7 @@
         "Pūkaea wooden war horn",
         "Taiaha carved fighting staff"
       ],
-      "materials": [
-        "Harakeke New Zealand flax piupiu",
-        "Carved pounamu greenstone & bone"
-      ],
+      "materials": ["Harakeke New Zealand flax piupiu", "Carved pounamu greenstone & bone"],
       "practitioners": "Māori Iwi & Kapa Haka Roopu of Aotearoa",
       "cited_sources_count": 10,
       "wikidata_qid": "Q3595586",
@@ -2191,11 +1916,7 @@
         "Khamak friction drum",
         "Ghunghru anklets"
       ],
-      "materials": [
-        "Dried bottle gourd (lau)",
-        "Split bamboo neck",
-        "Terracotta & goatskin duggi"
-      ],
+      "materials": ["Dried bottle gourd (lau)", "Split bamboo neck", "Terracotta & goatskin duggi"],
       "practitioners": "Baul & Fakir Akhras of Kushtia, Shantiniketan & Kenduli",
       "cited_sources_count": 11,
       "wikidata_qid": "Q811449",
@@ -2228,10 +1949,7 @@
         "Chewed bamboo-stick brush (kathi)",
         "Tarpa wind horn (depicted & played at harvests)"
       ],
-      "materials": [
-        "Pounded white rice paste & water",
-        "Red ochre (geru) & cow-dung wall wash"
-      ],
+      "materials": ["Pounded white rice paste & water", "Red ochre (geru) & cow-dung wall wash"],
       "practitioners": "Savasini Ritual Painters & Mashe Lineage of Dahanu and Ganjad",
       "cited_sources_count": 10,
       "wikidata_qid": "Q7969499",
@@ -2260,12 +1978,7 @@
       "unesco_list": "National Inventory",
       "first_attested": "16th century",
       "summary": "All-night open-air dance-drama of coastal Karnataka and northern Kerala combining Bhagavata raga singing, chande-maddale percussion, towering mundasu headgear, and extempore spoken dialogue.",
-      "instruments": [
-        "Chande",
-        "Maddale",
-        "Harmonium / Sruti",
-        "Chakrathala cymbals"
-      ],
+      "instruments": ["Chande", "Maddale", "Harmonium / Sruti", "Chakrathala cymbals"],
       "materials": [
         "Light ponki wood & gilt foil crowns",
         "Roving cotton mundasu",
@@ -2304,11 +2017,7 @@
         "Pahu sharkskin drum (ceremonial)",
         "Body percussion (feet & chest)"
       ],
-      "materials": [
-        "Piupiu flax skirt",
-        "Pounamu greenstone pendant",
-        "Māori ta moko markings"
-      ],
+      "materials": ["Piupiu flax skirt", "Pounamu greenstone pendant", "Māori ta moko markings"],
       "practitioners": "Ngāti Toa, Te Arawa, Tūhoe & National Kapa Haka Troupes of Aotearoa",
       "cited_sources_count": 12,
       "wikidata_qid": "Q3595586",
@@ -2376,11 +2085,7 @@
       "unesco_list": "National Inventory",
       "first_attested": "13th century (1268 CE)",
       "summary": "Centuries-old Venetian papier-mâché and wet-moulded leather maskcraft born in the Serenissima Republic to dissolve social ranks during Carnival and give life to Commedia dell'Arte characters.",
-      "instruments": [
-        "Tambourine",
-        "Mandolin",
-        "Commedia wooden slapstick (battacio)"
-      ],
+      "instruments": ["Tambourine", "Mandolin", "Commedia wooden slapstick (battacio)"],
       "materials": [
         "Wool-linen papier-mâché",
         "Wet-moulded Tuscan leather",
@@ -2926,10 +2631,7 @@
       "unesco_list": "Representative List",
       "first_attested": "Late 18th century (Roots in Ball dels Valencians)",
       "summary": "Spectacular multi-tiered human towers built by colles castelleres in Catalan town squares, rising up to ten tiers high based on the motto 'Strength, Balance, Courage, and Good Sense'.",
-      "instruments": [
-        "Gralla (double-reed Catalan shawm)",
-        "Timbal (snare drum)"
-      ],
+      "instruments": ["Gralla (double-reed Catalan shawm)", "Timbal (snare drum)"],
       "materials": [
         "Colla uniform cotton shirts",
         "White trousers",
@@ -3237,10 +2939,7 @@
       "unesco_list": "National Inventory",
       "first_attested": "12th century (Bamana textile tradition)",
       "summary": "Iconic West African strip-woven cotton dyed with tannin-rich n'galama leaves and hand-painted with year-fermented Niger River mud to encode Bamana proverbs and protective history.",
-      "instruments": [
-        "Narrow-strip double-heddle foot loom",
-        "Bamboo and iron painting styluses"
-      ],
+      "instruments": ["Narrow-strip double-heddle foot loom", "Bamboo and iron painting styluses"],
       "materials": [
         "Hand-spun Malian cotton",
         "Fermented Niger River iron clay",
@@ -3275,10 +2974,7 @@
       "unesco_list": "National Inventory",
       "first_attested": "18th century Southern African architectural art",
       "summary": "Monumental freehand symmetrical architectural murals and glass-beadwork created by amaNdebele women across South Africa's Highveld, celebrating identity, homecoming, and visual geometry.",
-      "instruments": [
-        "Chicken-feather and bundled-grass brushes",
-        "Freehand visual measurement"
-      ],
+      "instruments": ["Chicken-feather and bundled-grass brushes", "Freehand visual measurement"],
       "materials": [
         "Whitewashed lime-clay plaster",
         "Natural ochre and mineral acrylic pigments",
@@ -3312,10 +3008,7 @@
       "unesco_list": "National Inventory",
       "first_attested": "10th–14th century Marinid fluorescence",
       "summary": "Hand-chiselled glazed terracotta tesserae cut from olive-pit-fired Fez clay and assembled face-down into infinite geometric star-polygon mosaics for fountains, courtyards, and madrasas.",
-      "instruments": [
-        "Menqach (forged iron tile-cutting adze)",
-        "Compass and geometric dividers"
-      ],
+      "instruments": ["Menqach (forged iron tile-cutting adze)", "Compass and geometric dividers"],
       "materials": [
         "Fez grey stoneware clay",
         "Tin-oxide mineral glazes",
@@ -3350,14 +3043,8 @@
       "unesco_list": "National Inventory",
       "first_attested": "20th century (1968 Dar es Salaam school)",
       "summary": "Luminous East African visual storytelling painted in glossy bicycle-enamel layers on masonite and canvas, celebrating Swahili wildlife, village proverbs, and kinetic colour.",
-      "instruments": [
-        "Fine natural-bristle brushes",
-        "Layered enamel glazing"
-      ],
-      "materials": [
-        "High-gloss oil enamel paints",
-        "Stretched cotton canvas and masonite board"
-      ],
+      "instruments": ["Fine natural-bristle brushes", "Layered enamel glazing"],
+      "materials": ["High-gloss oil enamel paints", "Stretched cotton canvas and masonite board"],
       "practitioners": "Tingatinga Arts Cooperative Society (TACS), Dar es Salaam, Tanzania",
       "cited_sources_count": 11,
       "wikidata_qid": "Q1536024",
@@ -3386,10 +3073,7 @@
       "unesco_list": "Representative List",
       "first_attested": "Ancient Levantine / 19th-century village codification",
       "summary": "UNESCO-inscribed Levantine cross-stitch and couching embroidery encoding village geography, olive harvests, cypress trees, and women's biographical milestones on handwoven thob garments.",
-      "instruments": [
-        "Fine tapestry needles",
-        "Counted-thread embroidery canvas"
-      ],
+      "instruments": ["Fine tapestry needles", "Counted-thread embroidery canvas"],
       "materials": [
         "Crimson, indigo, and saffron silk/cotton threads",
         "Handwoven linen and cotton thob fabric"
@@ -3427,11 +3111,7 @@
         "Kamancha (4-string bowed spike fiddle)",
         "Qaval (frame drum with brass rings)"
       ],
-      "materials": [
-        "Aged mulberry wood soundbox",
-        "Sturgeon-skin drumhead",
-        "Horsehair bow"
-      ],
+      "materials": ["Aged mulberry wood soundbox", "Sturgeon-skin drumhead", "Horsehair bow"],
       "practitioners": "International Mugham Center of Baku and Karabakh/Shusha vocal lineages",
       "cited_sources_count": 15,
       "wikidata_qid": "Q1474372",
@@ -3505,11 +3185,7 @@
         "Gijjak (spike fiddle)",
         "Doira (ringed frame drum)"
       ],
-      "materials": [
-        "Carved mulberry wood",
-        "Silk and steel strings",
-        "Goatskin drumhead"
-      ],
+      "materials": ["Carved mulberry wood", "Silk and steel strings", "Goatskin drumhead"],
       "practitioners": "Bukhara and Samarkand Shashmaqam academies and Dushanbe ensemble masters",
       "cited_sources_count": 14,
       "wikidata_qid": "Q3091180",
@@ -3575,10 +3251,7 @@
       "unesco_list": "Representative List",
       "first_attested": "18th century (Zaporozhian Cossack settlement heritage)",
       "summary": "UNESCO-inscribed Ukrainian floral folk painting executed with handmade cat-hair brushes, fingertips, and berry pigments depicting firebirds, viburnum berries, and protective household motifs.",
-      "instruments": [
-        "Handmade cat-hair brushes (koshachka)",
-        "Reed stalks and fingertip dotting"
-      ],
+      "instruments": ["Handmade cat-hair brushes (koshachka)", "Reed stalks and fingertip dotting"],
       "materials": [
         "Egg-tempera and gouache botanical pigments",
         "Lime-whitewashed plaster, linden wood, and paper"
@@ -3686,10 +3359,7 @@
       "unesco_list": "National Inventory",
       "first_attested": "Pre-Columbian Wixárika ceremonial art",
       "summary": "Luminous nierika yarn paintings and micro-beaded ritual bowls pressed into warm Campeche beeswax by Wixárika artists to map sacred pilgrimages to Wirikuta.",
-      "instruments": [
-        "Bone and thorn pressing styluses",
-        "Sun-warmed beeswax panel preparation"
-      ],
+      "instruments": ["Bone and thorn pressing styluses", "Sun-warmed beeswax panel preparation"],
       "materials": [
         "Natural Campeche beeswax & pine resin",
         "Dyed sheep wool yarn",
