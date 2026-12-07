@@ -19,8 +19,8 @@
   "data": [
     {
       "path": "folkroom-living-traditions-120.csv",
-      "description": "120 flagship living cultural traditions across 6 continents with native scripts, verified Wikidata QIDs, WGS84 coordinates, vitality assessments, UNESCO lists, instruments, and materials.",
-      "totalBytes": 87876,
+      "description": "120 flagship living cultural traditions across 6 continents with native scripts, verified Wikidata QIDs, WGS84 coordinates, vitality assessments, UNESCO lists, IIIF 3.0 manifests, OAI-PMH 2.0 IDs, instruments, and materials.",
+      "totalBytes": 100232,
       "columns": [
         {
           "name": "id",
@@ -143,6 +143,16 @@
           "description": "Full dossier URL on folkroom.org"
         },
         {
+          "name": "iiif_manifest_url",
+          "type": "string",
+          "description": "IIIF Presentation 3.0 manifest URL"
+        },
+        {
+          "name": "oai_identifier",
+          "type": "string",
+          "description": "OAI-PMH 2.0 persistent identifier"
+        },
+        {
           "name": "license",
           "type": "string",
           "description": "CC BY-SA 4.0"
@@ -152,7 +162,12 @@
     {
       "path": "folkroom-living-traditions-120.jsonl",
       "description": "JSON Lines edition for Python, DuckDB, Spark, and RAG evaluation.",
-      "totalBytes": 138468
+      "totalBytes": 155711
+    },
+    {
+      "path": "folkroom-living-traditions-120.parquet",
+      "description": "Snappy-compressed Apache Parquet columnar edition for DuckDB, Polars, PyArrow, and BigQuery.",
+      "totalBytes": 75594
     },
     {
       "path": "croissant.json",

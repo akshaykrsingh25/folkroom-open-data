@@ -1,0 +1,60 @@
+name: Weekly Live Archive & HuggingFace / Kaggle Dataset Sync
+
+on:
+  schedule:
+    - cron: "0 4 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-open-dataset:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install PyArrow & optional Hub CLIs in venv
+        run: |
+          python -m venv .venv
+          .venv/bin/pip install --quiet pyarrow huggingface_hub kaggle
+
+      - name: Verify live folkroom.org endpoints & refresh Croissant / Parquet check
+        run: |
+          curl -fsSL "https://folkroom.org/api/v1/export?format=croissant" -o /tmp/live-croissant.json
+          curl -fsSL "https://folkroom.org/api/oai?verb=Identify" -o /tmp/live-oai.xml
+          .venv/bin/python -c '
+          import pyarrow.parquet as pq
+          t = pq.read_table("folkroom-living-traditions-120.parquet")
+          print("Verified Parquet rows:", t.num_rows, "columns:", len(t.column_names))
+          assert t.num_rows >= 120
+          '
+
+      - name: Mirror to Hugging Face Hub (when HF_TOKEN secret is configured)
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: |
+          if [ -n "$HF_TOKEN" ]; then
+            .venv/bin/huggingface-cli upload folkroom/living-traditions-v1 . . --repo-type dataset --exclude ".git/*" ".github/*" ".venv/*"
+          else
+            echo "HF_TOKEN secret not configured; skipping automated Hugging Face push."
+          fi
+
+      - name: Mirror to Kaggle Datasets (when KAGGLE_USERNAME & KAGGLE_KEY are configured)
+        env:
+          KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+          KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+        run: |
+          if [ -n "$KAGGLE_USERNAME" ] && [ -n "$KAGGLE_KEY" ]; then
+            mkdir -p /tmp/kaggle-bundle
+            cp folkroom-living-traditions-120.csv folkroom-living-traditions-120.jsonl folkroom-living-traditions-120.parquet croissant.json dataset-metadata.json README.md /tmp/kaggle-bundle/
+            .venv/bin/kaggle datasets version -p /tmp/kaggle-bundle -m "Automated weekly sync from folkroom.org"
+          else
+            echo "Kaggle secrets not configured; skipping automated Kaggle push."
+          fi

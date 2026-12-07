@@ -41,19 +41,21 @@
   "@type": "sc:Dataset",
   "name": "Folkroom Living Cultural Traditions & Vitality Dataset",
   "conformsTo": "http://mlcommons.org/croissant/1.0",
-  "description": "Open-access CC BY-SA 4.0 dataset of 120 flagship living cultural traditions across all 6 inhabited continents and 7 heritage disciplines, cross-linked 100% with verified Wikidata QIDs, UNESCO ICH statuses, IUCN-modeled vitality tiers, geographic coordinates, instruments, and materials.",
+  "description": "Open-access CC BY-SA 4.0 dataset of 120 flagship living cultural traditions across all 6 inhabited continents and 7 heritage disciplines, cross-linked 100% with verified Wikidata QIDs, UNESCO ICH statuses, IUCN-modeled vitality tiers, geographic coordinates, IIIF Presentation 3.0 manifests, OAI-PMH 2.0 identifiers, instruments, and materials.",
   "license": "https://creativecommons.org/licenses/by-sa/4.0/",
   "url": "https://folkroom.org/data",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "datePublished": "2026-11-22",
-  "dateModified": "2026-12-03",
+  "dateModified": "2026-12-07",
   "sameAs": [
     "https://www.wikidata.org/wiki/Q142154447",
     "https://doi.org/10.5281/zenodo.24751326",
+    "https://doi.org/10.5281/zenodo.24751325",
     "https://huggingface.co/datasets/folkroom/living-traditions-v1",
-    "https://www.kaggle.com/datasets/folkroom/folkroom-living-cultural-traditions-v1-0"
+    "https://www.kaggle.com/datasets/folkroom/folkroom-living-cultural-traditions-v1-0",
+    "https://github.com/akshaykrsingh25/folkroom-open-data"
   ],
-  "citeAs": "@dataset{folkroom_2026_living_traditions, author={{Folkroom Editorial & Ethnographic Collective}}, title={Folkroom Living Cultural Traditions & Vitality Dataset}, year={2026}, version={1.1.0}, publisher={Zenodo / folkroom.org}, doi={10.5281/zenodo.24751326}, url={https://folkroom.org/data}}",
+  "citeAs": "@dataset{folkroom_2026_living_traditions, author={{Folkroom Editorial & Ethnographic Collective}}, title={Folkroom Living Cultural Traditions & Vitality Dataset}, year={2026}, version={1.2.0}, publisher={Zenodo / folkroom.org}, doi={10.5281/zenodo.24751325}, url={https://folkroom.org/data}}",
   "creator": {
     "@type": "sc:Organization",
     "name": "Folkroom Editorial, Design & Engineering Collective",
@@ -66,7 +68,7 @@
       "name": "folkroom-living-traditions-120.csv",
       "contentUrl": "https://folkroom.org/api/v1/export?format=csv",
       "encodingFormat": "text/csv",
-      "sha256": "e3bb4642c574ef42d581be784bbc7fb91f3fa83aed7b92179a8ba7dffb269038"
+      "sha256": "26adaa566414157cba74d396d45838047e9c81b95ac1ab569317a0eb4cbd38dc"
     },
     {
       "@type": "cr:FileObject",
@@ -74,7 +76,15 @@
       "name": "folkroom-living-traditions-120.jsonl",
       "contentUrl": "https://folkroom.org/api/v1/export?format=jsonl",
       "encodingFormat": "application/x-ndjson",
-      "sha256": "55f4b7d0111d880390f19dc54e086e440ffec30f08d4f0ff9e153b9ac1031863"
+      "sha256": "dfe344c7e3377ffa14f9417ae245f81479084e4e1f47f8b9a7b4a87dfc175751"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "living-traditions-parquet",
+      "name": "folkroom-living-traditions-120.parquet",
+      "contentUrl": "https://folkroom.org/api/v1/export?format=parquet",
+      "encodingFormat": "application/vnd.apache.parquet",
+      "sha256": "d2c62f31d1c568deed642def0c1984929d82190497e3b69e1abb0bf176338066"
     }
   ],
   "recordSet": [
@@ -233,6 +243,21 @@
             },
             "extract": {
               "column": "canonical_url"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "living_traditions/iiif_manifest_url",
+          "name": "iiif_manifest_url",
+          "description": "IIIF Presentation 3.0 manifest URL for museum viewers (Mirador/Universal Viewer)",
+          "dataType": "sc:URL",
+          "source": {
+            "fileObject": {
+              "@id": "living-traditions-csv"
+            },
+            "extract": {
+              "column": "iiif_manifest_url"
             }
           }
         }

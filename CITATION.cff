@@ -1,26 +1,26 @@
 cff-version: 1.2.0
-title: "Folkroom Living Cultural Traditions & Vitality Dataset (v1.1.0)"
-message: "If you use this dataset in research, education, or AI evaluation, please cite folkroom.org via DOI 10.5281/zenodo.24751326 under CC BY-SA 4.0."
+title: "Folkroom Living Cultural Traditions & Vitality Dataset (v1.2.0)"
+message: "If you use this dataset in research, education, or AI evaluation, please cite folkroom.org via Concept DOI 10.5281/zenodo.24751325 under CC BY-SA 4.0."
 type: dataset
-doi: "10.5281/zenodo.24751326"
+doi: "10.5281/zenodo.24751325"
 identifiers:
   - type: doi
-    value: "10.5281/zenodo.24751326"
-    description: "Zenodo archival deposit"
-  - type: doi
     value: "10.5281/zenodo.24751325"
-    description: "Concept DOI resolving to all versions"
+    description: "Zenodo Concept DOI resolving to latest version"
+  - type: doi
+    value: "10.5281/zenodo.24751326"
+    description: "Zenodo v1 archival deposit"
   - type: doi
     value: "10.34740/kaggle/dsv/23310401"
     description: "Kaggle DataCite DOI"
 authors:
   - name: "Folkroom Editorial & Ethnographic Collective"
     website: "https://folkroom.org"
-version: "1.1.0"
-date-released: "2026-12-03"
+version: "1.2.0"
+date-released: "2026-12-07"
 license: CC-BY-SA-4.0
 url: "https://folkroom.org/data"
-repository-code: "https://folkroom.org/api/openapi.json"
+repository-code: "https://github.com/akshaykrsingh25/folkroom-open-data"
 keywords:
   - intangible cultural heritage
   - folk traditions
@@ -30,3 +30,6 @@ keywords:
   - living heritage
   - Wikidata
   - Croissant
+  - Apache Parquet
+  - OAI-PMH
+  - IIIF

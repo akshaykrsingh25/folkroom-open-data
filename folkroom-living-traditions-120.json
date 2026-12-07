@@ -1,6 +1,6 @@
 {
   "dataset": "Folkroom Flagship Living Traditions Dataset",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "doi": "10.5281/zenodo.24751326",
   "doi_url": "https://doi.org/10.5281/zenodo.24751326",
   "concept_doi": "10.5281/zenodo.24751325",
@@ -8,14 +8,36 @@
   "huggingface_url": "https://huggingface.co/datasets/folkroom/living-traditions-v1",
   "kaggle_url": "https://www.kaggle.com/datasets/folkroom/folkroom-living-cultural-traditions-v1-0",
   "kaggle_doi": "10.34740/kaggle/dsv/23310401",
-  "released_at": "2026-12-03",
+  "github_open_data_url": "https://github.com/akshaykrsingh25/folkroom-open-data",
+  "released_at": "2026-12-07",
   "publisher": "folkroom.org",
   "publisher_wikidata_qid": "Q142154447",
   "homepage": "https://folkroom.org/data",
   "mcp_endpoint": "https://folkroom.org/api/mcp",
+  "oai_pmh_endpoint": "https://folkroom.org/api/oai?verb=Identify",
+  "iiif_manifest_template": "https://folkroom.org/api/iiif/{slug}/manifest.json",
+  "parquet_url": "https://folkroom.org/api/v1/export?format=parquet",
   "croissant_url": "https://folkroom.org/api/v1/export?format=croissant",
   "license": "CC BY-SA 4.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "supported_languages_count": 15,
+  "supported_languages": [
+    "en",
+    "hi",
+    "ta",
+    "bn",
+    "es",
+    "fr",
+    "pt",
+    "ja",
+    "ko",
+    "id",
+    "ar",
+    "zh",
+    "de",
+    "sw",
+    "tr"
+  ],
   "record_count": 120,
   "wikidata_coverage_count": 120,
   "records": [
@@ -53,6 +75,8 @@
       "wikidata_qid": "Q839500",
       "wikidata_url": "https://www.wikidata.org/wiki/Q839500",
       "canonical_url": "https://folkroom.org/art-forms/kathakali",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/kathakali/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/kathakali",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -88,6 +112,8 @@
       "wikidata_qid": "Q1165268",
       "wikidata_url": "https://www.wikidata.org/wiki/Q1165268",
       "canonical_url": "https://folkroom.org/art-forms/danza-de-los-voladores",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/danza-de-los-voladores/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/danza-de-los-voladores",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -123,6 +149,8 @@
       "wikidata_qid": "Q12524367",
       "wikidata_url": "https://www.wikidata.org/wiki/Q12524367",
       "canonical_url": "https://folkroom.org/art-forms/wayang-kulit",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/wayang-kulit/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/wayang-kulit",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -159,6 +187,8 @@
       "wikidata_qid": "Q12215629",
       "wikidata_url": "https://www.wikidata.org/wiki/Q12215629",
       "canonical_url": "https://folkroom.org/art-forms/al-sadu-weaving",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/al-sadu-weaving/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/al-sadu-weaving",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -194,6 +224,8 @@
       "wikidata_qid": "Q5221455",
       "wikidata_url": "https://www.wikidata.org/wiki/Q5221455",
       "canonical_url": "https://folkroom.org/art-forms/danza-de-tijeras",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/danza-de-tijeras/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/danza-de-tijeras",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -231,6 +263,8 @@
       "wikidata_qid": "Q1071518",
       "wikidata_url": "https://www.wikidata.org/wiki/Q1071518",
       "canonical_url": "https://folkroom.org/art-forms/chhau-dance",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/chhau-dance/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/chhau-dance",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -264,6 +298,8 @@
       "wikidata_qid": "Q2367252",
       "wikidata_url": "https://www.wikidata.org/wiki/Q2367252",
       "canonical_url": "https://folkroom.org/art-forms/saman",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/saman/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/saman",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -302,6 +338,8 @@
       "wikidata_qid": "Q159452",
       "wikidata_url": "https://www.wikidata.org/wiki/Q159452",
       "canonical_url": "https://folkroom.org/art-forms/capoeira",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/capoeira/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/capoeira",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -335,6 +373,8 @@
       "wikidata_qid": "Q338450",
       "wikidata_url": "https://www.wikidata.org/wiki/Q338450",
       "canonical_url": "https://folkroom.org/art-forms/tango",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/tango/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/tango",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -372,6 +412,8 @@
       "wikidata_qid": "Q3574796",
       "wikidata_url": "https://www.wikidata.org/wiki/Q3574796",
       "canonical_url": "https://folkroom.org/art-forms/zaouli",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/zaouli/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/zaouli",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -407,6 +449,8 @@
       "wikidata_qid": "Q243170",
       "wikidata_url": "https://www.wikidata.org/wiki/Q243170",
       "canonical_url": "https://folkroom.org/art-forms/bunraku",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/bunraku/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/bunraku",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -439,6 +483,8 @@
       "wikidata_qid": "Q81105",
       "wikidata_url": "https://www.wikidata.org/wiki/Q81105",
       "canonical_url": "https://folkroom.org/art-forms/ca-tru",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/ca-tru/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/ca-tru",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -476,6 +522,8 @@
       "wikidata_qid": "Q5263743",
       "wikidata_url": "https://www.wikidata.org/wiki/Q5263743",
       "canonical_url": "https://folkroom.org/art-forms/reog",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/reog/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/reog",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -512,6 +560,8 @@
       "wikidata_qid": "Q5221451",
       "wikidata_url": "https://www.wikidata.org/wiki/Q5221451",
       "canonical_url": "https://folkroom.org/art-forms/danza-de-los-viejitos",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/danza-de-los-viejitos/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/danza-de-los-viejitos",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -548,6 +598,8 @@
       "wikidata_qid": "Q6351763",
       "wikidata_url": "https://www.wikidata.org/wiki/Q6351763",
       "canonical_url": "https://folkroom.org/art-forms/kalbelia",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/kalbelia/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/kalbelia",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -582,6 +634,8 @@
       "wikidata_qid": "Q6783397",
       "wikidata_url": "https://www.wikidata.org/wiki/Q6783397",
       "canonical_url": "https://folkroom.org/art-forms/maskarada-of-soule",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/maskarada-of-soule/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/maskarada-of-soule",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -615,6 +669,8 @@
       "wikidata_qid": "Q9764",
       "wikidata_url": "https://www.wikidata.org/wiki/Q9764",
       "canonical_url": "https://folkroom.org/art-forms/flamenco",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/flamenco/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/flamenco",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -651,6 +707,8 @@
       "wikidata_qid": "Q1533184",
       "wikidata_url": "https://www.wikidata.org/wiki/Q1533184",
       "canonical_url": "https://folkroom.org/art-forms/gnawa",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/gnawa/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/gnawa",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -683,6 +741,8 @@
       "wikidata_qid": "Q113025278",
       "wikidata_url": "https://www.wikidata.org/wiki/Q113025278",
       "canonical_url": "https://folkroom.org/art-forms/georgian-polyphonic-singing",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/georgian-polyphonic-singing/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/georgian-polyphonic-singing",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -718,6 +778,8 @@
       "wikidata_qid": "Q5587904",
       "wikidata_url": "https://www.wikidata.org/wiki/Q5587904",
       "canonical_url": "https://folkroom.org/art-forms/gotipua",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/gotipua/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/gotipua",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -752,6 +814,8 @@
       "wikidata_qid": "Q4664265",
       "wikidata_url": "https://www.wikidata.org/wiki/Q4664265",
       "canonical_url": "https://folkroom.org/art-forms/abbots-bromley-horn-dance",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/abbots-bromley-horn-dance/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/abbots-bromley-horn-dance",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -786,6 +850,8 @@
       "wikidata_qid": "Q1455932",
       "wikidata_url": "https://www.wikidata.org/wiki/Q1455932",
       "canonical_url": "https://folkroom.org/art-forms/frevo",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/frevo/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/frevo",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -824,6 +890,8 @@
       "wikidata_qid": "Q194492",
       "wikidata_url": "https://www.wikidata.org/wiki/Q194492",
       "canonical_url": "https://folkroom.org/art-forms/gamelan",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/gamelan/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/gamelan",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -859,6 +927,8 @@
       "wikidata_qid": "Q6361073",
       "wikidata_url": "https://www.wikidata.org/wiki/Q6361073",
       "canonical_url": "https://folkroom.org/art-forms/kanjeevaram-silk-weaving",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/kanjeevaram-silk-weaving/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/kanjeevaram-silk-weaving",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -891,6 +961,8 @@
       "wikidata_qid": "Q1641463",
       "wikidata_url": "https://www.wikidata.org/wiki/Q1641463",
       "canonical_url": "https://folkroom.org/art-forms/koodiyattam",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/koodiyattam/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/koodiyattam",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -923,6 +995,8 @@
       "wikidata_qid": "Q2547125",
       "wikidata_url": "https://www.wikidata.org/wiki/Q2547125",
       "canonical_url": "https://folkroom.org/art-forms/madhubani-painting",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/madhubani-painting/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/madhubani-painting",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -932,7 +1006,7 @@
       "title": "Bhuta Kola",
       "native_name": "ಭೂತ ಕೋಲ",
       "native_lang": "tcy",
-      "discipline": "food",
+      "discipline": "dance",
       "place": "Tulu Nadu, Coastal Karnataka",
       "country": "India",
       "country_code": "IN",
@@ -958,6 +1032,8 @@
       "wikidata_qid": "Q4902233",
       "wikidata_url": "https://www.wikidata.org/wiki/Q4902233",
       "canonical_url": "https://folkroom.org/art-forms/bhuta-kola",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/bhuta-kola/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/bhuta-kola",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -993,6 +1069,8 @@
       "wikidata_qid": "Q585969",
       "wikidata_url": "https://www.wikidata.org/wiki/Q585969",
       "canonical_url": "https://folkroom.org/art-forms/mandinka-kora",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/mandinka-kora/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/mandinka-kora",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -1029,6 +1107,8 @@
       "wikidata_qid": "Q882985",
       "wikidata_url": "https://www.wikidata.org/wiki/Q882985",
       "canonical_url": "https://folkroom.org/art-forms/garba",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/garba/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/garba",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -1065,6 +1145,8 @@
       "wikidata_qid": "Q3351768",
       "wikidata_url": "https://www.wikidata.org/wiki/Q3351768",
       "canonical_url": "https://folkroom.org/art-forms/bihu-dance",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/bihu-dance/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/bihu-dance",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -1102,6 +1184,8 @@
       "wikidata_qid": "Q1639582",
       "wikidata_url": "https://www.wikidata.org/wiki/Q1639582",
       "canonical_url": "https://folkroom.org/art-forms/theyyam",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/theyyam/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/theyyam",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -1138,6 +1222,8 @@
       "wikidata_qid": "Q4901494",
       "wikidata_url": "https://www.wikidata.org/wiki/Q4901494",
       "canonical_url": "https://folkroom.org/art-forms/bhavai-dance",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/bhavai-dance/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/bhavai-dance",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -1174,6 +1260,8 @@
       "wikidata_qid": "Q5094924",
       "wikidata_url": "https://www.wikidata.org/wiki/Q5094924",
       "canonical_url": "https://folkroom.org/art-forms/chholiya",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/chholiya/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/chholiya",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -1206,6 +1294,8 @@
       "wikidata_qid": "Q12242512",
       "wikidata_url": "https://www.wikidata.org/wiki/Q12242512",
       "canonical_url": "https://folkroom.org/art-forms/mizmar",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/mizmar/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/mizmar",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -1237,6 +1327,8 @@
       "wikidata_qid": "Q2904995",
       "wikidata_url": "https://www.wikidata.org/wiki/Q2904995",
       "canonical_url": "https://folkroom.org/art-forms/biyelgee",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/biyelgee/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/biyelgee",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -1272,6 +1364,8 @@
       "wikidata_qid": "Q7708495",
       "wikidata_url": "https://www.wikidata.org/wiki/Q7708495",
       "canonical_url": "https://folkroom.org/art-forms/zapotec-pedal-loom-weaving",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/zapotec-pedal-loom-weaving/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/zapotec-pedal-loom-weaving",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -1304,6 +1398,8 @@
       "wikidata_qid": "Q2624660",
       "wikidata_url": "https://www.wikidata.org/wiki/Q2624660",
       "canonical_url": "https://folkroom.org/art-forms/pattachitra-scroll-painting",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/pattachitra-scroll-painting/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/pattachitra-scroll-painting",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -1339,6 +1435,8 @@
       "wikidata_qid": "Q4242642",
       "wikidata_url": "https://www.wikidata.org/wiki/Q4242642",
       "canonical_url": "https://folkroom.org/art-forms/channapatna-lacquer-turning",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/channapatna-lacquer-turning/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/channapatna-lacquer-turning",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -1376,6 +1474,8 @@
       "wikidata_qid": "Q226887",
       "wikidata_url": "https://www.wikidata.org/wiki/Q226887",
       "canonical_url": "https://folkroom.org/art-forms/noh",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/noh/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/noh",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -1412,6 +1512,8 @@
       "wikidata_qid": "Q199701",
       "wikidata_url": "https://www.wikidata.org/wiki/Q199701",
       "canonical_url": "https://folkroom.org/art-forms/kabuki",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/kabuki/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/kabuki",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -1447,6 +1549,8 @@
       "wikidata_qid": "Q185676",
       "wikidata_url": "https://www.wikidata.org/wiki/Q185676",
       "canonical_url": "https://folkroom.org/art-forms/fado",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/fado/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/fado",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -1484,6 +1588,8 @@
       "wikidata_qid": "Q464129",
       "wikidata_url": "https://www.wikidata.org/wiki/Q464129",
       "canonical_url": "https://folkroom.org/art-forms/mariachi",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/mariachi/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/mariachi",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -1521,6 +1627,8 @@
       "wikidata_qid": "Q309256",
       "wikidata_url": "https://www.wikidata.org/wiki/Q309256",
       "canonical_url": "https://folkroom.org/art-forms/indigenous-festivity-dedicated-to-the-dead",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/indigenous-festivity-dedicated-to-the-dead/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/indigenous-festivity-dedicated-to-the-dead",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -1557,6 +1665,8 @@
       "wikidata_qid": "Q7678980",
       "wikidata_url": "https://www.wikidata.org/wiki/Q7678980",
       "canonical_url": "https://folkroom.org/art-forms/talavera-pottery",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/talavera-pottery/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/talavera-pottery",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -1593,6 +1703,8 @@
       "wikidata_qid": "Q6981670",
       "wikidata_url": "https://www.wikidata.org/wiki/Q6981670",
       "canonical_url": "https://folkroom.org/art-forms/navajo-weaving",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/navajo-weaving/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/navajo-weaving",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -1630,6 +1742,8 @@
       "wikidata_qid": "Q335101",
       "wikidata_url": "https://www.wikidata.org/wiki/Q335101",
       "canonical_url": "https://folkroom.org/art-forms/peking-opera",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/peking-opera/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/peking-opera",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -1664,6 +1778,8 @@
       "wikidata_qid": "Q482981",
       "wikidata_url": "https://www.wikidata.org/wiki/Q482981",
       "canonical_url": "https://folkroom.org/art-forms/pansori",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/pansori/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/pansori",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -1700,6 +1816,8 @@
       "wikidata_qid": "Q1408378",
       "wikidata_url": "https://www.wikidata.org/wiki/Q1408378",
       "canonical_url": "https://folkroom.org/art-forms/fest-noz",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/fest-noz/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/fest-noz",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -1735,6 +1853,8 @@
       "wikidata_qid": "Q178933",
       "wikidata_url": "https://www.wikidata.org/wiki/Q178933",
       "canonical_url": "https://folkroom.org/art-forms/hardingfele",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/hardingfele/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/hardingfele",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -1772,6 +1892,8 @@
       "wikidata_qid": "Q220971",
       "wikidata_url": "https://www.wikidata.org/wiki/Q220971",
       "canonical_url": "https://folkroom.org/art-forms/marimba-music-of-colombia-and-ecuador",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/marimba-music-of-colombia-and-ecuador/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/marimba-music-of-colombia-and-ecuador",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -1808,6 +1930,8 @@
       "wikidata_qid": "Q12414569",
       "wikidata_url": "https://www.wikidata.org/wiki/Q12414569",
       "canonical_url": "https://folkroom.org/art-forms/la-bachata",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/la-bachata/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/la-bachata",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -1844,6 +1968,8 @@
       "wikidata_qid": "Q909011",
       "wikidata_url": "https://www.wikidata.org/wiki/Q909011",
       "canonical_url": "https://folkroom.org/art-forms/karagoz",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/karagoz/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/karagoz",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -1880,6 +2006,8 @@
       "wikidata_qid": "Q614541",
       "wikidata_url": "https://www.wikidata.org/wiki/Q614541",
       "canonical_url": "https://folkroom.org/art-forms/ebru",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/ebru/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/ebru",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -1918,6 +2046,8 @@
       "wikidata_qid": "Q28720171",
       "wikidata_url": "https://www.wikidata.org/wiki/Q28720171",
       "canonical_url": "https://folkroom.org/art-forms/cremona-violin-craftsmanship",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/cremona-violin-craftsmanship/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/cremona-violin-craftsmanship",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -1955,6 +2085,8 @@
       "wikidata_qid": "Q500445",
       "wikidata_url": "https://www.wikidata.org/wiki/Q500445",
       "canonical_url": "https://folkroom.org/art-forms/neapolitan-pizzaiuolo",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/neapolitan-pizzaiuolo/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/neapolitan-pizzaiuolo",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -1990,6 +2122,8 @@
       "wikidata_qid": "Q3595586",
       "wikidata_url": "https://www.wikidata.org/wiki/Q3595586",
       "canonical_url": "https://folkroom.org/art-forms/haka",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/haka/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/haka",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -2027,6 +2161,8 @@
       "wikidata_qid": "Q841285",
       "wikidata_url": "https://www.wikidata.org/wiki/Q841285",
       "canonical_url": "https://folkroom.org/art-forms/kalaripayattu",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/kalaripayattu/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/kalaripayattu",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -2065,6 +2201,8 @@
       "wikidata_qid": "Q811449",
       "wikidata_url": "https://www.wikidata.org/wiki/Q811449",
       "canonical_url": "https://folkroom.org/art-forms/baul-tradition",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/baul-tradition/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/baul-tradition",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -2099,6 +2237,8 @@
       "wikidata_qid": "Q7969499",
       "wikidata_url": "https://www.wikidata.org/wiki/Q7969499",
       "canonical_url": "https://folkroom.org/art-forms/warli-painting",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/warli-painting/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/warli-painting",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -2136,6 +2276,8 @@
       "wikidata_qid": "Q1584013",
       "wikidata_url": "https://www.wikidata.org/wiki/Q1584013",
       "canonical_url": "https://folkroom.org/art-forms/yakshagana",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/yakshagana/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/yakshagana",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -2172,6 +2314,8 @@
       "wikidata_qid": "Q3595586",
       "wikidata_url": "https://www.wikidata.org/wiki/Q3595586",
       "canonical_url": "https://folkroom.org/art-forms/maori-haka",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/maori-haka/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/maori-haka",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -2209,6 +2353,8 @@
       "wikidata_qid": "Q4120716",
       "wikidata_url": "https://www.wikidata.org/wiki/Q4120716",
       "canonical_url": "https://folkroom.org/art-forms/mevlevi-sema",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/mevlevi-sema/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/mevlevi-sema",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -2245,6 +2391,8 @@
       "wikidata_qid": "Q191890",
       "wikidata_url": "https://www.wikidata.org/wiki/Q191890",
       "canonical_url": "https://folkroom.org/art-forms/commedia-dell-arte-venice",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/commedia-dell-arte-venice/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/commedia-dell-arte-venice",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -2281,6 +2429,8 @@
       "wikidata_qid": "Q1332219",
       "wikidata_url": "https://www.wikidata.org/wiki/Q1332219",
       "canonical_url": "https://folkroom.org/art-forms/persian-carpet-weaving",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/persian-carpet-weaving/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/persian-carpet-weaving",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -2318,6 +2468,8 @@
       "wikidata_qid": "Q500445",
       "wikidata_url": "https://www.wikidata.org/wiki/Q500445",
       "canonical_url": "https://folkroom.org/art-forms/art-of-the-neapolitan-pizzaiuolo",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/art-of-the-neapolitan-pizzaiuolo/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/art-of-the-neapolitan-pizzaiuolo",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -2354,6 +2506,8 @@
       "wikidata_qid": "Q1428368",
       "wikidata_url": "https://www.wikidata.org/wiki/Q1428368",
       "canonical_url": "https://folkroom.org/art-forms/kente-weaving-ashanti",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/kente-weaving-ashanti/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/kente-weaving-ashanti",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -2390,6 +2544,8 @@
       "wikidata_qid": "Q1306943",
       "wikidata_url": "https://www.wikidata.org/wiki/Q1306943",
       "canonical_url": "https://folkroom.org/art-forms/harris-tweed-weaving",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/harris-tweed-weaving/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/harris-tweed-weaving",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -2428,6 +2584,8 @@
       "wikidata_qid": "Q543833",
       "wikidata_url": "https://www.wikidata.org/wiki/Q543833",
       "canonical_url": "https://folkroom.org/art-forms/uilleann-piping",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/uilleann-piping/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/uilleann-piping",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -2464,6 +2622,8 @@
       "wikidata_qid": "Q635427",
       "wikidata_url": "https://www.wikidata.org/wiki/Q635427",
       "canonical_url": "https://folkroom.org/art-forms/indonesian-batik",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/indonesian-batik/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/indonesian-batik",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -2501,6 +2661,8 @@
       "wikidata_qid": "Q9794",
       "wikidata_url": "https://www.wikidata.org/wiki/Q9794",
       "canonical_url": "https://folkroom.org/art-forms/reggae-music-jamaica",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/reggae-music-jamaica/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/reggae-music-jamaica",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -2539,6 +2701,8 @@
       "wikidata_qid": "Q2740942",
       "wikidata_url": "https://www.wikidata.org/wiki/Q2740942",
       "canonical_url": "https://folkroom.org/art-forms/kintsugi",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/kintsugi/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/kintsugi",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -2578,6 +2742,8 @@
       "wikidata_qid": "Q723418",
       "wikidata_url": "https://www.wikidata.org/wiki/Q723418",
       "canonical_url": "https://folkroom.org/art-forms/cumbia-colombiana",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/cumbia-colombiana/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/cumbia-colombiana",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -2617,6 +2783,8 @@
       "wikidata_qid": "Q866636",
       "wikidata_url": "https://www.wikidata.org/wiki/Q866636",
       "canonical_url": "https://folkroom.org/art-forms/hawaiian-hula",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/hawaiian-hula/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/hawaiian-hula",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -2654,6 +2822,8 @@
       "wikidata_qid": "Q108757333",
       "wikidata_url": "https://www.wikidata.org/wiki/Q108757333",
       "canonical_url": "https://folkroom.org/art-forms/khoomei-throat-singing",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/khoomei-throat-singing/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/khoomei-throat-singing",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -2693,6 +2863,8 @@
       "wikidata_qid": "Q1156570",
       "wikidata_url": "https://www.wikidata.org/wiki/Q1156570",
       "canonical_url": "https://folkroom.org/art-forms/dabke-dance",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/dabke-dance/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/dabke-dance",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -2731,6 +2903,8 @@
       "wikidata_qid": "Q9300201",
       "wikidata_url": "https://www.wikidata.org/wiki/Q9300201",
       "canonical_url": "https://folkroom.org/art-forms/samba-de-roda",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/samba-de-roda/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/samba-de-roda",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -2766,6 +2940,8 @@
       "wikidata_qid": "Q943526",
       "wikidata_url": "https://www.wikidata.org/wiki/Q943526",
       "canonical_url": "https://folkroom.org/art-forms/castells-catalonia",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/castells-catalonia/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/castells-catalonia",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -2805,6 +2981,8 @@
       "wikidata_qid": "Q213714",
       "wikidata_url": "https://www.wikidata.org/wiki/Q213714",
       "canonical_url": "https://folkroom.org/art-forms/appalachian-bluegrass",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/appalachian-bluegrass/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/appalachian-bluegrass",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -2844,6 +3022,8 @@
       "wikidata_qid": "Q309256",
       "wikidata_url": "https://www.wikidata.org/wiki/Q309256",
       "canonical_url": "https://folkroom.org/art-forms/dia-de-los-muertos",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/dia-de-los-muertos/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/dia-de-los-muertos",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -2881,6 +3061,8 @@
       "wikidata_qid": "Q1467960",
       "wikidata_url": "https://www.wikidata.org/wiki/Q1467960",
       "canonical_url": "https://folkroom.org/art-forms/mbira-dzavadzimu",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/mbira-dzavadzimu/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/mbira-dzavadzimu",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -2916,6 +3098,8 @@
       "wikidata_qid": "Q744327",
       "wikidata_url": "https://www.wikidata.org/wiki/Q744327",
       "canonical_url": "https://folkroom.org/art-forms/sami-joik",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/sami-joik/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/sami-joik",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -2953,6 +3137,8 @@
       "wikidata_qid": "Q388475",
       "wikidata_url": "https://www.wikidata.org/wiki/Q388475",
       "canonical_url": "https://folkroom.org/art-forms/cuban-rumba",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/cuban-rumba/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/cuban-rumba",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -2990,6 +3176,8 @@
       "wikidata_qid": "Q2116707",
       "wikidata_url": "https://www.wikidata.org/wiki/Q2116707",
       "canonical_url": "https://folkroom.org/art-forms/murano-glassblowing",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/murano-glassblowing/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/murano-glassblowing",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -3026,6 +3214,8 @@
       "wikidata_qid": "Q4860878",
       "wikidata_url": "https://www.wikidata.org/wiki/Q4860878",
       "canonical_url": "https://folkroom.org/art-forms/yolngu-bark-painting",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/yolngu-bark-painting/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/yolngu-bark-painting",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -3062,6 +3252,8 @@
       "wikidata_qid": "Q890628",
       "wikidata_url": "https://www.wikidata.org/wiki/Q890628",
       "canonical_url": "https://folkroom.org/art-forms/bogolanfini-mudcloth",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/bogolanfini-mudcloth/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/bogolanfini-mudcloth",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -3097,6 +3289,8 @@
       "wikidata_qid": "Q6983717",
       "wikidata_url": "https://www.wikidata.org/wiki/Q6983717",
       "canonical_url": "https://folkroom.org/art-forms/ndebele-house-painting",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/ndebele-house-painting/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/ndebele-house-painting",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -3133,6 +3327,8 @@
       "wikidata_qid": "Q189046",
       "wikidata_url": "https://www.wikidata.org/wiki/Q189046",
       "canonical_url": "https://folkroom.org/art-forms/fez-zellige",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/fez-zellige/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/fez-zellige",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -3167,6 +3363,8 @@
       "wikidata_qid": "Q1536024",
       "wikidata_url": "https://www.wikidata.org/wiki/Q1536024",
       "canonical_url": "https://folkroom.org/art-forms/tingatinga-painting",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/tingatinga-painting/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/tingatinga-painting",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -3201,6 +3399,8 @@
       "wikidata_qid": "Q123515592",
       "wikidata_url": "https://www.wikidata.org/wiki/Q123515592",
       "canonical_url": "https://folkroom.org/art-forms/tatreez-embroidery",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/tatreez-embroidery/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/tatreez-embroidery",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -3237,6 +3437,8 @@
       "wikidata_qid": "Q1474372",
       "wikidata_url": "https://www.wikidata.org/wiki/Q1474372",
       "canonical_url": "https://folkroom.org/art-forms/azerbaijani-mugham",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/azerbaijani-mugham/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/azerbaijani-mugham",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -3274,6 +3476,8 @@
       "wikidata_qid": "Q678664",
       "wikidata_url": "https://www.wikidata.org/wiki/Q678664",
       "canonical_url": "https://folkroom.org/art-forms/persian-miniature",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/persian-miniature/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/persian-miniature",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -3311,6 +3515,8 @@
       "wikidata_qid": "Q3091180",
       "wikidata_url": "https://www.wikidata.org/wiki/Q3091180",
       "canonical_url": "https://folkroom.org/art-forms/shashmaqam",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/shashmaqam/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/shashmaqam",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -3346,6 +3552,8 @@
       "wikidata_qid": "Q3649330",
       "wikidata_url": "https://www.wikidata.org/wiki/Q3649330",
       "canonical_url": "https://folkroom.org/art-forms/qvevri-winemaking",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/qvevri-winemaking/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/qvevri-winemaking",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -3380,6 +3588,8 @@
       "wikidata_qid": "Q12140171",
       "wikidata_url": "https://www.wikidata.org/wiki/Q12140171",
       "canonical_url": "https://folkroom.org/art-forms/petrykivka-painting",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/petrykivka-painting/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/petrykivka-painting",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -3416,6 +3626,8 @@
       "wikidata_qid": "Q1772945",
       "wikidata_url": "https://www.wikidata.org/wiki/Q1772945",
       "canonical_url": "https://folkroom.org/art-forms/opera-dei-pupi",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/opera-dei-pupi/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/opera-dei-pupi",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -3451,6 +3663,8 @@
       "wikidata_qid": "Q1761551",
       "wikidata_url": "https://www.wikidata.org/wiki/Q1761551",
       "canonical_url": "https://folkroom.org/art-forms/taquile-textile-art",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/taquile-textile-art/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/taquile-textile-art",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -3487,6 +3701,8 @@
       "wikidata_qid": "Q520941",
       "wikidata_url": "https://www.wikidata.org/wiki/Q520941",
       "canonical_url": "https://folkroom.org/art-forms/huichol-wixarika-art",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/huichol-wixarika-art/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/huichol-wixarika-art",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -3524,6 +3740,8 @@
       "wikidata_qid": "Q674493",
       "wikidata_url": "https://www.wikidata.org/wiki/Q674493",
       "canonical_url": "https://folkroom.org/art-forms/kunqu-opera",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/kunqu-opera/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/kunqu-opera",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -3561,6 +3779,8 @@
       "wikidata_qid": "Q747876",
       "wikidata_url": "https://www.wikidata.org/wiki/Q747876",
       "canonical_url": "https://folkroom.org/art-forms/mua-roi-nuoc",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/mua-roi-nuoc/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/mua-roi-nuoc",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -3598,6 +3818,8 @@
       "wikidata_qid": "Q334156",
       "wikidata_url": "https://www.wikidata.org/wiki/Q334156",
       "canonical_url": "https://folkroom.org/art-forms/bharatanatyam-classical-dance",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/bharatanatyam-classical-dance/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/bharatanatyam-classical-dance",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -3634,6 +3856,8 @@
       "wikidata_qid": "Q2014687",
       "wikidata_url": "https://www.wikidata.org/wiki/Q2014687",
       "canonical_url": "https://folkroom.org/art-forms/odissi-classical-dance",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/odissi-classical-dance/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/odissi-classical-dance",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -3669,6 +3893,8 @@
       "wikidata_qid": "Q949256",
       "wikidata_url": "https://www.wikidata.org/wiki/Q949256",
       "canonical_url": "https://folkroom.org/art-forms/kathak-classical-dance",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/kathak-classical-dance/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/kathak-classical-dance",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -3704,6 +3930,8 @@
       "wikidata_qid": "Q512410",
       "wikidata_url": "https://www.wikidata.org/wiki/Q512410",
       "canonical_url": "https://folkroom.org/art-forms/qawwali",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/qawwali/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/qawwali",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -3741,6 +3969,8 @@
       "wikidata_qid": "Q13479601",
       "wikidata_url": "https://www.wikidata.org/wiki/Q13479601",
       "canonical_url": "https://folkroom.org/art-forms/bhangra",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/bhangra/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/bhangra",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -3774,6 +4004,8 @@
       "wikidata_qid": "Q17146207",
       "wikidata_url": "https://www.wikidata.org/wiki/Q17146207",
       "canonical_url": "https://folkroom.org/art-forms/srikalahasti-kalamkari",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/srikalahasti-kalamkari/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/srikalahasti-kalamkari",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -3806,6 +4038,8 @@
       "wikidata_qid": "Q24932451",
       "wikidata_url": "https://www.wikidata.org/wiki/Q24932451",
       "canonical_url": "https://folkroom.org/art-forms/kashmir-kani-pashmina",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/kashmir-kani-pashmina/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/kashmir-kani-pashmina",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -3838,6 +4072,8 @@
       "wikidata_qid": "Q5562697",
       "wikidata_url": "https://www.wikidata.org/wiki/Q5562697",
       "canonical_url": "https://folkroom.org/art-forms/kimjang-korea",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/kimjang-korea/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/kimjang-korea",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -3869,6 +4105,8 @@
       "wikidata_qid": "Q863425",
       "wikidata_url": "https://www.wikidata.org/wiki/Q863425",
       "canonical_url": "https://folkroom.org/art-forms/singapore-hawker-culture",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/singapore-hawker-culture/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/singapore-hawker-culture",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -3900,6 +4138,8 @@
       "wikidata_qid": "Q83357",
       "wikidata_url": "https://www.wikidata.org/wiki/Q83357",
       "canonical_url": "https://folkroom.org/art-forms/origami",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/origami/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/origami",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -3932,6 +4172,8 @@
       "wikidata_qid": "Q178459",
       "wikidata_url": "https://www.wikidata.org/wiki/Q178459",
       "canonical_url": "https://folkroom.org/art-forms/ikebana",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/ikebana/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/ikebana",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -3964,6 +4206,8 @@
       "wikidata_qid": "Q202298",
       "wikidata_url": "https://www.wikidata.org/wiki/Q202298",
       "canonical_url": "https://folkroom.org/art-forms/chanoyu-tea-ceremony",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/chanoyu-tea-ceremony/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/chanoyu-tea-ceremony",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -4000,6 +4244,8 @@
       "wikidata_qid": "Q221769",
       "wikidata_url": "https://www.wikidata.org/wiki/Q221769",
       "canonical_url": "https://folkroom.org/art-forms/taiko-drumming",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/taiko-drumming/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/taiko-drumming",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -4031,6 +4277,8 @@
       "wikidata_qid": "Q167987",
       "wikidata_url": "https://www.wikidata.org/wiki/Q167987",
       "canonical_url": "https://folkroom.org/art-forms/taijiquan",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/taijiquan/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/taijiquan",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -4066,6 +4314,8 @@
       "wikidata_qid": "Q713866",
       "wikidata_url": "https://www.wikidata.org/wiki/Q713866",
       "canonical_url": "https://folkroom.org/art-forms/chinese-lion-dance",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/chinese-lion-dance/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/chinese-lion-dance",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -4098,6 +4348,8 @@
       "wikidata_qid": "Q3179385",
       "wikidata_url": "https://www.wikidata.org/wiki/Q3179385",
       "canonical_url": "https://folkroom.org/art-forms/azulejo-tilework",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/azulejo-tilework/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/azulejo-tilework",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -4133,6 +4385,8 @@
       "wikidata_qid": "Q1865501",
       "wikidata_url": "https://www.wikidata.org/wiki/Q1865501",
       "canonical_url": "https://folkroom.org/art-forms/irish-step-dance",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/irish-step-dance/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/irish-step-dance",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -4169,6 +4423,8 @@
       "wikidata_qid": "Q537750",
       "wikidata_url": "https://www.wikidata.org/wiki/Q537750",
       "canonical_url": "https://folkroom.org/art-forms/djembe-percussion",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/djembe-percussion/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/djembe-percussion",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -4205,6 +4461,8 @@
       "wikidata_qid": "Q191000",
       "wikidata_url": "https://www.wikidata.org/wiki/Q191000",
       "canonical_url": "https://folkroom.org/art-forms/arabic-oud-craftsmanship",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/arabic-oud-craftsmanship/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/arabic-oud-craftsmanship",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -4240,6 +4498,8 @@
       "wikidata_qid": "Q189388",
       "wikidata_url": "https://www.wikidata.org/wiki/Q189388",
       "canonical_url": "https://folkroom.org/art-forms/aboriginal-didgeridoo-songlines",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/aboriginal-didgeridoo-songlines/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/aboriginal-didgeridoo-songlines",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     },
@@ -4272,6 +4532,8 @@
       "wikidata_qid": "Q1546783",
       "wikidata_url": "https://www.wikidata.org/wiki/Q1546783",
       "canonical_url": "https://folkroom.org/art-forms/oaxacan-alebrijes",
+      "iiif_manifest_url": "https://folkroom.org/api/iiif/oaxacan-alebrijes/manifest.json",
+      "oai_identifier": "oai:folkroom.org:art-forms/oaxacan-alebrijes",
       "license": "CC BY-SA 4.0",
       "publisher": "folkroom.org (Wikidata Q142154447)"
     }

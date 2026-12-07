@@ -1,8 +1,8 @@
 {
-  "title": "Folkroom Living Cultural Traditions & Vitality Dataset (v1.1.0)",
+  "title": "Folkroom Living Cultural Traditions & Vitality Dataset (v1.2.0)",
   "upload_type": "dataset",
-  "publication_date": "2026-12-03",
-  "version": "1.1.0",
+  "publication_date": "2026-12-07",
+  "version": "1.2.0",
   "license": "cc-by-sa-4.0",
   "access_right": "open",
   "language": "eng",
@@ -12,7 +12,7 @@
       "affiliation": "folkroom — The Archive of Living Traditions (https://folkroom.org)"
     }
   ],
-  "description": "<p>Structured, open-access dataset of <strong>120 flagship living cultural traditions</strong> across 6 inhabited continents and 7 heritage disciplines curated by <a href=\"https://folkroom.org\">folkroom.org</a> (Wikidata <a href=\"https://www.wikidata.org/wiki/Q142154447\">Q142154447</a>). Includes 100% API-verified Wikidata QIDs, native-script orthography, WGS84 coordinates, IUCN-modeled intergenerational vitality ratings, UNESCO ICH register cross-checks, instruments, materials, and MLCommons Croissant 1.0 metadata under CC BY-SA 4.0.</p>",
+  "description": "<p>Structured, open-access dataset of <strong>120 flagship living cultural traditions</strong> across 6 inhabited continents and 7 heritage disciplines curated by <a href=\"https://folkroom.org\">folkroom.org</a> (Wikidata <a href=\"https://www.wikidata.org/wiki/Q142154447\">Q142154447</a>) in CSV, JSONL, Apache Parquet, and MLCommons Croissant 1.0 JSON-LD. Includes 100% API-verified Wikidata QIDs, native-script orthography across 15 global language editions, WGS84 coordinates, IUCN-modeled intergenerational vitality ratings, UNESCO ICH register cross-checks, OAI-PMH 2.0 harvesting identifiers, IIIF Presentation 3.0 museum manifests, instruments, and materials under CC BY-SA 4.0.</p>",
   "keywords": [
     "intangible cultural heritage",
     "folk traditions",
@@ -22,7 +22,10 @@
     "Wikidata",
     "digital humanities",
     "cultural atlas",
-    "Croissant"
+    "Croissant",
+    "Apache Parquet",
+    "OAI-PMH",
+    "IIIF"
   ],
   "related_identifiers": [
     {
@@ -44,6 +47,11 @@
       "identifier": "10.34740/kaggle/dsv/23310401",
       "relation": "isIdenticalTo",
       "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://github.com/akshaykrsingh25/folkroom-open-data",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
     }
   ]
 }

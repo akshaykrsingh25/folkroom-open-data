@@ -1,11 +1,14 @@
-# Folkroom — Living Cultural Traditions Open Dataset & MCP Server
+# Folkroom — Living Cultural Traditions Open Dataset, Museum APIs & MCP Server
 
 [![License: CC BY-SA 4.0](https://img.shields.io/badge/License-CC_BY--SA_4.0-ef4444.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
-[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24751326-blue)](https://doi.org/10.5281/zenodo.24751326)
+[![Concept DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24751325-blue)](https://doi.org/10.5281/zenodo.24751325)
+[![Kaggle DOI](https://img.shields.io/badge/Kaggle_DOI-10.34740%2Fkaggle%2Fdsv%2F23310401-20beff)](https://www.kaggle.com/datasets/folkroom/folkroom-living-cultural-traditions-v1-0)
 [![Wikidata](https://img.shields.io/badge/Wikidata-Q142154447-006699)](https://www.wikidata.org/wiki/Q142154447)
 [![MCP Server](https://img.shields.io/badge/MCP-Streamable_HTTP_(Zero_Auth)-14b8a6)](https://folkroom.org/.well-known/mcp.json)
+[![OAI-PMH 2.0](https://img.shields.io/badge/OAI--PMH-2.0_(13%2C440%2B_Records)-8b5cf6)](https://folkroom.org/api/oai?verb=Identify)
+[![IIIF 3.0](https://img.shields.io/badge/IIIF-Presentation_3.0-f59e0b)](https://folkroom.org/api/iiif/pansori/manifest.json)
 
-Public open-data companion repository and Model Context Protocol (MCP) configuration for **[folkroom.org](https://folkroom.org)** — the source-cited global archive of **13,440+ living cultural traditions**, master practitioners, acoustic instruments, UNESCO Intangible Cultural Heritage inscriptions, and IUCN-modeled transmission vitality assessments across 42 country editions and 11 languages.
+Public open-data companion repository, museum/library harvesting reference, and Model Context Protocol (MCP) configuration for **[folkroom.org](https://folkroom.org)** — the source-cited global archive of **13,440+ living cultural traditions**, master practitioners, acoustic instruments, UNESCO Intangible Cultural Heritage inscriptions, and IUCN-modeled transmission vitality assessments across 42 country editions and **15 global languages** (`en`, `hi`, `ta`, `bn`, `es`, `fr`, `pt`, `ja`, `ko`, `id`, `ar`, `zh`, `de`, `sw`, `tr`).
 
 > **Editorial Principle ("Sourced or Silent"):** Every factual claim in Folkroom cites a primary bibliographic monograph, Geographical Indication (GI) filing, museum catalogue, or UNESCO dossier. Unverified fields remain explicitly silent rather than synthetically interpolated.
 
@@ -17,8 +20,8 @@ AI agents (Claude Desktop, Claude Code, Cursor, Windsurf, VS Code Copilot, OpenA
 
 - **Remote MCP Endpoint (JSON-RPC 2.0 / Streamable HTTP):** `https://folkroom.org/api/mcp`
 - **Discovery Manifest:** [`https://folkroom.org/.well-known/mcp.json`](https://folkroom.org/.well-known/mcp.json)
-- **OpenAPI 3.1 Specification:** [`https://folkroom.org/api/openapi.json`](https://folkroom.org/api/openapi.json)
-- **LLM Grounding Corpus:** [`https://folkroom.org/llms.txt`](https://folkroom.org/llms.txt) · [`https://folkroom.org/llms-full.txt`](https://folkroom.org/llms-full.txt)
+- **OpenAPI 3.1 Specification (`v1.2.0`):** [`https://folkroom.org/api/openapi.json`](https://folkroom.org/api/openapi.json)
+- **LLM Grounding Corpus (15 Languages):** [`https://folkroom.org/llms.txt`](https://folkroom.org/llms.txt) · [`https://folkroom.org/llms-full.txt`](https://folkroom.org/llms-full.txt)
 
 ### Connect via Streamable HTTP (Claude Code / Cursor / VS Code)
 
@@ -54,93 +57,101 @@ AI agents (Claude Desktop, Claude Code, Cursor, Windsurf, VS Code Copilot, OpenA
 
 ---
 
-## 2. Direct Open Dataset Downloads (No Login Required)
+## 2. Museum, Academic Library & Authority Interoperability
+
+- **OAI-PMH 2.0 Repository Harvester (WorldCat / Europeana / DPLA / OpenAIRE):**
+  - Identify: [`https://folkroom.org/api/oai?verb=Identify`](https://folkroom.org/api/oai?verb=Identify) (alias: `https://folkroom.org/.well-known/oai-pmh`)
+  - Harvest all 13,440+ records with `resumptionToken` pagination: [`https://folkroom.org/api/oai?verb=ListRecords&metadataPrefix=oai_dc`](https://folkroom.org/api/oai?verb=ListRecords&metadataPrefix=oai_dc)
+- **IIIF Presentation 3.0 Manifests (Mirador / Universal Viewer):**
+  - Pattern: `https://folkroom.org/api/iiif/{slug}/manifest.json` (e.g. [`pansori`](https://folkroom.org/api/iiif/pansori/manifest.json), [`kathakali`](https://folkroom.org/api/iiif/kathakali/manifest.json))
+- **Wikidata Authority Control Property Proposal:**
+  - Specification & ready-to-paste MediaWiki wikitext: [`docs/WIKIDATA_PROPERTY_PROPOSAL.md`](./docs/WIKIDATA_PROPERTY_PROPOSAL.md)
+
+---
+
+## 3. Direct Open Dataset Downloads (No Login Required)
 
 | File / Endpoint | Format | Description |
 | :--- | :--- | :--- |
+| [`folkroom-living-traditions-120.parquet`](./folkroom-living-traditions-120.parquet) | Apache Parquet (Snappy) | Typed columnar archive for DuckDB, Polars, PyArrow, Spark, BigQuery & Hugging Face |
 | [`folkroom-living-traditions-120.csv`](./folkroom-living-traditions-120.csv) | CSV (UTF-8) | 120 flagship traditions across 6 continents with 100% API-verified Wikidata QIDs & WGS84 coords |
 | [`folkroom-living-traditions-120.jsonl`](./folkroom-living-traditions-120.jsonl) | JSON Lines | Streaming / Hugging Face `datasets` ready records |
-| [`folkroom-living-traditions-120.json`](./folkroom-living-traditions-120.json) | JSON | Structured array with nested provenance metadata |
-| [`croissant.json`](./croissant.json) | Croissant 1.0 JSON-LD | MLCommons Croissant 1.0 machine-learning dataset descriptor |
+| [`folkroom-living-traditions-120.json`](./folkroom-living-traditions-120.json) | JSON | Structured array with nested provenance & 15-language metadata |
+| [`croissant.json`](./croissant.json) | Croissant 1.0 JSON-LD | MLCommons Croissant 1.0 machine-learning dataset descriptor (`v1.2.0`) |
 | [`wikidata-quickstatements.v1.tsv`](./wikidata-quickstatements.v1.tsv) | TSV | 164 bidirectional Wikidata `P973` ("described at URL") statements |
-| [`https://folkroom.org/api/v1/export?format=csv`](https://folkroom.org/api/v1/export?format=csv) | Live API (CSV) | Real-time export from the live archive (`CORS: *`) |
+| [`docs/WIKIDATA_PROPERTY_PROPOSAL.md`](./docs/WIKIDATA_PROPERTY_PROPOSAL.md) | Markdown | Wikidata External Identifier Property Proposal (`Folkroom tradition ID`) |
+| [`https://folkroom.org/api/v1/export?format=parquet`](https://folkroom.org/api/v1/export?format=parquet) | Live API (Parquet) | Direct Apache Parquet binary download (`CORS: *`) |
+| [`https://folkroom.org/api/v1/export?format=csv`](https://folkroom.org/api/v1/export?format=csv) | Live API (CSV) | Real-time CSV export from the live archive (`CORS: *`) |
 | [`https://folkroom.org/api/v1/export?format=jsonl`](https://folkroom.org/api/v1/export?format=jsonl) | Live API (JSONL) | Real-time JSONL stream (`CORS: *`) |
 | [`https://folkroom.org/api/v1/export?format=croissant`](https://folkroom.org/api/v1/export?format=croissant) | Live API (JSON-LD) | Live MLCommons Croissant 1.0 metadata |
 
-- **Zenodo Permanent DOI:** [10.5281/zenodo.24751326](https://doi.org/10.5281/zenodo.24751326)
+- **Zenodo Concept DOI:** [10.5281/zenodo.24751325](https://doi.org/10.5281/zenodo.24751325) (v1 DOI: [10.5281/zenodo.24751326](https://doi.org/10.5281/zenodo.24751326))
+- **Kaggle Dataset & DataCite DOI:** [10.34740/kaggle/dsv/23310401](https://www.kaggle.com/datasets/folkroom/folkroom-living-cultural-traditions-v1-0)
 - **Hugging Face Dataset:** [`folkroom/living-traditions-v1`](https://huggingface.co/datasets/folkroom/living-traditions-v1)
 - **Portal Data Hub:** [https://folkroom.org/data](https://folkroom.org/data)
 
 ---
 
-# Folkroom Living Cultural Traditions & Vitality Dataset (v1.1.0)
+# Folkroom Living Cultural Traditions & Vitality Dataset (v1.2.0)
 
-Structured, open-access dataset of **120 flagship living cultural traditions** across all 6 inhabited continents and 7 heritage disciplines (*dance, music, textile, craft, painting, food, storytelling*) curated by **[folkroom.org](https://folkroom.org)** (Wikidata [`Q142154447`](https://www.wikidata.org/wiki/Q142154447)) — with **100% verified Wikidata QID coverage (120/120)**.
+Structured, open-access dataset of **120 flagship living cultural traditions** across all 6 inhabited continents, 7 heritage disciplines (*dance, music, textile, craft, painting, food, storytelling*), and **15 global language editions** curated by **[folkroom.org](https://folkroom.org)** (Wikidata [`Q142154447`](https://www.wikidata.org/wiki/Q142154447)) — with **100% verified Wikidata QID coverage (120/120)**, **IIIF Presentation 3.0** museum manifests, and **OAI-PMH 2.0** library harvesting identifiers.
 
-- **Official Zenodo / OpenAIRE DOI:** [`10.5281/zenodo.24751326`](https://doi.org/10.5281/zenodo.24751326) (Concept DOI: [`10.5281/zenodo.24751325`](https://doi.org/10.5281/zenodo.24751325))
+- **Official Zenodo / OpenAIRE Concept DOI:** [`10.5281/zenodo.24751325`](https://doi.org/10.5281/zenodo.24751325) (v1 DOI: [`10.5281/zenodo.24751326`](https://doi.org/10.5281/zenodo.24751326))
 - **Hugging Face Hub Mirror:** [`folkroom/living-traditions-v1`](https://huggingface.co/datasets/folkroom/living-traditions-v1)
-- **Kaggle Dataset & DOI:** [`10.34740/kaggle/dsv/23310401`](https://www.kaggle.com/datasets/folkroom/folkroom-living-cultural-traditions-v1-0)
+- **Kaggle Dataset & DataCite DOI:** [`10.34740/kaggle/dsv/23310401`](https://www.kaggle.com/datasets/folkroom/folkroom-living-cultural-traditions-v1-0)
 - **Live Data & API Portal:** [https://folkroom.org/data](https://folkroom.org/data)
 
 ## Files Included in This Bundle
 
 | File | Standard / Consumer | Description |
 | :--- | :--- | :--- |
-| `folkroom-living-traditions-120.csv` | RFC 4180 UTF-8 CSV | Powers Hugging Face Viewer, pandas, R, DuckDB, and Kaggle |
+| `folkroom-living-traditions-120.parquet` | Apache Parquet (Snappy) | Typed columnar dataset for DuckDB, Polars, PyArrow, Spark, BigQuery, and Hugging Face |
+| `folkroom-living-traditions-120.csv` | RFC 4180 UTF-8 CSV | Powers spreadsheets, pandas, R, DuckDB, and Kaggle |
 | `folkroom-living-traditions-120.jsonl` | JSON Lines (`application/x-ndjson`) | Streaming-ready records for LLM RAG, Spark, and `datasets` |
-| `folkroom-living-traditions-120.json` | Structured JSON | Full dataset with provenance & DOI header |
+| `folkroom-living-traditions-120.json` | Structured JSON | Full dataset with provenance, language matrix & DOI header |
 | `croissant.json` | MLCommons Croissant 1.0 | Machine-actionable JSON-LD for Google Dataset Search & OpenML |
 | `dataset-metadata.json` | Kaggle CLI Schema | 1-command `kaggle datasets version` manifest with column types |
 | `.zenodo.json` | CERN Zenodo Schema | Zenodo REST API & GitHub-Zenodo archival deposit metadata |
 | `CITATION.cff` | Citation File Format 1.2 | GitHub, Zotero & Google Scholar academic citation file |
+| `docs/WIKIDATA_PROPERTY_PROPOSAL.md` | Wikidata Authority Control | Ready-to-submit Wikidata External Identifier Property Proposal specification |
 
-## Quick Start (Python / DuckDB / Hugging Face)
+## Quick Start (Apache Parquet / DuckDB / Python / Hugging Face)
 
 ```python
-from datasets import load_dataset
+import pandas as pd
 
-ds = load_dataset("folkroom/living-traditions-v1", split="train")
-print(ds[0]["title"], ds[0]["wikidata_qid"], ds[0]["canonical_url"])
+df = pd.read_parquet("https://folkroom.org/api/v1/export?format=parquet")
+print(df[["title", "country", "vitality_condition", "wikidata_qid"]].head())
 ```
 
 ```sql
--- Zero-install DuckDB query directly against live folkroom.org CSV endpoint:
+-- Zero-install DuckDB query directly against live folkroom.org Parquet endpoint:
 SELECT title, country, discipline, vitality_condition, wikidata_qid
-FROM read_csv_auto('https://folkroom.org/api/v1/export?format=csv')
+FROM read_parquet('https://folkroom.org/api/v1/export?format=parquet')
 LIMIT 10;
 ```
 
-## 1-Command Maintainer Sync (Hugging Face / Kaggle / Zenodo)
+## Museum, Library & Agentic Interoperability (Zero Auth Required)
 
-```bash
-# Regenerate all 8 files from canonical TypeScript sources:
-node scripts/build-open-dataset.mjs
-
-# Push update to Hugging Face Hub:
-huggingface-cli upload folkroom/living-traditions-v1 data-release/folkroom-living-traditions-v1 . --repo-type dataset
-
-# Push new version to Kaggle:
-kaggle datasets version -p data-release/folkroom-living-traditions-v1 -m "v1.1.0: 100% verified Wikidata QIDs + Croissant 1.0 + JSONL"
-```
-
-## Live API & Agentic Access (Zero Auth Required)
-
+- **OAI-PMH 2.0 Library Harvester (13,440+ records):** `https://folkroom.org/api/oai?verb=Identify` (`/.well-known/oai-pmh`)
+- **IIIF Presentation 3.0 Manifests (Mirador / Universal Viewer):** `https://folkroom.org/api/iiif/{slug}/manifest.json`
 - **Public MCP Server (JSON-RPC 2.0):** `https://folkroom.org/api/mcp`
 - **MLCommons Croissant 1.0 Endpoint:** `https://folkroom.org/api/v1/export?format=croissant`
+- **Apache Parquet Endpoint:** `https://folkroom.org/api/v1/export?format=parquet`
 - **OpenAPI 3.1 Specification:** `https://folkroom.org/api/openapi.json`
-- **LLM Grounding Index:** `https://folkroom.org/llms.txt` & `https://folkroom.org/llms-full.txt`
+- **LLM Grounding Index (15 Languages):** `https://folkroom.org/llms.txt` & `https://folkroom.org/llms-full.txt`
 
 ## Citation
 
 ```bibtex
 @dataset{folkroom_2026_living_traditions,
   author    = {{Folkroom Editorial \& Ethnographic Collective}},
-  title     = {Folkroom Living Cultural Traditions \& Vitality Dataset (v1.1.0)},
+  title     = {Folkroom Living Cultural Traditions \& Vitality Dataset (v1.2.0)},
   year      = {2026},
-  version   = {1.1.0},
+  version   = {1.2.0},
   publisher = {Zenodo / folkroom.org},
-  doi       = {10.5281/zenodo.24751326},
-  url       = {https://doi.org/10.5281/zenodo.24751326}
+  doi       = {10.5281/zenodo.24751325},
+  url       = {https://doi.org/10.5281/zenodo.24751325}
 }
 ```
 
