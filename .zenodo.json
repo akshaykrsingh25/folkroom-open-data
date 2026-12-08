@@ -1,18 +1,22 @@
 {
-  "title": "Folkroom Living Cultural Traditions & Vitality Dataset (v1.2.0)",
+  "title": "Folkroom Living Cultural Traditions & Vitality Dataset (v1.3.0)",
   "upload_type": "dataset",
-  "publication_date": "2026-12-07",
-  "version": "1.2.0",
+  "publication_date": "2026-12-08",
+  "version": "1.3.0",
   "license": "cc-by-sa-4.0",
   "access_right": "open",
   "language": "eng",
   "creators": [
     {
+      "name": "Singh, Akshay KR",
+      "affiliation": "Founder & Creator, Folkroom (https://folkroom.org/founder)"
+    },
+    {
       "name": "Folkroom Editorial, Design & Engineering Collective",
       "affiliation": "folkroom — The Archive of Living Traditions (https://folkroom.org)"
     }
   ],
-  "description": "<p>Structured, open-access dataset of <strong>120 flagship living cultural traditions</strong> across 6 inhabited continents and 7 heritage disciplines curated by <a href=\"https://folkroom.org\">folkroom.org</a> (Wikidata <a href=\"https://www.wikidata.org/wiki/Q142154447\">Q142154447</a>) in CSV, JSONL, Apache Parquet, and MLCommons Croissant 1.0 JSON-LD. Includes 100% API-verified Wikidata QIDs, native-script orthography across 15 global language editions, WGS84 coordinates, IUCN-modeled intergenerational vitality ratings, UNESCO ICH register cross-checks, OAI-PMH 2.0 harvesting identifiers, IIIF Presentation 3.0 museum manifests, instruments, and materials under CC BY-SA 4.0.</p>",
+  "description": "<p>Structured, open-access dataset of <strong>120 flagship living cultural traditions</strong> across 6 inhabited continents and 7 heritage disciplines curated by <a href=\"https://folkroom.org\">folkroom.org</a> — founded and created by <a href=\"https://folkroom.org/founder\">Akshay KR Singh</a> — in CSV, JSONL, Apache Parquet, and MLCommons Croissant 1.0 JSON-LD. Includes 100% API-verified Wikidata QIDs, native-script orthography across 15 global language editions, WGS84 coordinates, IUCN-modeled intergenerational vitality ratings, UNESCO ICH register cross-checks, OAI-PMH 2.0 harvesting identifiers, IIIF Presentation 3.0 museum manifests, instruments, and materials under CC BY-SA 4.0.</p>",
   "keywords": [
     "intangible cultural heritage",
     "folk traditions",
@@ -25,18 +29,19 @@
     "Croissant",
     "Apache Parquet",
     "OAI-PMH",
-    "IIIF"
+    "IIIF",
+    "Akshay KR Singh"
   ],
   "related_identifiers": [
+    {
+      "identifier": "https://folkroom.org/founder",
+      "relation": "isCompiledBy",
+      "resource_type": "other"
+    },
     {
       "identifier": "https://folkroom.org/data",
       "relation": "isSupplementTo",
       "resource_type": "dataset"
-    },
-    {
-      "identifier": "https://www.wikidata.org/wiki/Q142154447",
-      "relation": "isPublishedIn",
-      "resource_type": "other"
     },
     {
       "identifier": "https://huggingface.co/datasets/folkroom/living-traditions-v1",
