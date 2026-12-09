@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "org.folkroom/archive",
+  "title": "Folkroom — Archive of Living Traditions",
+  "description": "Search 13,600+ source-cited living folk traditions, artists, instruments, and UNESCO ICH records.",
+  "version": "1.3.0",
+  "websiteUrl": "https://folkroom.org",
+  "repository": {
+    "url": "https://github.com/akshaykrsingh25/folkroom-open-data",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://folkroom.org/api/mcp"
+    }
+  ]
+}

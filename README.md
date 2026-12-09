@@ -7,6 +7,7 @@
 [![MCP Server](https://img.shields.io/badge/MCP-Streamable_HTTP_(Zero_Auth)-14b8a6)](https://folkroom.org/.well-known/mcp.json)
 [![OAI-PMH 2.0](https://img.shields.io/badge/OAI--PMH-2.0_(13%2C440%2B_Records)-8b5cf6)](https://folkroom.org/api/oai?verb=Identify)
 [![IIIF 3.0](https://img.shields.io/badge/IIIF-Presentation_3.0-f59e0b)](https://folkroom.org/api/iiif/pansori/manifest.json)
+[![Folkroom MCP server](https://glama.ai/mcp/servers/akshaykrsingh25/folkroom-open-data/badges/score.svg)](https://glama.ai/mcp/servers/akshaykrsingh25/folkroom-open-data)
 
 Public open-data companion repository, museum/library harvesting reference, and Model Context Protocol (MCP) configuration for **[folkroom.org](https://folkroom.org)** — founded and created by **[Akshay KR Singh](https://folkroom.org/founder)** ([LinkedIn](https://www.linkedin.com/in/iakshaykrsingh/) · [Instagram](https://www.instagram.com/akshaykrsingh) · [GitHub](https://github.com/akshaykrsingh25)) — the source-cited global archive of **13,600+ living cultural traditions**, master practitioners, acoustic instruments, UNESCO Intangible Cultural Heritage inscriptions, and IUCN-modeled transmission vitality assessments across 160+ countries and **15 global languages** (`en`, `hi`, `ta`, `bn`, `es`, `fr`, `pt`, `ja`, `ko`, `id`, `ar`, `zh`, `de`, `sw`, `tr`).
 
@@ -54,6 +55,14 @@ AI agents (Claude Desktop, Claude Code, Cursor, Windsurf, VS Code Copilot, OpenA
 - `get_tradition_dossier` — Retrieve source-cited dossier, native script, WGS84 coordinates, Wikidata QID, UNESCO status, instruments, materials, and transmission vitality tier for any tradition slug.
 - `list_vitality_red_list` — Filter living traditions by intergenerational transmission vitality (`thriving`, `stable`, `fading`, `critical`).
 - `get_tradition_of_the_day` — Retrieve today's featured global cultural dispatch with primary citations.
+
+
+### Local `stdio` & Glama MCP Directory
+
+You can also run the bundled zero-dependency Node.js `stdio` MCP server locally (`node ./mcp-server/index.mjs` or Docker) or inspect it on [Glama MCP Servers](https://glama.ai/mcp/servers/akshaykrsingh25/folkroom-open-data), where you can:
+
+- browse the server's read-only cultural heritage tools and quality score
+- test queries online using the [MCP Inspector](https://glama.ai/mcp/inspector)
 
 ---
 
