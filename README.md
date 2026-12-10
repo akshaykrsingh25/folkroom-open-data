@@ -168,3 +168,18 @@ LIMIT 10;
 
 Released under **[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)**. Attribute `folkroom.org (Wikidata Q142154447)` with canonical links back to `https://folkroom.org/art-forms/<slug>`.
 
+---
+
+## Interactive Cultural Studios & Public Trust Charter
+
+Beyond raw datasets and APIs, **[folkroom.org](https://folkroom.org)** offers free, zero-tracker interactive cultural tools open to researchers, educators, journalists, and global communities:
+
+- **Interactive World Living Heritage Observatory:** [https://folkroom.org/explore-map](https://folkroom.org/explore-map)
+- **State of Living Heritage 2026 Report:** [https://folkroom.org/report](https://folkroom.org/report)
+- **Country & Indian State Endangered Scorecards (JSON + Web):** [https://folkroom.org/scorecards](https://folkroom.org/scorecards) · `folkroom-endangered-scorecards-2026.json`
+- **Public Hometown Tradition Nomination Board:** [https://folkroom.org/nominate](https://folkroom.org/nominate)
+- **Founding Cultural Advisory Council & Custodian-Verified Seal:** [https://folkroom.org/advisors](https://folkroom.org/advisors)
+- **30-Second Field Voice Room (6 Languages):** [https://folkroom.org/voices](https://folkroom.org/voices)
+- **Artist & Heritage Recognition Certificates:** [https://folkroom.org/recognition](https://folkroom.org/recognition)
+- **60-Second Cultural Resonance Match + Collector PNG:** [https://folkroom.org/match](https://folkroom.org/match)
+- **Daily Cultural Plate Game (EN/HI) & 7-Language Heritage Passports:** [https://folkroom.org/play](https://folkroom.org/play) · [https://folkroom.org/roots](https://folkroom.org/roots)
