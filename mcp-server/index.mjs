@@ -16,7 +16,7 @@ const PROTOCOL_VERSION = "2025-03-26";
 const SERVER_INFO = {
   name: "folkroom-archive",
   title: "Folkroom — Archive of Living Traditions",
-  version: "1.3.0",
+  version: "1.5.0",
   websiteUrl: "https://folkroom.org",
 };
 
@@ -107,6 +107,37 @@ const TOOLS = [
       type: "object",
       properties: {},
     },
+  },
+  {
+    name: "compare_traditions",
+    description: "Compare two living cultural traditions side by side across origin, cultural family, UNESCO status, vitality tier, instruments, materials, and canonical comparison URL.",
+    annotations: { readOnlyHint: true, openWorldHint: false },
+    inputSchema: {
+      type: "object",
+      properties: {
+        slugA: { type: "string", description: "First canonical Folkroom tradition slug." },
+        slugB: { type: "string", description: "Second canonical Folkroom tradition slug." }
+      },
+      required: ["slugA", "slugB"]
+    }
+  },
+  {
+    name: "get_endangered_scorecard",
+    description: "Retrieve Folkroom's 2026 Endangered Heritage Scorecard for any country or Indian state (e.g. kerala, rajasthan, india, japan, mexico).",
+    annotations: { readOnlyHint: true, openWorldHint: false },
+    inputSchema: {
+      type: "object",
+      properties: {
+        region: { type: "string", description: "Country or Indian state name or slug." }
+      },
+      required: ["region"]
+    }
+  },
+  {
+    name: "get_heritage_report",
+    description: "Return live-computed statistics from the Folkroom State of Living Heritage 2026 Report with CERN Zenodo DOI citation.",
+    annotations: { readOnlyHint: true, openWorldHint: false },
+    inputSchema: { type: "object", properties: {} }
   },
 ];
 

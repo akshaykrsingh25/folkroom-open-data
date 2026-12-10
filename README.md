@@ -24,6 +24,14 @@ AI agents (Claude Desktop, Claude Code, Cursor, Windsurf, VS Code Copilot, OpenA
 - **OpenAPI 3.1 Specification (`v1.2.0`):** [`https://folkroom.org/api/openapi.json`](https://folkroom.org/api/openapi.json)
 - **LLM Grounding Corpus (15 Languages):** [`https://folkroom.org/llms.txt`](https://folkroom.org/llms.txt) · [`https://folkroom.org/llms-full.txt`](https://folkroom.org/llms-full.txt)
 
+### 1-Click Install (Cursor, VS Code & Claude Code)
+
+- **Interactive Developer & MCP Hub:** [https://folkroom.org/developers](https://folkroom.org/developers)
+- **Official MCP Registry:** `org.folkroom/archive` ([registry.modelcontextprotocol.io](https://registry.modelcontextprotocol.io/v0/servers?search=folkroom))
+- **Claude Code CLI:** `claude mcp add --transport http folkroom https://folkroom.org/api/mcp`
+- **Cursor 1-Click Deep Link:** `cursor://anysphere.cursor-deeplink/mcp/install?name=folkroom&config=eyJ1cmwiOiJodHRwczovL2ZvbGtyb29tLm9yZy9hcGkvbWNwIn0%3D`
+- **8 Live Zero-Auth Tools:** `search_traditions`, `get_tradition`, `list_by_country`, `get_vitality_red_list`, `get_daily_featured`, `compare_traditions`, `get_endangered_scorecard`, `get_heritage_report`
+
 ### Connect via Streamable HTTP (Claude Code / Cursor / VS Code)
 
 ```json
