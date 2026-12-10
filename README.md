@@ -3,7 +3,7 @@
 [![License: CC BY-SA 4.0](https://img.shields.io/badge/License-CC_BY--SA_4.0-ef4444.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
 [![Concept DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24751325-blue)](https://doi.org/10.5281/zenodo.24751325)
 [![Kaggle DOI](https://img.shields.io/badge/Kaggle_DOI-10.34740%2Fkaggle%2Fdsv%2F23310401-20beff)](https://www.kaggle.com/datasets/folkroom/folkroom-living-cultural-traditions-v1-0)
-[![Wikidata](https://img.shields.io/badge/Wikidata-Q142154447-006699)](https://www.wikidata.org/wiki/Q142154447)
+[![Wikidata](https://img.shields.io/badge/Wikidata-Q142444519-006699)](https://www.wikidata.org/wiki/Q142444519)
 [![MCP Server](https://img.shields.io/badge/MCP-Streamable_HTTP_(Zero_Auth)-14b8a6)](https://folkroom.org/.well-known/mcp.json)
 [![OAI-PMH 2.0](https://img.shields.io/badge/OAI--PMH-2.0_(13%2C440%2B_Records)-8b5cf6)](https://folkroom.org/api/oai?verb=Identify)
 [![IIIF 3.0](https://img.shields.io/badge/IIIF-Presentation_3.0-f59e0b)](https://folkroom.org/api/iiif/pansori/manifest.json)
@@ -103,7 +103,7 @@ You can also run the bundled zero-dependency Node.js `stdio` MCP server locally 
 
 # Folkroom Living Cultural Traditions & Vitality Dataset (v1.3.0)
 
-Structured, open-access dataset of **120 flagship living cultural traditions** across all 6 inhabited continents, 7 heritage disciplines (*dance, music, textile, craft, painting, food, storytelling*), and **15 global language editions** curated by **[folkroom.org](https://folkroom.org)** (Wikidata [`Q142154447`](https://www.wikidata.org/wiki/Q142154447)) — with **100% verified Wikidata QID coverage (120/120)**, **IIIF Presentation 3.0** museum manifests, and **OAI-PMH 2.0** library harvesting identifiers.
+Structured, open-access dataset of **120 flagship living cultural traditions** across all 6 inhabited continents, 7 heritage disciplines (*dance, music, textile, craft, painting, food, storytelling*), and **15 global language editions** curated by **[folkroom.org](https://folkroom.org)** (Wikidata [`Q142444519`](https://www.wikidata.org/wiki/Q142444519)) — with **100% verified Wikidata QID coverage (120/120)**, **IIIF Presentation 3.0** museum manifests, and **OAI-PMH 2.0** library harvesting identifiers.
 
 - **Official Zenodo / OpenAIRE Concept DOI:** [`10.5281/zenodo.24751325`](https://doi.org/10.5281/zenodo.24751325) (v1 DOI: [`10.5281/zenodo.24751326`](https://doi.org/10.5281/zenodo.24751326))
 - **Hugging Face Hub Mirror:** [`folkroom/living-traditions-v1`](https://huggingface.co/datasets/folkroom/living-traditions-v1)
@@ -166,7 +166,7 @@ LIMIT 10;
 
 ## License & Attribution
 
-Released under **[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)**. Attribute `folkroom.org (Wikidata Q142154447)` with canonical links back to `https://folkroom.org/art-forms/<slug>`.
+Released under **[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)**. Attribute `folkroom.org (Wikidata Q142444519)` with canonical links back to `https://folkroom.org/art-forms/<slug>`.
 
 ---
 
