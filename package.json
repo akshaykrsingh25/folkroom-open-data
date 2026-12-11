@@ -1,6 +1,6 @@
 {
   "name": "folkroom-mcp-server",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "description": "Zero-auth Model Context Protocol (MCP) server for Folkroom (folkroom.org) — 8 tools for 13,600+ living folk traditions, comparisons, 2026 Endangered Heritage Scorecards, and UNESCO ICH records.",
   "type": "module",
   "license": "CC-BY-SA-4.0",

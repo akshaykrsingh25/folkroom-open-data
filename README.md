@@ -191,3 +191,11 @@ Beyond raw datasets and APIs, **[folkroom.org](https://folkroom.org)** offers fr
 - **Artist & Heritage Recognition Certificates:** [https://folkroom.org/recognition](https://folkroom.org/recognition)
 - **60-Second Cultural Resonance Match + Collector PNG:** [https://folkroom.org/match](https://folkroom.org/match)
 - **Daily Cultural Plate Game (EN/HI) & 7-Language Heritage Passports:** [https://folkroom.org/play](https://folkroom.org/play) · [https://folkroom.org/roots](https://folkroom.org/roots)
+
+## Release v1.6.0 — All-India 1,186 Artists, 28-State GI-Tags & 10-Tool MCP Server
+
+- **1,186 Wikidata-Verified Indian Artists (31 States & UTs):** `folkroom-indian-artists-1186.csv` & `folkroom-indian-artists-1186.json` — live interactive directory at [folkroom.org/artists/india](https://folkroom.org/artists/india)
+- **All-India 28-State DPIIT GI-Tag Living Crafts Register:** `folkroom-india-gi-tags-2026.csv` & `folkroom-india-gi-tags-2026.json` — live interactive register at [folkroom.org/gi-tags](https://folkroom.org/gi-tags)
+- **2026 State of Living Heritage 4-Page Press Monograph (A4 PDF):** `Folkroom-State-of-Living-Heritage-2026-Report.pdf` — live at [folkroom.org/api/report/pdf](https://folkroom.org/api/report/pdf)
+- **Official MCP Server v1.5.0 / Bridge v1.6.0 (10 Tools):** Added `search_indian_artists` and `lookup_india_gi_tags` to [folkroom.org/api/mcp](https://folkroom.org/api/mcp) & `mcp-server/index.mjs`.
+- **Shareable 1080×1350 State Heritage Pride Cards:** Live PNG generator at `https://folkroom.org/api/state-card?state=Kerala`.

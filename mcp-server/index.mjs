@@ -16,7 +16,7 @@ const PROTOCOL_VERSION = "2025-03-26";
 const SERVER_INFO = {
   name: "folkroom-archive",
   title: "Folkroom — Archive of Living Traditions",
-  version: "1.5.0",
+  version: "1.6.0",
   websiteUrl: "https://folkroom.org",
 };
 
@@ -139,6 +139,35 @@ const TOOLS = [
     annotations: { readOnlyHint: true, openWorldHint: false },
     inputSchema: { type: "object", properties: {} }
   },
+  {
+    name: "search_indian_artists",
+    description: "Search Folkroom's Wikidata-verified directory of 1,186 Indian classical, folk, dance, painting, craft & theatre artists across 31 states & UTs, with state, discipline, and Padma award filters.",
+    annotations: { readOnlyHint: true, openWorldHint: false },
+    inputSchema: {
+      type: "object",
+      properties: {
+        query: { type: "string", description: "Optional artist name, gharana, or city." },
+        state: { type: "string", description: "Optional Indian state or UT (e.g. Kerala, Assam, Uttar Pradesh)." },
+        discipline: { type: "string", description: "Optional discipline: Dance, Classical Music, Folk Music, Painting & Folk Art, Craft & Textile, Theatre, Puppetry & Oral." },
+        awardOnly: { type: "boolean", description: "Return only Padma honourees." },
+        limit: { type: "integer", description: "Max results (1-25, default 10)." }
+      }
+    }
+  },
+  {
+    name: "lookup_india_gi_tags",
+    description: "Lookup official DPIIT Geographical Indication (GI) tagged handlooms, sarees, crafts, paintings, instruments, and culinary heritage across all 28 Indian states & UTs.",
+    annotations: { readOnlyHint: true, openWorldHint: false },
+    inputSchema: {
+      type: "object",
+      properties: {
+        query: { type: "string", description: "Optional craft name or district." },
+        state: { type: "string", description: "Optional Indian state or UT." },
+        category: { type: "string", description: "Optional GI category." },
+        limit: { type: "integer", description: "Max results (1-25, default 10)." }
+      }
+    }
+  },
 ];
 
 function loadBundledRecords() {
@@ -181,6 +210,22 @@ async function forwardToolCall(id, params) {
     out = records.filter((r) => r.vitality_condition === args.condition).slice(0, Number(args.limit) || 15);
   } else if (name === "get_daily_featured") {
     out = records.slice(0, 1);
+  } else if (name === "search_indian_artists") {
+    try {
+      const __dirname = path.dirname(fileURLToPath(import.meta.url));
+      const all = JSON.parse(fs.readFileSync(path.resolve(__dirname, "..", "folkroom-indian-artists-1186.json"), "utf8"));
+      const q = String(args.query || "").toLowerCase();
+      const st = String(args.state || "").toLowerCase();
+      out = all.filter((a) => (!st || a.state.toLowerCase() === st) && (!q || JSON.stringify(a).toLowerCase().includes(q))).slice(0, Number(args.limit) || 10);
+    } catch { out = []; }
+  } else if (name === "lookup_india_gi_tags") {
+    try {
+      const __dirname = path.dirname(fileURLToPath(import.meta.url));
+      const all = JSON.parse(fs.readFileSync(path.resolve(__dirname, "..", "folkroom-india-gi-tags-2026.json"), "utf8"));
+      const q = String(args.query || "").toLowerCase();
+      const st = String(args.state || "").toLowerCase();
+      out = all.filter((g) => (!st || g.state.toLowerCase().includes(st)) && (!q || JSON.stringify(g).toLowerCase().includes(q))).slice(0, Number(args.limit) || 10);
+    } catch { out = []; }
   } else {
     const q = String(args.query || "").toLowerCase();
     out = records.filter((r) => JSON.stringify(r).toLowerCase().includes(q)).slice(0, Number(args.limit) || 8);

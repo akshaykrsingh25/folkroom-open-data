@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "org.folkroom/archive",
   "title": "Folkroom — Archive of Living Traditions",
-  "description": "Zero-auth MCP server with 8 tools for 13,600+ source-cited living folk traditions, 680+ comparison matrices, 2026 Endangered Heritage Scorecards, and UNESCO ICH records.",
-  "version": "1.5.0",
+  "description": "Zero-auth MCP server with 10 tools for 13,600+ source-cited living folk traditions, 1,186 Wikidata-verified Indian artists across 31 states, all 28 Indian states GI tags, 680+ comparison matrices, 2026 Endangered Heritage Scorecards, and UNESCO ICH records.",
+  "version": "1.6.0",
   "websiteUrl": "https://folkroom.org/developers",
   "repository": {
     "url": "https://github.com/akshaykrsingh25/folkroom-open-data",
