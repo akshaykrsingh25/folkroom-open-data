@@ -170,11 +170,15 @@ const TOOLS = [
   },
 ];
 
+function loadBundledJson(filename) {
+  const __dirname = path.dirname(fileURLToPath(import.meta.url));
+  const p = path.resolve(__dirname, "..", filename);
+  return JSON.parse(fs.readFileSync(p, "utf8"));
+}
+
 function loadBundledRecords() {
   try {
-    const __dirname = path.dirname(fileURLToPath(import.meta.url));
-    const p = path.resolve(__dirname, "..", "folkroom-living-traditions-120.json");
-    const raw = JSON.parse(fs.readFileSync(p, "utf8"));
+    const raw = loadBundledJson("folkroom-living-traditions-120.json");
     return Array.isArray(raw.records) ? raw.records : [];
   } catch {
     return [];
@@ -203,32 +207,96 @@ async function forwardToolCall(id, params) {
     out = records.filter((r) => r.slug === args.slug);
   } else if (name === "list_by_country") {
     const q = String(args.country || "").toLowerCase();
-    out = records.filter(
-      (r) => String(r.country_code || "").toLowerCase() === q || String(r.country || "").toLowerCase() === q,
-    ).slice(0, Number(args.limit) || 20);
+    out = records
+      .filter(
+        (r) =>
+          String(r.country_code || "").toLowerCase() === q ||
+          String(r.country || "").toLowerCase() === q,
+      )
+      .slice(0, Number(args.limit) || 20);
   } else if (name === "get_vitality_red_list") {
-    out = records.filter((r) => r.vitality_condition === args.condition).slice(0, Number(args.limit) || 15);
+    out = records
+      .filter((r) => r.vitality_condition === args.condition)
+      .slice(0, Number(args.limit) || 15);
   } else if (name === "get_daily_featured") {
     out = records.slice(0, 1);
+  } else if (name === "compare_traditions") {
+    const a = records.find((r) => r.slug === args.slugA) || null;
+    const b = records.find((r) => r.slug === args.slugB) || null;
+    out = { traditionA: a, traditionB: b };
+  } else if (name === "get_endangered_scorecard") {
+    try {
+      const data = loadBundledJson("folkroom-endangered-scorecards-2026.json");
+      const q = String(args.region || "").trim().toLowerCase();
+      const list = Array.isArray(data.scorecards) ? data.scorecards : [];
+      out =
+        list.find(
+          (s) =>
+            String(s.slug || "").toLowerCase() === q ||
+            String(s.name || "").toLowerCase() === q,
+        ) ||
+        list.filter(
+          (s) =>
+            String(s.slug || "").toLowerCase().includes(q) ||
+            String(s.name || "").toLowerCase().includes(q),
+        );
+    } catch {
+      out = [];
+    }
+  } else if (name === "get_heritage_report") {
+    try {
+      const data = loadBundledJson("folkroom-endangered-scorecards-2026.json");
+      out = {
+        title: data.title,
+        publisher: data.publisher,
+        license: data.license,
+        hubUrl: data.hubUrl,
+        counts: data.counts,
+      };
+    } catch {
+      out = {};
+    }
   } else if (name === "search_indian_artists") {
     try {
-      const __dirname = path.dirname(fileURLToPath(import.meta.url));
-      const all = JSON.parse(fs.readFileSync(path.resolve(__dirname, "..", "folkroom-indian-artists-1186.json"), "utf8"));
+      const all = loadBundledJson("folkroom-indian-artists-1186.json");
       const q = String(args.query || "").toLowerCase();
       const st = String(args.state || "").toLowerCase();
-      out = all.filter((a) => (!st || a.state.toLowerCase() === st) && (!q || JSON.stringify(a).toLowerCase().includes(q))).slice(0, Number(args.limit) || 10);
-    } catch { out = []; }
+      const disc = String(args.discipline || "").toLowerCase();
+      const awardOnly = Boolean(args.awardOnly);
+      out = all
+        .filter(
+          (a) =>
+            (!st || String(a.state || "").toLowerCase() === st) &&
+            (!disc || String(a.discipline || "").toLowerCase() === disc) &&
+            (!awardOnly || (Array.isArray(a.awards) && a.awards.length > 0)) &&
+            (!q || JSON.stringify(a).toLowerCase().includes(q)),
+        )
+        .slice(0, Number(args.limit) || 10);
+    } catch {
+      out = [];
+    }
   } else if (name === "lookup_india_gi_tags") {
     try {
-      const __dirname = path.dirname(fileURLToPath(import.meta.url));
-      const all = JSON.parse(fs.readFileSync(path.resolve(__dirname, "..", "folkroom-india-gi-tags-2026.json"), "utf8"));
+      const all = loadBundledJson("folkroom-india-gi-tags-2026.json");
       const q = String(args.query || "").toLowerCase();
       const st = String(args.state || "").toLowerCase();
-      out = all.filter((g) => (!st || g.state.toLowerCase().includes(st)) && (!q || JSON.stringify(g).toLowerCase().includes(q))).slice(0, Number(args.limit) || 10);
-    } catch { out = []; }
+      const cat = String(args.category || "").toLowerCase();
+      out = all
+        .filter(
+          (g) =>
+            (!st || String(g.state || "").toLowerCase().includes(st)) &&
+            (!cat || String(g.category || "").toLowerCase().includes(cat)) &&
+            (!q || JSON.stringify(g).toLowerCase().includes(q)),
+        )
+        .slice(0, Number(args.limit) || 10);
+    } catch {
+      out = [];
+    }
   } else {
     const q = String(args.query || "").toLowerCase();
-    out = records.filter((r) => JSON.stringify(r).toLowerCase().includes(q)).slice(0, Number(args.limit) || 8);
+    out = records
+      .filter((r) => JSON.stringify(r).toLowerCase().includes(q))
+      .slice(0, Number(args.limit) || 8);
   }
   return {
     jsonrpc: "2.0",

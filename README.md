@@ -30,7 +30,7 @@ AI agents (Claude Desktop, Claude Code, Cursor, Windsurf, VS Code Copilot, OpenA
 - **Official MCP Registry:** `org.folkroom/archive` ([registry.modelcontextprotocol.io](https://registry.modelcontextprotocol.io/v0/servers?search=folkroom))
 - **Claude Code CLI:** `claude mcp add --transport http folkroom https://folkroom.org/api/mcp`
 - **Cursor 1-Click Deep Link:** `cursor://anysphere.cursor-deeplink/mcp/install?name=folkroom&config=eyJ1cmwiOiJodHRwczovL2ZvbGtyb29tLm9yZy9hcGkvbWNwIn0%3D`
-- **8 Live Zero-Auth Tools:** `search_traditions`, `get_tradition`, `list_by_country`, `get_vitality_red_list`, `get_daily_featured`, `compare_traditions`, `get_endangered_scorecard`, `get_heritage_report`
+- **10 Live Zero-Auth Tools:** `search_traditions`, `get_tradition`, `list_by_country`, `get_vitality_red_list`, `get_daily_featured`, `compare_traditions`, `get_endangered_scorecard`, `get_heritage_report`, `search_indian_artists`, `lookup_india_gi_tags`
 
 ### Connect via Streamable HTTP (Claude Code / Cursor / VS Code)
 
@@ -58,11 +58,17 @@ AI agents (Claude Desktop, Claude Code, Cursor, Windsurf, VS Code Copilot, OpenA
 }
 ```
 
-### Exposed MCP Tools
+### Exposed MCP Tools (10)
 - `search_traditions` — Full-text & geographic search across living folk music, dance-drama, textile, craft, painting, culinary, and oral traditions.
-- `get_tradition_dossier` — Retrieve source-cited dossier, native script, WGS84 coordinates, Wikidata QID, UNESCO status, instruments, materials, and transmission vitality tier for any tradition slug.
-- `list_vitality_red_list` — Filter living traditions by intergenerational transmission vitality (`thriving`, `stable`, `fading`, `critical`).
-- `get_tradition_of_the_day` — Retrieve today's featured global cultural dispatch with primary citations.
+- `get_tradition` — Retrieve the source-cited dossier, native script, WGS84 coordinates, Wikidata QID, UNESCO status, instruments, materials, and transmission vitality tier for any tradition slug.
+- `list_by_country` — List verified living traditions documented in Folkroom for any ISO alpha-2 country code or country name.
+- `get_vitality_red_list` — Filter living traditions by IUCN-modeled intergenerational transmission vitality (`thriving`, `stable`, `fading`, `critical`).
+- `get_daily_featured` — Retrieve today's deterministic global featured cultural dispatch with primary citations.
+- `compare_traditions` — Compare two living traditions side by side across origin, cultural family, UNESCO status, vitality tier, instruments, and materials.
+- `get_endangered_scorecard` — Retrieve the 2026 Endangered Heritage Scorecard for any country or Indian state.
+- `get_heritage_report` — Retrieve live-computed statistics from the Folkroom State of Living Heritage 2026 Report with CERN Zenodo DOI citation.
+- `search_indian_artists` — Search 1,186 Wikidata-verified Indian artists across 31 states & UTs with state, discipline, and Padma honour filters.
+- `lookup_india_gi_tags` — Look up official DPIIT Geographical Indication (GI) tagged crafts, handlooms, paintings, instruments, and food heritage across 28 Indian states & UTs.
 
 
 ### Local `stdio` & Glama MCP Directory
