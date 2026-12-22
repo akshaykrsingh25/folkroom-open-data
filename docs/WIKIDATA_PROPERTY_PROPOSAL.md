@@ -1,6 +1,6 @@
 # Wikidata External Identifier Property Proposal — Folkroom Tradition ID
 
-Ready-to-submit specification for proposing a dedicated external identifier property on [`Wikidata:Property proposal/Authority control`](https://www.wikidata.org/wiki/Wikidata:Property_proposal/Authority_control) linking intangible cultural heritage traditions, folk arts, acoustic traditions, and endangered crafts on Wikidata directly to their primary-source dossiers, IIIF Presentation 3.0 museum manifests, and OAI-PMH 2.0 archival records on **[folkroom.org](https://folkroom.org)** (Wikidata [`Q142154447`](https://www.wikidata.org/wiki/Q142154447)).
+Ready-to-submit specification for proposing a dedicated external identifier property on [`Wikidata:Property proposal/Authority control`](https://www.wikidata.org/wiki/Wikidata:Property_proposal/Authority_control) linking intangible cultural heritage traditions, folk arts, acoustic traditions, and endangered crafts on Wikidata directly to their primary-source dossiers, IIIF Presentation 3.0 museum manifests, and OAI-PMH 2.0 archival records on **[folkroom.org](https://folkroom.org)** (Wikidata [`Q142444519`](https://www.wikidata.org/wiki/Q142444519)).
 
 > **Community Etiquette Note:** Per Wikidata policy, property proposals are submitted and discussed manually by human editors on `Wikidata:Property proposal/Authority control`. Never use automated scripts to post proposals.
 
@@ -15,7 +15,7 @@ Ready-to-submit specification for proposing a dedicated external identifier prop
 | **Also known as (aliases)** | `Folkroom art form ID`, `folkroom.org slug`, `Folkroom ID` |
 | **Data type** | External identifier (`external-id`) |
 | **Applicable domain** | Intangible cultural heritage (`Q84036549`), folk art (`Q207694`), music genre (`Q188451`), folk dance (`Q201022`), traditional craft (`Q1207505`), textile art (`Q2573500`), culinary tradition |
-| **Source organization item** | [`Q142154447`](https://www.wikidata.org/wiki/Q142154447) (*folkroom — The Public Archive of Living Traditions*) |
+| **Source organization item** | [`Q142444519`](https://www.wikidata.org/wiki/Q142444519) (*folkroom — The Public Archive of Living Traditions*) |
 | **Formatter URL (`P1630`)** | `https://folkroom.org/art-forms/$1` |
 | **IIIF Manifest Formatter URL** | `https://folkroom.org/api/iiif/$1/manifest.json` |
 | **OAI-PMH 2.0 Record URL** | `https://folkroom.org/api/oai?verb=GetRecord&metadataPrefix=oai_dc&identifier=oai:folkroom.org:art-forms/$1` |
