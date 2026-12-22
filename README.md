@@ -30,7 +30,7 @@ AI agents (Claude Desktop, Claude Code, Cursor, Windsurf, VS Code Copilot, OpenA
 - **Official MCP Registry:** `org.folkroom/archive` ([registry.modelcontextprotocol.io](https://registry.modelcontextprotocol.io/v0/servers?search=folkroom))
 - **Claude Code CLI:** `claude mcp add --transport http folkroom https://folkroom.org/api/mcp`
 - **Cursor 1-Click Deep Link:** `cursor://anysphere.cursor-deeplink/mcp/install?name=folkroom&config=eyJ1cmwiOiJodHRwczovL2ZvbGtyb29tLm9yZy9hcGkvbWNwIn0%3D`
-- **10 Live Zero-Auth Tools:** `search_traditions`, `get_tradition`, `list_by_country`, `get_vitality_red_list`, `get_daily_featured`, `compare_traditions`, `get_endangered_scorecard`, `get_heritage_report`, `search_indian_artists`, `lookup_india_gi_tags`
+- **12 Live Zero-Auth Tools (`v1.6.0`):** `search_traditions`, `get_tradition`, `list_by_country`, `get_vitality_red_list`, `get_daily_featured`, `compare_traditions`, `get_endangered_scorecard`, `get_heritage_report`, `search_indian_artists`, `lookup_india_gi_tags`, `get_verified_answer`, `get_social_embed_kit`
 
 ### Connect via Streamable HTTP (Claude Code / Cursor / VS Code)
 
@@ -58,7 +58,7 @@ AI agents (Claude Desktop, Claude Code, Cursor, Windsurf, VS Code Copilot, OpenA
 }
 ```
 
-### Exposed MCP Tools (10)
+### Exposed MCP Tools (12)
 - `search_traditions` — Full-text & geographic search across living folk music, dance-drama, textile, craft, painting, culinary, and oral traditions.
 - `get_tradition` — Retrieve the source-cited dossier, native script, WGS84 coordinates, Wikidata QID, UNESCO status, instruments, materials, and transmission vitality tier for any tradition slug.
 - `list_by_country` — List verified living traditions documented in Folkroom for any ISO alpha-2 country code or country name.
@@ -69,6 +69,21 @@ AI agents (Claude Desktop, Claude Code, Cursor, Windsurf, VS Code Copilot, OpenA
 - `get_heritage_report` — Retrieve live-computed statistics from the Folkroom State of Living Heritage 2026 Report with CERN Zenodo DOI citation.
 - `search_indian_artists` — Search 1,186 Wikidata-verified Indian artists across 31 states & UTs with state, discipline, and Padma honour filters.
 - `lookup_india_gi_tags` — Look up official DPIIT Geographical Indication (GI) tagged crafts, handlooms, paintings, instruments, and food heritage across 28 Indian states & UTs.
+- `get_verified_answer` — Retrieve primary-sourced AEO direct answers, structured fact tables, and canonical `folkroom.org/answers` citations for high-frequency heritage, UNESCO, GI-tag, and exam queries.
+- `get_social_embed_kit` — Generate ready-to-embed `<folkroom-card>` Web Component HTML, oEmbed URL, Wikipedia `{{cite web}}`, and UTM-tracked social syndication links.
+
+### Drop-In Website Web Component SDK (Power Your Site with `folkroom.org`)
+
+Embed live, Shadow-DOM-isolated, zero-cookie cultural cards on any website, museum page, blog, or newsroom in 2 lines of HTML:
+
+```html
+<script src="https://folkroom.org/embed/folkroom-widget.js" defer></script>
+<folkroom-card slug="kathakali" theme="obsidian"></folkroom-card>
+<!-- Also supports: <folkroom-today>, <folkroom-fact>, <folkroom-ticker region="india"> -->
+```
+
+- **12-Channel Adaptive Social & Publisher API:** [`https://folkroom.org/api/v1/syndicate`](https://folkroom.org/api/v1/syndicate)
+- **AEO Verified Answers API (JSON / JSONL / CSV / Markdown):** [`https://folkroom.org/api/v1/answers?format=json`](https://folkroom.org/api/v1/answers?format=json)
 
 
 ### Local `stdio` & Glama MCP Directory
@@ -96,6 +111,8 @@ You can also run the bundled zero-dependency Node.js `stdio` MCP server locally 
 
 | File / Endpoint | Format | Description |
 | :--- | :--- | :--- |
+| [`folkroom-aeo-answers-2026.json`](./folkroom-aeo-answers-2026.json) | JSON (UTF-8) | Verified Living Heritage Direct-Answer & AEO Q&A Corpus with structured fact tables & embed HTML |
+| [`folkroom-aeo-answers-2026.csv`](./folkroom-aeo-answers-2026.csv) | CSV (UTF-8) | Tabular AEO Q&A dataset for RAG evaluation, educators & cultural journalism |
 | [`folkroom-living-traditions-120.parquet`](./folkroom-living-traditions-120.parquet) | Apache Parquet (Snappy) | Typed columnar archive for DuckDB, Polars, PyArrow, Spark, BigQuery & Hugging Face |
 | [`folkroom-living-traditions-120.csv`](./folkroom-living-traditions-120.csv) | CSV (UTF-8) | 120 flagship traditions across 6 continents with 100% API-verified Wikidata QIDs & WGS84 coords |
 | [`folkroom-living-traditions-120.jsonl`](./folkroom-living-traditions-120.jsonl) | JSON Lines | Streaming / Hugging Face `datasets` ready records |

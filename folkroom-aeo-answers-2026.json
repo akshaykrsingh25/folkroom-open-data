@@ -1,0 +1,2724 @@
+{
+  "schema": "https://folkroom.org/schemas/aeo-answers-v1.json",
+  "provider": "folkroom — The Archive of Living Traditions",
+  "wikidataId": "Q142444519",
+  "license": "CC BY-SA 4.0",
+  "count": 45,
+  "answers": [
+    {
+      "slug": "how-many-classical-dances-in-india",
+      "question": "How many classical dances are recognized in India by Sangeet Natak Akademi?",
+      "shortTitle": "8 Classical Dances of India (Sangeet Natak Akademi)",
+      "category": "indian-classical-folk",
+      "directAnswer": "The Sangeet Natak Akademi officially recognizes eight classical dance forms in India: Bharatanatyam (Tamil Nadu), Kathak (North India), Kathakali (Kerala), Kuchipudi (Andhra Pradesh), Odissi (Odisha), Manipuri (Manipur), Mohiniyattam (Kerala), and Sattriya (Assam). The Ministry of Culture additionally includes Chhau (eastern India) as a ninth classical-status heritage tradition.",
+      "keyFacts": [
+        {
+          "label": "Sangeet Natak Akademi Count",
+          "value": "8 classical dance forms"
+        },
+        {
+          "label": "Ministry of Culture Addition",
+          "value": "Chhau (Mayurbhanj, Purulia, Seraikela)"
+        },
+        {
+          "label": "Newest SNA Addition",
+          "value": "Sattriya (Assam), recognized in 2000"
+        },
+        {
+          "label": "Foundational Treatise",
+          "value": "Bharata Muni's Natyashastra & Abhinaya Darpana"
+        },
+        {
+          "label": "States Represented",
+          "value": "Tamil Nadu, Kerala, Andhra Pradesh, Odisha, Manipur, Assam, UP/Rajasthan"
+        }
+      ],
+      "deepExplanation": [
+        "Indian classical dance traditions trace their aesthetic grammar—nritta (pure rhythm), nritya (expressive storytelling), and natya (dramatic enactment)—to the Natyashastra and Nandikeshvara's Abhinaya Darpana, while evolving distinct regional music, costume, and temple or court lineages.",
+        "Sattriya, originating in the 15th-century Vaishnava sattras (monasteries) founded by Srimanta Sankardeva in Assam, became the eighth form conferred classical status by the Sangeet Natak Akademi in November 2000."
+      ],
+      "relatedLinks": [
+        {
+          "label": "Bharatanatyam Dossier",
+          "href": "/art-forms/bharatanatyam-classical-dance"
+        },
+        {
+          "label": "Kathakali Dossier",
+          "href": "/art-forms/kathakali"
+        },
+        {
+          "label": "Chhau Dance Dossier",
+          "href": "/art-forms/chhau-dance"
+        },
+        {
+          "label": "UPSC Art & Culture Exam Hub",
+          "href": "/exams"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Sangeet Natak Akademi, New Delhi",
+          "url": "https://sangeetnatak.gov.in/"
+        },
+        {
+          "label": "Folkroom Indian Classical & Folk Archive",
+          "url": "https://folkroom.org/states"
+        }
+      ],
+      "examRelevance": "UPSC GS-1 · SSC · UGC-NET",
+      "keywords": [
+        "classical dances of india",
+        "8 classical dances",
+        "sangeet natak akademi",
+        "sattriya"
+      ],
+      "updatedIso": "2026-12-20",
+      "categoryLabel": "Indian Classical & Folk Arts",
+      "canonicalUrl": "https://folkroom.org/answers/how-many-classical-dances-in-india",
+      "embedHtml": "<script src=\"https://folkroom.org/embed/folkroom-widget.js\" defer></script><folkroom-fact slug=\"how-many-classical-dances-in-india\"></folkroom-fact>"
+    },
+    {
+      "slug": "difference-between-kathakali-and-theyyam",
+      "question": "What is the difference between Kathakali and Theyyam of Kerala?",
+      "shortTitle": "Kathakali vs Theyyam (Kerala)",
+      "category": "indian-classical-folk",
+      "directAnswer": "Kathakali is a 17th-century classical dance-drama from southern and central Kerala codified around Natyashastra mudras and epic plays (Mahabharata, Ramayana), whereas Theyyam is a pre-classical ritual shrine performance of northern Malabar (Kannur and Kasaragod) in which hereditary community performers embody local guardian deities inside sacred groves (kavus).",
+      "keyFacts": [
+        {
+          "label": "Region in Kerala",
+          "value": "Kathakali: Thrissur / Central-South · Theyyam: Kannur & Kasaragod (Malabar)"
+        },
+        {
+          "label": "Classification",
+          "value": "Kathakali: Classical dance-drama · Theyyam: Sacred ritual possession theatre"
+        },
+        {
+          "label": "Primary Percussion",
+          "value": "Kathakali: Chenda, Maddalam, Chengila · Theyyam: Chenda, Ilathalam, Kuzhal"
+        },
+        {
+          "label": "Vocal Delivery",
+          "value": "Kathakali: Silent actor + onstage singers · Theyyam: Spoken/chanted Thottam liturgy"
+        },
+        {
+          "label": "Sacred Space",
+          "value": "Kathakali: Temple courtyards & stages · Theyyam: Village kavus (sacred groves)"
+        }
+      ],
+      "deepExplanation": [
+        "While both traditions share Kerala's nocturnal brass oil-lamp aesthetic, elaborate facial makeup, and intense chenda percussion, their social and ritual functions are distinct. Kathakali actors maintain strict silence, enacting literary attakatha verses sung by ponnani and sinkidi vocalists.",
+        "Theyyam (Kaliyattam) encompasses over 400 documented deity forms performed seasonally between October and May by hereditary communities such as Vannan, Malayan, and Velan, serving as living community oracle and ancestral veneration."
+      ],
+      "relatedLinks": [
+        {
+          "label": "Kathakali vs Theyyam Matrix",
+          "href": "/compare/kathakali-vs-theyyam"
+        },
+        {
+          "label": "Kathakali Full Room",
+          "href": "/art-forms/kathakali"
+        },
+        {
+          "label": "Theyyam Full Room",
+          "href": "/art-forms/theyyam"
+        },
+        {
+          "label": "Kerala Heritage Hub",
+          "href": "/states/kerala"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Kerala Kalamandalam Archival Records",
+          "url": "https://folkroom.org/groups/kerala-kalamandalam"
+        },
+        {
+          "label": "Folkroom Comparative Matrix",
+          "url": "https://folkroom.org/compare/kathakali-vs-theyyam"
+        }
+      ],
+      "examRelevance": "UPSC GS-1 · Kerala PSC",
+      "keywords": [
+        "kathakali vs theyyam",
+        "difference between kathakali and theyyam",
+        "kerala ritual art"
+      ],
+      "updatedIso": "2026-12-20",
+      "categoryLabel": "Indian Classical & Folk Arts",
+      "canonicalUrl": "https://folkroom.org/answers/difference-between-kathakali-and-theyyam",
+      "embedHtml": "<script src=\"https://folkroom.org/embed/folkroom-widget.js\" defer></script><folkroom-fact slug=\"difference-between-kathakali-and-theyyam\"></folkroom-fact>"
+    },
+    {
+      "slug": "difference-between-kathakali-and-yakshagana",
+      "question": "How is Yakshagana different from Kathakali?",
+      "shortTitle": "Kathakali vs Yakshagana",
+      "category": "indian-classical-folk",
+      "directAnswer": "Kathakali (Kerala) is a silent, mudra-codified classical dance-drama with sung Malayalam/Manipravalam poetry, whereas Yakshagana (coastal Karnataka and Kasaragod) is a vibrant nocturnal folk-classical theatre where actors speak improvised Kannada or Tulu dialogue alongside the Bhagavata narrator, accompanied by chande and maddale drums.",
+      "keyFacts": [
+        {
+          "label": "Primary State",
+          "value": "Kathakali: Kerala · Yakshagana: Coastal & Malnad Karnataka"
+        },
+        {
+          "label": "Spoken Dialogue",
+          "value": "Kathakali: None (mudras + singers) · Yakshagana: Live improvised dialogue"
+        },
+        {
+          "label": "Styles / Variants",
+          "value": "Yakshagana: Tenkutittu (South) & Badagutittu (North)"
+        },
+        {
+          "label": "Lead Percussion",
+          "value": "Kathakali: Chenda & Maddalam · Yakshagana: Chande & Maddale"
+        },
+        {
+          "label": "Earliest Literary Evidence",
+          "value": "Yakshagana: 16th century (Partisubba) · Kathakali: 17th century (Ramanattam)"
+        }
+      ],
+      "deepExplanation": [
+        "Both forms dramatize episodes from the Mahabharata, Ramayana, and Bhagavata Purana from dusk until dawn beneath towering headgear and vivid natural pigments. However, Yakshagana thrives on rapid spoken wit, philosophical debate, and brisk circular footwork (dhighina spins).",
+        "In Yakshagana, the Bhagavata directs the entire performance with tala cymbals from the himmela orchestra, while Tenkutittu (Dakshina Kannada/Kasaragod) and Badagutittu (Udupi/Uttara Kannada) preserve distinct costume crowns and drum vocabularies."
+      ],
+      "relatedLinks": [
+        {
+          "label": "Kathakali vs Yakshagana Full Comparison",
+          "href": "/compare/kathakali-vs-yakshagana"
+        },
+        {
+          "label": "Yakshagana Dossier",
+          "href": "/art-forms/yakshagana"
+        },
+        {
+          "label": "Karnataka Heritage Hub",
+          "href": "/states/karnataka"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Folkroom Comparative Dossier",
+          "url": "https://folkroom.org/compare/kathakali-vs-yakshagana"
+        }
+      ],
+      "examRelevance": "UPSC GS-1 · Karnataka PSC",
+      "keywords": [
+        "kathakali vs yakshagana",
+        "yakshagana tenkutittu badagutittu",
+        "karnataka theatre"
+      ],
+      "updatedIso": "2026-12-20",
+      "categoryLabel": "Indian Classical & Folk Arts",
+      "canonicalUrl": "https://folkroom.org/answers/difference-between-kathakali-and-yakshagana",
+      "embedHtml": "<script src=\"https://folkroom.org/embed/folkroom-widget.js\" defer></script><folkroom-fact slug=\"difference-between-kathakali-and-yakshagana\"></folkroom-fact>"
+    },
+    {
+      "slug": "india-unesco-intangible-cultural-heritage-list",
+      "question": "Which Indian traditions are on the UNESCO Intangible Cultural Heritage list?",
+      "shortTitle": "India's UNESCO Intangible Cultural Heritage List",
+      "category": "unesco-heritage",
+      "directAnswer": "India holds 15 inscriptions on UNESCO's Representative List of the Intangible Cultural Heritage of Humanity, including Koodiyattam (2008), Vedic Chanting (2008), Ramlila (2008), Ramman (2009), Mudiyettu (2010), Kalbelia (2010), Chhau Dance (2010), Buddhist Chanting of Ladakh (2012), Sankirtana (2013), Jandiala Guru Brass Craft (2014), Yoga (2016), Nawrouz (2016), Kumbh Mela (2017), Durga Puja in Kolkata (2021), and Garba of Gujarat (2023).",
+      "keyFacts": [
+        {
+          "label": "Total UNESCO ICH Inscriptions (India)",
+          "value": "15 elements (2008–2023 cycle)"
+        },
+        {
+          "label": "Latest Inscription",
+          "value": "Garba of Gujarat (inscribed December 2023)"
+        },
+        {
+          "label": "Earliest Inscriptions (2008)",
+          "value": "Koodiyattam, Vedic Chanting, Ramlila"
+        },
+        {
+          "label": "Craft Inscription",
+          "value": "Traditional Brass & Copper Utensil Making of Thatheras, Jandiala Guru (2014)"
+        },
+        {
+          "label": "Festival Inscriptions",
+          "value": "Durga Puja in Kolkata (2021), Kumbh Mela (2017), Nawrouz (2016)"
+        }
+      ],
+      "deepExplanation": [
+        "UNESCO's 2003 Convention for the Safeguarding of the Intangible Cultural Heritage documents living practices—oral traditions, performing arts, social rituals, ecological knowledge, and traditional craftsmanship—rather than brick-and-mortar monuments.",
+        "India's inscriptions span Kerala's two-thousand-year-old Sanskrit theatre Koodiyattam, Rajasthan's Kalbelia desert song and dance, eastern India's martial Chhau mask dance, Manipur's ritual Sankirtana percussion, and Gujarat's community Garba circle dance."
+      ],
+      "relatedLinks": [
+        {
+          "label": "UNESCO ICH Directory on Folkroom",
+          "href": "/unesco"
+        },
+        {
+          "label": "Garba of Gujarat Dossier",
+          "href": "/art-forms/garba"
+        },
+        {
+          "label": "Koodiyattam Dossier",
+          "href": "/art-forms/koodiyattam"
+        },
+        {
+          "label": "UNESCO ICH Practice Quiz",
+          "href": "/quiz"
+        }
+      ],
+      "sources": [
+        {
+          "label": "UNESCO Intangible Cultural Heritage Register",
+          "url": "https://ich.unesco.org/"
+        },
+        {
+          "label": "Folkroom UNESCO Register Verifier",
+          "url": "https://folkroom.org/unesco"
+        }
+      ],
+      "examRelevance": "UPSC GS-1 · State PSC · SSC CGL · UGC-NET",
+      "keywords": [
+        "india unesco intangible cultural heritage list",
+        "garba unesco 2023",
+        "15 unesco ich india"
+      ],
+      "updatedIso": "2026-12-20",
+      "categoryLabel": "UNESCO Intangible Heritage",
+      "canonicalUrl": "https://folkroom.org/answers/india-unesco-intangible-cultural-heritage-list",
+      "embedHtml": "<script src=\"https://folkroom.org/embed/folkroom-widget.js\" defer></script><folkroom-fact slug=\"india-unesco-intangible-cultural-heritage-list\"></folkroom-fact>"
+    },
+    {
+      "slug": "what-is-koodiyattam-oldest-sanskrit-theatre",
+      "question": "Why is Koodiyattam considered the oldest surviving Sanskrit theatre?",
+      "shortTitle": "Koodiyattam — World's Oldest Surviving Sanskrit Theatre",
+      "category": "unesco-heritage",
+      "directAnswer": "Koodiyattam (Kutiyattam) of Kerala is recognized by UNESCO as one of the world's oldest continuously performed theatrical traditions, preserving over 2,000 years of classical Sanskrit drama inside purpose-built temple theatres called koothambalams. Performed by hereditary Chakyar actors and Nambiar mizhavu drummers alongside Nangyar vocalists, a single act can unfold over multiple nights.",
+      "keyFacts": [
+        {
+          "label": "Origin & Continuity",
+          "value": "Kerala, India · ~2,000-year living lineage"
+        },
+        {
+          "label": "UNESCO Status",
+          "value": "Masterpiece (2001) · Representative List (2008)"
+        },
+        {
+          "label": "Performance Space",
+          "value": "Koothambalam (acoustically engineered wooden temple hall)"
+        },
+        {
+          "label": "Primary Instrument",
+          "value": "Mizhavu (large copper pot drum played by Nambiar custodians)"
+        },
+        {
+          "label": "Key Custodians",
+          "value": "Ammannur Madhava Chakyar · Mani Madhava Chakyar · Margi Madhu"
+        }
+      ],
+      "deepExplanation": [
+        "Unlike modern staged plays that cover an entire plot in two hours, Koodiyattam uses nirvahanam (retrospective elaboration) and pakarnattam (role-shifting) so one actor can interpret every character's emotional interiority purely through netrabhinaya (eye movements) and hasta mudras.",
+        "Its survival bridged ancient Sanskrit dramaturgy (plays of Bhasa, Harsha, and Kulasekhara Varman) directly into the 17th-century emergence of Kathakali."
+      ],
+      "relatedLinks": [
+        {
+          "label": "Koodiyattam Full Dossier",
+          "href": "/art-forms/koodiyattam"
+        },
+        {
+          "label": "Mizhavu Drum Dossier",
+          "href": "/instruments/mizhavu"
+        },
+        {
+          "label": "Ammannur Madhava Chakyar",
+          "href": "/artists/ammannur-madhava-chakyar"
+        }
+      ],
+      "sources": [
+        {
+          "label": "UNESCO ICH Element 00010",
+          "url": "https://ich.unesco.org/en/RL/kutiyattam-sanskrit-theatre-00010"
+        },
+        {
+          "label": "Folkroom Koodiyattam Dossier",
+          "url": "https://folkroom.org/art-forms/koodiyattam"
+        }
+      ],
+      "examRelevance": "UPSC GS-1 · UGC-NET Performing Arts",
+      "keywords": [
+        "koodiyattam",
+        "oldest sanskrit theatre",
+        "koothambalam",
+        "mizhavu"
+      ],
+      "updatedIso": "2026-12-20",
+      "categoryLabel": "UNESCO Intangible Heritage",
+      "canonicalUrl": "https://folkroom.org/answers/what-is-koodiyattam-oldest-sanskrit-theatre",
+      "embedHtml": "<script src=\"https://folkroom.org/embed/folkroom-widget.js\" defer></script><folkroom-fact slug=\"what-is-koodiyattam-oldest-sanskrit-theatre\"></folkroom-fact>"
+    },
+    {
+      "slug": "three-styles-of-chhau-dance",
+      "question": "What are the three styles of Chhau dance and which one does not use masks?",
+      "shortTitle": "Three Styles of Chhau Dance (Mayurbhanj, Purulia, Seraikela)",
+      "category": "exams-upsc",
+      "directAnswer": "Chhau dance has three regional traditions in eastern India: Purulia Chhau (West Bengal) and Seraikela Chhau (Jharkhand), which both use expressive masks, and Mayurbhanj Chhau (Odisha), which is performed without masks. Inscribed on UNESCO's Representative List in 2010, Chhau blends martial acrobatics, folk motifs, and epic episodes.",
+      "keyFacts": [
+        {
+          "label": "Mayurbhanj Chhau (Odisha)",
+          "value": "Performed WITHOUT masks · relies on facial expression & martial leaps"
+        },
+        {
+          "label": "Purulia Chhau (West Bengal)",
+          "value": "Large papier-mâché & clay masks made by Charida village artisans"
+        },
+        {
+          "label": "Seraikela Chhau (Jharkhand)",
+          "value": "Stylized poetic masks with symbolic themes (e.g., Mayur, Ratri)"
+        },
+        {
+          "label": "UNESCO Inscription",
+          "value": "Representative List of Humanity (2010)"
+        },
+        {
+          "label": "Festival Season",
+          "value": "Chaitra Parva (spring festival in April)"
+        }
+      ],
+      "deepExplanation": [
+        "The distinction between mask-wearing Purulia/Seraikela Chhau and unmasked Mayurbhanj Chhau is one of the most frequently tested facts in Indian art history and civil service examinations.",
+        "Accompanied by thunderous dhol, dhamsa kettle drums, and shehnai reed pipes, Chhau movements codify traditional sword-and-shield drills (parikhanda) and animal gaits (chalis)."
+      ],
+      "relatedLinks": [
+        {
+          "label": "Chhau Dance Full Dossier",
+          "href": "/art-forms/chhau-dance"
+        },
+        {
+          "label": "Gambhir Singh Mura (Padma Shri)",
+          "href": "/artists/gambhir-singh-mura"
+        },
+        {
+          "label": "Odisha Heritage Hub",
+          "href": "/states/odisha"
+        },
+        {
+          "label": "West Bengal Heritage Hub",
+          "href": "/states/west-bengal"
+        }
+      ],
+      "sources": [
+        {
+          "label": "UNESCO ICH Chhau Dance (2010)",
+          "url": "https://ich.unesco.org/en/RL/chhau-dance-00337"
+        },
+        {
+          "label": "Folkroom Chhau Dance Room",
+          "url": "https://folkroom.org/art-forms/chhau-dance"
+        }
+      ],
+      "examRelevance": "UPSC Prelims · State PSC · SSC",
+      "keywords": [
+        "three styles of chhau dance",
+        "which chhau dance does not use mask",
+        "mayurbhanj purulia seraikela"
+      ],
+      "updatedIso": "2026-12-20",
+      "categoryLabel": "UPSC, PSC & Academic Art & Culture",
+      "canonicalUrl": "https://folkroom.org/answers/three-styles-of-chhau-dance",
+      "embedHtml": "<script src=\"https://folkroom.org/embed/folkroom-widget.js\" defer></script><folkroom-fact slug=\"three-styles-of-chhau-dance\"></folkroom-fact>"
+    },
+    {
+      "slug": "gi-tagged-handloom-sarees-of-india",
+      "question": "Which Indian handloom sarees have official DPIIT Geographical Indication (GI) tags?",
+      "shortTitle": "Official GI-Tagged Handloom Sarees of India",
+      "category": "gi-tags-crafts",
+      "directAnswer": "India's DPIIT Geographical Indication Registry protects over 35 iconic handloom sarees, including Kanchipuram Silk (Tamil Nadu), Banaras Brocades & Sarees (Uttar Pradesh), Pochampally Ikat (Telangana), Patan Patola (Gujarat), Chanderi & Maheshwari (Madhya Pradesh), Paithani (Maharashtra), Muga & Sualkuchi Silk (Assam), Baluchari & Tangail (West Bengal), Sambalpuri Bandha (Odisha), and Kasavu (Kerala).",
+      "keyFacts": [
+        {
+          "label": "First Handloom GI Tag (2005)",
+          "value": "Pochampally Ikat (Telangana)"
+        },
+        {
+          "label": "Double Ikat Masterpiece",
+          "value": "Patan Patola (Gujarat)"
+        },
+        {
+          "label": "Golden Wild Silk GI",
+          "value": "Assam Muga Silk (registered 2007)"
+        },
+        {
+          "label": "Korvai Interlocked Zari",
+          "value": "Kanchipuram / Kanjeevaram Silk (Tamil Nadu)"
+        },
+        {
+          "label": "Registry Authority",
+          "value": "DPIIT GI Registry, Chennai (Ministry of Commerce & Industry)"
+        }
+      ],
+      "deepExplanation": [
+        "Geographical Indication (GI) protection legally links a handloom weave's name, technique, and motif grammar to its specific artisan cluster—protecting weavers from powerloom imitation and helping buyers verify provenance.",
+        "Folkroom's All-India 28-State GI-Tag Register maps every officially registered craft, handloom, painting, and heritage foodway to its state hub, artisan cluster, and open JSON/CSV API."
+      ],
+      "relatedLinks": [
+        {
+          "label": "All-India 28-State GI-Tag Register",
+          "href": "/gi-tags"
+        },
+        {
+          "label": "World Textiles & Handlooms Atlas",
+          "href": "/textiles"
+        },
+        {
+          "label": "Kanjeevaram Silk Dossier",
+          "href": "/art-forms/kanjeevaram-silk-weaving"
+        },
+        {
+          "label": "Jamdani Muslin Dossier",
+          "href": "/art-forms/jamdani-muslin-weaving"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Folkroom DPIIT GI-Tag Open Register",
+          "url": "https://folkroom.org/gi-tags"
+        },
+        {
+          "label": "India GI-Tags Open API",
+          "url": "https://folkroom.org/api/v1/gi-tags?format=json"
+        }
+      ],
+      "examRelevance": "UPSC Prelims · State PSC · NIFT / NID",
+      "keywords": [
+        "gi tagged sarees of india",
+        "dpiit gi tags handloom",
+        "kanchipuram patan patola pochampally"
+      ],
+      "updatedIso": "2026-12-20",
+      "categoryLabel": "GI-Tagged Handlooms & Crafts",
+      "canonicalUrl": "https://folkroom.org/answers/gi-tagged-handloom-sarees-of-india",
+      "embedHtml": "<script src=\"https://folkroom.org/embed/folkroom-widget.js\" defer></script><folkroom-fact slug=\"gi-tagged-handloom-sarees-of-india\"></folkroom-fact>"
+    },
+    {
+      "slug": "madhubani-vs-warli-vs-pattachitra-painting",
+      "question": "What is the difference between Madhubani, Warli, and Pattachitra folk paintings?",
+      "shortTitle": "Madhubani vs Warli vs Pattachitra Paintings",
+      "category": "gi-tags-crafts",
+      "directAnswer": "Madhubani (Mithila, Bihar) uses vibrant mineral pigments, double-outlined mythic scenes, and zero empty space; Warli (Palghar/Thane, Maharashtra) uses monochrome white rice paste on red ochre mud walls with geometric triangles and circles; Pattachitra (Odisha & West Bengal) paints narrative scrolls on tamarind-glue-primed cloth (patta) using natural stone colours.",
+      "keyFacts": [
+        {
+          "label": "Madhubani (Bihar)",
+          "value": "GI-tagged · Bharni, Kachni, Tantrik, Godna, Kohbar styles · Mithila women artists"
+        },
+        {
+          "label": "Warli (Maharashtra)",
+          "value": "GI-tagged · White rice-flour paste on geru (red ochre) · Tarpa dance & harvest motifs"
+        },
+        {
+          "label": "Pattachitra (Odisha / Bengal)",
+          "value": "GI-tagged · Primed cloth scrolls (patta) · Jagannath & Patua singing scrolls"
+        },
+        {
+          "label": "Pioneering Padma Artists",
+          "value": "Sita Devi (Madhubani) · Jivya Soma Mashe (Warli) · Raghunath Mohapatra / Raghurajpur masters"
+        }
+      ],
+      "deepExplanation": [
+        "Each tradition evolved from distinct ecological materials and ritual spaces: Madhubani originated on freshly plastered mud walls of nuptial chambers (kohbar ghar); Warli paintings mark harvest festivals and wedding Chowk shrines in the Sahyadri hills; Odisha's Raghurajpur chitrakars prepare canvas by layering cotton cloth with tamarind-seed paste and chalk before burnishing with agate stone."
+      ],
+      "relatedLinks": [
+        {
+          "label": "Madhubani Painting Dossier",
+          "href": "/art-forms/madhubani-painting"
+        },
+        {
+          "label": "Warli Painting Dossier",
+          "href": "/art-forms/warli-painting"
+        },
+        {
+          "label": "Pattachitra Scroll Painting",
+          "href": "/art-forms/pattachitra-scroll-painting"
+        },
+        {
+          "label": "Natural Pigment Palettes Studio",
+          "href": "/palettes"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Folkroom Traditional Paintings Collection",
+          "url": "https://folkroom.org/art-forms/madhubani-painting"
+        }
+      ],
+      "examRelevance": "UPSC GS-1 · NID / NIFT · CBSE Fine Arts",
+      "keywords": [
+        "madhubani vs warli vs pattachitra",
+        "indian folk paintings difference",
+        "warli rice paste"
+      ],
+      "updatedIso": "2026-12-20",
+      "categoryLabel": "GI-Tagged Handlooms & Crafts",
+      "canonicalUrl": "https://folkroom.org/answers/madhubani-vs-warli-vs-pattachitra-painting",
+      "embedHtml": "<script src=\"https://folkroom.org/embed/folkroom-widget.js\" defer></script><folkroom-fact slug=\"madhubani-vs-warli-vs-pattachitra-painting\"></folkroom-fact>"
+    },
+    {
+      "slug": "kutch-rogan-art-why-endangered",
+      "question": "What is Kutch Rogan art and why is it critically rare?",
+      "shortTitle": "Kutch Rogan Craft — Castor-Oil Painting of Nirona, Gujarat",
+      "category": "endangered-2050",
+      "directAnswer": "Rogan painting is a 300-year-old textile craft practiced almost exclusively by the Khatri family in Nirona village, Kutch (Gujarat). Artisans heat castor oil for twelve hours into a thick gelatinous paste (rogan), blend natural pigments, and draw gossamer threads with a metal stylus onto one half of a cloth before folding it to create a mirrored Tree of Life motif.",
+      "keyFacts": [
+        {
+          "label": "Origin",
+          "value": "Nirona Village, Kutch District, Gujarat, India"
+        },
+        {
+          "label": "Primary Medium",
+          "value": "Boiled castor oil (rogan) + natural mineral & vegetable pigments"
+        },
+        {
+          "label": "Signature Technique",
+          "value": "Zero-brush stylus thread-pulling + symmetrical cloth-fold mirror transfer"
+        },
+        {
+          "label": "Master Custodian",
+          "value": "Abdul Gafur Khatri (Padma Shri, 2019)"
+        },
+        {
+          "label": "Vitality Status",
+          "value": "Critical / Endangered — sustained by a tiny cluster of master families & women trainees"
+        }
+      ],
+      "deepExplanation": [
+        "By the late 20th century, machine-printed textiles nearly extinguished Rogan work, leaving only a single family in Nirona preserving the slow castor-oil boiling chemistry. International recognition and structured apprenticeship workshops led by Padma Shri Abdul Gafur Khatri have since trained local women artisans to safeguard the lineage."
+      ],
+      "relatedLinks": [
+        {
+          "label": "Kutch Rogan Craft Dossier",
+          "href": "/art-forms/kutch-rogan-craft"
+        },
+        {
+          "label": "Abdul Gafur Khatri Artist Profile",
+          "href": "/artists/abdul-gafur-khatri"
+        },
+        {
+          "label": "Disappearing Before 2050 Essay",
+          "href": "/2050"
+        },
+        {
+          "label": "Gujarat Heritage Hub",
+          "href": "/states/gujarat"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Folkroom Vitality Red List",
+          "url": "https://folkroom.org/vitality"
+        }
+      ],
+      "examRelevance": "UPSC GS-1 · Gujarat PSC",
+      "keywords": [
+        "kutch rogan art",
+        "nirona gujarat rogan",
+        "abdul gafur khatri",
+        "endangered indian crafts"
+      ],
+      "updatedIso": "2026-12-20",
+      "categoryLabel": "Endangered Heritage & 2050 Red List",
+      "canonicalUrl": "https://folkroom.org/answers/kutch-rogan-art-why-endangered",
+      "embedHtml": "<script src=\"https://folkroom.org/embed/folkroom-widget.js\" defer></script><folkroom-fact slug=\"kutch-rogan-art-why-endangered\"></folkroom-fact>"
+    },
+    {
+      "slug": "noh-vs-kabuki-vs-bunraku-japan",
+      "question": "What is the difference between Japanese Noh, Kabuki, and Bunraku theatre?",
+      "shortTitle": "Noh vs Kabuki vs Bunraku (Three Classical Theatres of Japan)",
+      "category": "world-traditions",
+      "directAnswer": "Noh (14th century) is aristocratic, slow-paced masked dance-drama rooted in Zen restraint (yugen); Bunraku (17th century, Osaka) is classical narrative puppetry where three visible puppeteers manipulate half-life-size wooden puppets to shamisen music and joruri chant; Kabuki (17th century) is vibrant, dynamic live-actor theatre famous for kumadori makeup, revolving stages, and dramatic mie poses.",
+      "keyFacts": [
+        {
+          "label": "Noh (能)",
+          "value": "14th c. · Carved hinoki cypress masks · Zeami Motokiyo · UNESCO 2008"
+        },
+        {
+          "label": "Bunraku (文楽)",
+          "value": "17th c. · Three-person ningyo puppets + futozao shamisen · UNESCO 2008"
+        },
+        {
+          "label": "Kabuki (歌舞伎)",
+          "value": "17th c. · Izumo no Okuni origins · Onnagata roles & kumadori makeup · UNESCO 2008"
+        },
+        {
+          "label": "Key Musical Difference",
+          "value": "Noh: Nohkan flute & shoulder drums · Bunraku/Kabuki: Shamisen & chanted drama"
+        }
+      ],
+      "deepExplanation": [
+        "All three classical Japanese performing arts were inscribed on UNESCO's Representative List in 2008 and deeply cross-pollinated one another: master playwright Chikamatsu Monzaemon wrote plays originally for Bunraku puppets that were immediately adapted for live Kabuki stages."
+      ],
+      "relatedLinks": [
+        {
+          "label": "Noh Theatre Dossier",
+          "href": "/art-forms/noh"
+        },
+        {
+          "label": "Kabuki Theatre Dossier",
+          "href": "/art-forms/kabuki"
+        },
+        {
+          "label": "Bunraku Puppetry Dossier",
+          "href": "/art-forms/bunraku"
+        },
+        {
+          "label": "Japan Living Heritage Hub",
+          "href": "/countries/japan"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Folkroom Japan National Portal",
+          "url": "https://folkroom.org/countries/japan"
+        }
+      ],
+      "keywords": [
+        "noh vs kabuki vs bunraku",
+        "japanese traditional theatre difference",
+        "bunraku shamisen"
+      ],
+      "updatedIso": "2026-12-20",
+      "categoryLabel": "World Living Traditions",
+      "canonicalUrl": "https://folkroom.org/answers/noh-vs-kabuki-vs-bunraku-japan",
+      "embedHtml": "<script src=\"https://folkroom.org/embed/folkroom-widget.js\" defer></script><folkroom-fact slug=\"noh-vs-kabuki-vs-bunraku-japan\"></folkroom-fact>"
+    },
+    {
+      "slug": "navajo-weaving-vs-zapotec-weaving",
+      "question": "How does Navajo (Diné) weaving differ from Zapotec weaving of Oaxaca?",
+      "shortTitle": "Navajo (Diné) vs Zapotec Weaving",
+      "category": "world-traditions",
+      "directAnswer": "Navajo (Diné) weavers in the American Southwest weave wool tapestries on a continuous-warp vertical upright loom—producing seamless four-selvage rugs with zero fringe—whereas Zapotec weavers in Teotitlán del Valle, Oaxaca (Mexico) weave on horizontal wooden treadle (pedal) looms using cochineal crimson, indigo, and marigold natural dyes with knotted end fringes.",
+      "keyFacts": [
+        {
+          "label": "Loom Architecture",
+          "value": "Navajo: Vertical upright continuous-warp loom · Zapotec: Horizontal pedal loom"
+        },
+        {
+          "label": "Selvage / Edges",
+          "value": "Navajo: All 4 edges self-finished (no fringe) · Zapotec: Knotted warp fringe ends"
+        },
+        {
+          "label": "Iconic Dyes",
+          "value": "Zapotec: Cochineal (grana cochinilla), indigo, pecan, marigold · Navajo: Churro wool & vegetal dyes"
+        },
+        {
+          "label": "Geographic Center",
+          "value": "Navajo Nation (AZ/NM/UT, USA) vs Teotitlán del Valle (Oaxaca, Mexico)"
+        }
+      ],
+      "deepExplanation": [
+        "Both Indigenous textile traditions adapted churro/sheep wool into world-renowned geometric tapestry art while maintaining deeply distinct mechanical structures. Navajo looms allow the weaver to tension the warp vertically without cutting ends, creating structurally continuous edges; Zapotec pedal looms allow foot-operated shed changes for bold stepped-fret (greca) Mitla motifs."
+      ],
+      "relatedLinks": [
+        {
+          "label": "Navajo vs Zapotec Comparison Matrix",
+          "href": "/compare/navajo-weaving-vs-zapotec-pedal-loom-weaving"
+        },
+        {
+          "label": "Navajo Weaving Dossier",
+          "href": "/art-forms/navajo-weaving"
+        },
+        {
+          "label": "Zapotec Pedal-Loom Weaving",
+          "href": "/art-forms/zapotec-pedal-loom-weaving"
+        },
+        {
+          "label": "Natural Indigo & Cochineal Material",
+          "href": "/materials/natural-indigo-and-cochineal"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Folkroom Comparative Dossier",
+          "url": "https://folkroom.org/compare/navajo-weaving-vs-zapotec-pedal-loom-weaving"
+        }
+      ],
+      "keywords": [
+        "navajo weaving vs zapotec weaving",
+        "oaxaca cochineal weaving",
+        "dine upright loom"
+      ],
+      "updatedIso": "2026-12-20",
+      "categoryLabel": "World Living Traditions",
+      "canonicalUrl": "https://folkroom.org/answers/navajo-weaving-vs-zapotec-weaving",
+      "embedHtml": "<script src=\"https://folkroom.org/embed/folkroom-widget.js\" defer></script><folkroom-fact slug=\"navajo-weaving-vs-zapotec-weaving\"></folkroom-fact>"
+    },
+    {
+      "slug": "what-is-wayang-kulit-shadow-puppetry",
+      "question": "What is Wayang Kulit and how does a Javanese shadow puppet performance work?",
+      "shortTitle": "Wayang Kulit — Indonesian Shadow Puppet Theatre",
+      "category": "world-traditions",
+      "directAnswer": "Wayang Kulit is the traditional shadow-puppet theatre of Java and Bali (Indonesia), inscribed by UNESCO in 2008. A single master puppeteer (dalang) sits behind a backlit linen screen (kelir) for up to eight hours overnight, voicing dozens of intricately perforated buffalo-hide puppets while conducting a full bronze gamelan orchestra with foot-tapped metal plates (kepyak).",
+      "keyFacts": [
+        {
+          "label": "Region",
+          "value": "Central & East Java, Yogyakarta, Surakarta, and Bali (Indonesia)"
+        },
+        {
+          "label": "Master Artist",
+          "value": "Dalang (puppeteer, narrator, vocalist, and orchestra conductor)"
+        },
+        {
+          "label": "Material",
+          "value": "Hand-chiseled water-buffalo parchment (kulit) painted with gold leaf & pigments"
+        },
+        {
+          "label": "Musical Ensemble",
+          "value": "Bronze Gamelan (slendro & pelog tuning systems)"
+        },
+        {
+          "label": "UNESCO Status",
+          "value": "Representative List of Humanity (2008)"
+        }
+      ],
+      "deepExplanation": [
+        "Wayang Kulit adapts the Mahabharata and Ramayana through uniquely Javanese philosophical clowns (punakawan — Semar, Gareng, Petruk, Bagong) who comment satirically on contemporary ethics and village life."
+      ],
+      "relatedLinks": [
+        {
+          "label": "Wayang Kulit Dossier",
+          "href": "/art-forms/wayang-kulit"
+        },
+        {
+          "label": "Gamelan Orchestra Dossier",
+          "href": "/art-forms/gamelan"
+        },
+        {
+          "label": "Gong Ageng Instrument",
+          "href": "/instruments/gong-ageng"
+        },
+        {
+          "label": "Indonesia Heritage Hub",
+          "href": "/countries/indonesia"
+        }
+      ],
+      "sources": [
+        {
+          "label": "UNESCO ICH Wayang Puppet Theatre",
+          "url": "https://ich.unesco.org/en/RL/wayang-puppet-theatre-00063"
+        },
+        {
+          "label": "Folkroom Wayang Kulit Room",
+          "url": "https://folkroom.org/art-forms/wayang-kulit"
+        }
+      ],
+      "keywords": [
+        "wayang kulit",
+        "dalang shadow puppetry",
+        "javanese gamelan",
+        "indonesia unesco heritage"
+      ],
+      "updatedIso": "2026-12-20",
+      "categoryLabel": "World Living Traditions",
+      "canonicalUrl": "https://folkroom.org/answers/what-is-wayang-kulit-shadow-puppetry",
+      "embedHtml": "<script src=\"https://folkroom.org/embed/folkroom-widget.js\" defer></script><folkroom-fact slug=\"what-is-wayang-kulit-shadow-puppetry\"></folkroom-fact>"
+    },
+    {
+      "slug": "what-is-baul-music-of-bengal",
+      "question": "Who are the Bauls of Bengal and what instruments do they play?",
+      "shortTitle": "Baul Songs of Bengal — Mystic Folk Tradition",
+      "category": "instruments-sound",
+      "directAnswer": "Bauls are wandering mystic minstrels of West Bengal (India) and Bangladesh whose oral poetry merges Vaishnava, Sufi, and Sahajiya philosophy into devotion to the 'Moner Manush' (the divine within the human heart). Inscribed by UNESCO in 2008, Baul music is driven by the single-stringed ektara, dotara lute, tension-drum khamak, duggi waist drum, and ankle bells (nupur).",
+      "keyFacts": [
+        {
+          "label": "Region",
+          "value": "Birbhum (West Bengal, India) & Kushtia (Bangladesh)"
+        },
+        {
+          "label": "UNESCO Status",
+          "value": "Representative List of Humanity (2008)"
+        },
+        {
+          "label": "Core Instruments",
+          "value": "Ektara (1-string), Khamak (tension drum), Dotara, Duggi, Kartal"
+        },
+        {
+          "label": "Revered Poets & Masters",
+          "value": "Lalon Fakir (1774–1890) · Purna Das Baul · Parvathy Baul"
+        },
+        {
+          "label": "Major Gathering",
+          "value": "Kenduli Mela (Poush Sankranti, Birbhum) & Lalon Smaranotsav"
+        }
+      ],
+      "deepExplanation": [
+        "Rejecting caste and sectarian divisions, Baul songs function as living oral philosophy passed from guru to disciple (diksha). Their ecstatic, unamplified vocal delivery inspired Rabindranath Tagore's poetry and global folk collaborations."
+      ],
+      "relatedLinks": [
+        {
+          "label": "Baul Songs Full Dossier",
+          "href": "/art-forms/baul-songs"
+        },
+        {
+          "label": "Purna Das Baul Artist Profile",
+          "href": "/artists/purna-das-baul"
+        },
+        {
+          "label": "Listening Room Soundscapes",
+          "href": "/listen"
+        },
+        {
+          "label": "West Bengal Heritage Hub",
+          "href": "/states/west-bengal"
+        }
+      ],
+      "sources": [
+        {
+          "label": "UNESCO ICH Baul Songs (2008)",
+          "url": "https://ich.unesco.org/en/RL/baul-songs-00107"
+        }
+      ],
+      "examRelevance": "UPSC GS-1 · WBCS · UGC-NET",
+      "keywords": [
+        "baul songs bengal",
+        "ektara khamak",
+        "lalon fakir",
+        "baul unesco"
+      ],
+      "updatedIso": "2026-12-20",
+      "categoryLabel": "Traditional Instruments & Sound",
+      "canonicalUrl": "https://folkroom.org/answers/what-is-baul-music-of-bengal",
+      "embedHtml": "<script src=\"https://folkroom.org/embed/folkroom-widget.js\" defer></script><folkroom-fact slug=\"what-is-baul-music-of-bengal\"></folkroom-fact>"
+    },
+    {
+      "slug": "what-is-pandavani-and-teejan-bai",
+      "question": "What is Pandavani folk ballad singing and what are its two styles?",
+      "shortTitle": "Pandavani of Chhattisgarh — Vedamati & Kapalik Styles",
+      "category": "exams-upsc",
+      "directAnswer": "Pandavani is an oral folk ballad tradition of Chhattisgarh (central India) narrating tales of the Pandavas from the Mahabharata with a single lead singer holding an ektara or tambura decorated with small bells and peacock feathers. It has two main performance styles: Vedamati (seated, disciplined narrative) and Kapalik (standing, highly expressive improvised enactment, popularized globally by Padma Vibhushan Teejan Bai).",
+      "keyFacts": [
+        {
+          "label": "State",
+          "value": "Chhattisgarh (and neighboring Madhya Pradesh / Odisha)"
+        },
+        {
+          "label": "Two Performance Styles",
+          "value": "Vedamati (seated narrative) · Kapalik (dynamic standing improvisation)"
+        },
+        {
+          "label": "Primary Prop / Instrument",
+          "value": "Tambura (becomes Bhima's mace, Arjuna's bow, or Draupadi's hair in performance)"
+        },
+        {
+          "label": "Iconic Living Master",
+          "value": "Teejan Bai (Padma Shri 1987, Padma Bhushan 2003, Padma Vibhushan 2019)"
+        }
+      ],
+      "deepExplanation": [
+        "In the Kapalik style, the lead performer transforms a simple stringed tambura into every dramatic object in the epic while interacting dynamically with a ragi (chorus partner) who punctuates each stanza with tabla, harmonium, dholak, and manjira."
+      ],
+      "relatedLinks": [
+        {
+          "label": "Pandavani Full Dossier",
+          "href": "/art-forms/pandavani"
+        },
+        {
+          "label": "Teejan Bai Profile",
+          "href": "/artists/teejan-bai"
+        },
+        {
+          "label": "Chhattisgarh Heritage Hub",
+          "href": "/states/chhattisgarh"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Folkroom Pandavani Dossier",
+          "url": "https://folkroom.org/art-forms/pandavani"
+        }
+      ],
+      "examRelevance": "UPSC GS-1 · CGPSC · SSC",
+      "keywords": [
+        "pandavani chhattisgarh",
+        "vedamati kapalik style",
+        "teejan bai pandavani"
+      ],
+      "updatedIso": "2026-12-20",
+      "categoryLabel": "UPSC, PSC & Academic Art & Culture",
+      "canonicalUrl": "https://folkroom.org/answers/what-is-pandavani-and-teejan-bai",
+      "embedHtml": "<script src=\"https://folkroom.org/embed/folkroom-widget.js\" defer></script><folkroom-fact slug=\"what-is-pandavani-and-teejan-bai\"></folkroom-fact>"
+    },
+    {
+      "slug": "what-is-bhuta-kola-tulu-nadu",
+      "question": "What is Bhuta Kola (Daiva Aradhane) of coastal Karnataka?",
+      "shortTitle": "Bhuta Kola — Sacred Daiva Ritual of Tulu Nadu",
+      "category": "festivals-rituals",
+      "directAnswer": "Bhuta Kola (Daiva Aradhane) is an ancient nocturnal spirit-veneration ritual of Tulu Nadu (Dakshina Kannada, Udupi, and Kasaragod), in which hereditary performers from communities such as Pambada, Parava, and Nalike embody guardian daivas like Panjurli and Guliga through elaborate palm-frond regalia (ani), face painting, fire-torch choreography, and oracle counsel.",
+      "keyFacts": [
+        {
+          "label": "Region",
+          "value": "Tulu Nadu (Mangaluru, Udupi, Dakshina Kannada, Kasaragod)"
+        },
+        {
+          "label": "Guardian Spirits (Daivas)",
+          "value": "Panjurli, Guliga, Koragajja, Koti-Chennaya, Bobbarya"
+        },
+        {
+          "label": "Oral Epics",
+          "value": "Paddanas (sung Tulu ballads recounting each daiva's origin)"
+        },
+        {
+          "label": "Ritual Season",
+          "value": "Post-harvest winter & spring (November to May)"
+        }
+      ],
+      "deepExplanation": [
+        "Bhuta Kola acts as both sacred theatre and customary community jurisprudence—settling land disputes, blessing harvests, and preserving Tulu oral history through paddana hymns sung before the oracle enters trance."
+      ],
+      "relatedLinks": [
+        {
+          "label": "Bhuta Kola Full Dossier",
+          "href": "/art-forms/bhuta-kola"
+        },
+        {
+          "label": "Theyyam vs Bhuta Kola Comparison",
+          "href": "/compare/theyyam-vs-bhuta-kola"
+        },
+        {
+          "label": "Karnataka Heritage Hub",
+          "href": "/states/karnataka"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Folkroom Bhuta Kola Dossier",
+          "url": "https://folkroom.org/art-forms/bhuta-kola"
+        }
+      ],
+      "examRelevance": "UPSC GS-1 · Karnataka PSC",
+      "keywords": [
+        "bhuta kola",
+        "daiva aradhane",
+        "panjurli guliga paddana",
+        "tulu nadu ritual"
+      ],
+      "updatedIso": "2026-12-20",
+      "categoryLabel": "Festivals & Ritual Calendars",
+      "canonicalUrl": "https://folkroom.org/answers/what-is-bhuta-kola-tulu-nadu",
+      "embedHtml": "<script src=\"https://folkroom.org/embed/folkroom-widget.js\" defer></script><folkroom-fact slug=\"what-is-bhuta-kola-tulu-nadu\"></folkroom-fact>"
+    },
+    {
+      "slug": "what-is-flamenco-three-elements",
+      "question": "What are the core elements of Andalusian Flamenco?",
+      "shortTitle": "Flamenco — Cante, Toque, Baile & Palmas",
+      "category": "world-traditions",
+      "directAnswer": "Flamenco of Andalusia (southern Spain), inscribed on UNESCO's Representative List in 2010, unites four inseparable disciplines: cante (deep expressive song), toque (acoustic flamenco guitar), baile (percussive footwork and sculptural arm movement), and palmas/jaleo (handclapping and rhythmic vocal encouragement). It evolved through Gitano (Romani), Moorish, Sephardic, and local Andalusian musical exchanges.",
+      "keyFacts": [
+        {
+          "label": "Origin",
+          "value": "Andalusia, Spain (Seville, Jerez de la Frontera, Cádiz, Granada)"
+        },
+        {
+          "label": "Four Core Elements",
+          "value": "Cante (song), Toque (guitar), Baile (dance), Palmas (handclaps)"
+        },
+        {
+          "label": "Rhythmic Cycles (Compás)",
+          "value": "12-beat Soleá, Bulerías, Alegrías · 4-beat Tangos & Fandangos"
+        },
+        {
+          "label": "UNESCO Status",
+          "value": "Representative List of Humanity (2010)"
+        }
+      ],
+      "deepExplanation": [
+        "Flamenco spans more than fifty distinct musical palos (forms), ranging from solemn, unaccompanied tonás and seguiriyas (cante jondo) to celebratory, polyrhythmic bulerías performed in intimate peñas flamencas."
+      ],
+      "relatedLinks": [
+        {
+          "label": "Flamenco Full Dossier",
+          "href": "/art-forms/flamenco"
+        },
+        {
+          "label": "Spain Living Heritage Hub",
+          "href": "/countries/spain"
+        },
+        {
+          "label": "World Dance & Drama Rankings",
+          "href": "/rankings"
+        }
+      ],
+      "sources": [
+        {
+          "label": "UNESCO ICH Flamenco (2010)",
+          "url": "https://ich.unesco.org/en/RL/flamenco-00363"
+        }
+      ],
+      "keywords": [
+        "flamenco elements",
+        "cante toque baile",
+        "andalusia flamenco unesco",
+        "compas bulerias"
+      ],
+      "updatedIso": "2026-12-20",
+      "categoryLabel": "World Living Traditions",
+      "canonicalUrl": "https://folkroom.org/answers/what-is-flamenco-three-elements",
+      "embedHtml": "<script src=\"https://folkroom.org/embed/folkroom-widget.js\" defer></script><folkroom-fact slug=\"what-is-flamenco-three-elements\"></folkroom-fact>"
+    },
+    {
+      "slug": "what-is-gnawa-music-morocco",
+      "question": "What is Gnawa music of Morocco and what is the guembri?",
+      "shortTitle": "Gnawa Music & Guembri — Morocco",
+      "category": "instruments-sound",
+      "directAnswer": "Gnawa is a spiritual, therapeutic music and ritual healing tradition of Morocco inscribed by UNESCO in 2019, rooted in sub-Saharan African and Sufi lineages. Led by a master musician (maâlem), Gnawa ensembles combine the three-stringed camel-skin bass lute (guembri/sintir), interlocking iron castanets (qraqeb), and call-and-response trance chants during all-night lila ceremonies.",
+      "keyFacts": [
+        {
+          "label": "Origin",
+          "value": "Morocco (Essaouira, Marrakech, Fez, Meknes)"
+        },
+        {
+          "label": "Lead Instrument",
+          "value": "Guembri / Sintir (3-string wooden & camel-skin bass lute)"
+        },
+        {
+          "label": "Percussion",
+          "value": "Qraqeb (heavy iron double castanets) & Tbel drum"
+        },
+        {
+          "label": "UNESCO Status",
+          "value": "Representative List of Humanity (2019)"
+        },
+        {
+          "label": "Iconic Master",
+          "value": "Maâlem Mahmoud Guinia (1951–2015)"
+        }
+      ],
+      "deepExplanation": [
+        "During a traditional lila (derdeba), each suite of seven coloured spiritual registers invokes ancestral blessings while binding rhythm, incense, and dance into community healing."
+      ],
+      "relatedLinks": [
+        {
+          "label": "Gnawa Full Dossier",
+          "href": "/art-forms/gnawa"
+        },
+        {
+          "label": "Guembri Instrument Page",
+          "href": "/instruments/guembri"
+        },
+        {
+          "label": "Maâlem Mahmoud Guinia",
+          "href": "/artists/maalem-mahmoud-guinia"
+        },
+        {
+          "label": "Morocco Heritage Hub",
+          "href": "/countries/morocco"
+        }
+      ],
+      "sources": [
+        {
+          "label": "UNESCO ICH Gnawa (2019)",
+          "url": "https://ich.unesco.org/en/RL/gnawa-01170"
+        }
+      ],
+      "keywords": [
+        "gnawa music morocco",
+        "guembri sintir",
+        "qraqeb castanets",
+        "maalem mahmoud guinia"
+      ],
+      "updatedIso": "2026-12-20",
+      "categoryLabel": "Traditional Instruments & Sound",
+      "canonicalUrl": "https://folkroom.org/answers/what-is-gnawa-music-morocco",
+      "embedHtml": "<script src=\"https://folkroom.org/embed/folkroom-widget.js\" defer></script><folkroom-fact slug=\"what-is-gnawa-music-morocco\"></folkroom-fact>"
+    },
+    {
+      "slug": "what-is-kora-west-african-harp-lute",
+      "question": "What is a Kora and who are the Jeli (Griot) custodians of West Africa?",
+      "shortTitle": "Kora — 21-String Harp-Lute of the Mandé Jeli Tradition",
+      "category": "instruments-sound",
+      "directAnswer": "The Kora is a 21-string bridge-harp (harp-lute) built from a large calabash gourd covered in cowhide with a notched hardwood bridge, played with thumbs and index fingers by hereditary Mandé oral historians known as jeli (griots) across Mali, Senegal, The Gambia, and Guinea to preserve royal genealogies and epic songs such as Sundiata.",
+      "keyFacts": [
+        {
+          "label": "Strings & Structure",
+          "value": "21 strings (11 left hand, 10 right hand) across a double-sided bridge"
+        },
+        {
+          "label": "Cultural Custodians",
+          "value": "Jeli / Jali (Mandé hereditary oral historians & musicians)"
+        },
+        {
+          "label": "Region",
+          "value": "Mali, The Gambia, Senegal, Guinea, Guinea-Bissau"
+        },
+        {
+          "label": "Legendary Virtuoso",
+          "value": "Toumani Diabaté (71st generation kora master)"
+        }
+      ],
+      "deepExplanation": [
+        "Acoustic scholars classify the kora as a spike bridge-harp combining features of both lute and harp, allowing a single player to sustain hypnotic bass ostinatos (kumbengo) while improvising cascading treble lines (birimintingo)."
+      ],
+      "relatedLinks": [
+        {
+          "label": "Kora Instrument Dossier",
+          "href": "/instruments/kora"
+        },
+        {
+          "label": "Toumani Diabaté Profile",
+          "href": "/artists/toumani-diabate"
+        },
+        {
+          "label": "World Listening Room",
+          "href": "/listen"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Folkroom Kora Organology Record",
+          "url": "https://folkroom.org/instruments/kora"
+        }
+      ],
+      "keywords": [
+        "kora instrument",
+        "21 string harp lute",
+        "griot jeli music",
+        "toumani diabate"
+      ],
+      "updatedIso": "2026-12-20",
+      "categoryLabel": "Traditional Instruments & Sound",
+      "canonicalUrl": "https://folkroom.org/answers/what-is-kora-west-african-harp-lute",
+      "embedHtml": "<script src=\"https://folkroom.org/embed/folkroom-widget.js\" defer></script><folkroom-fact slug=\"what-is-kora-west-african-harp-lute\"></folkroom-fact>"
+    },
+    {
+      "slug": "what-is-georgian-polyphonic-singing",
+      "question": "Why is Georgian polyphonic singing unique in world ethnomusicology?",
+      "shortTitle": "Georgian Polyphonic Singing — Three-Voice Harmonic Heritage",
+      "category": "unesco-heritage",
+      "directAnswer": "Georgian polyphonic singing is a centuries-old unaccompanied vocal tradition from the Caucasus—inscribed by UNESCO in 2008—celebrated for its three-part and four-part harmonies, non-tempered acoustic intervals, and dramatic yodel-like krimanchuli counterpoint. Its regional styles span Svaneti's drone polyphony, Kakheti's long melismatic table songs, and Guria's virtuosic contrapuntal trio singing.",
+      "keyFacts": [
+        {
+          "label": "Country",
+          "value": "Georgia (Caucasus)"
+        },
+        {
+          "label": "UNESCO Status",
+          "value": "Masterpiece (2001) · Representative List (2008)"
+        },
+        {
+          "label": "Three Major Types",
+          "value": "Complex polyphony (Svaneti), Dialogue over bass drone (East), Contrasted trio (Guria)"
+        },
+        {
+          "label": "Famous Cultural Milestone",
+          "value": "'Chakrulo' included on the 1977 NASA Voyager Golden Record"
+        }
+      ],
+      "deepExplanation": [
+        "Polyphony accompanies every major milestone of Georgian community life—from agrarian work songs and liturgical hymns to the supra ceremonial feast led by a tamada toastmaster."
+      ],
+      "relatedLinks": [
+        {
+          "label": "Georgian Polyphonic Singing Dossier",
+          "href": "/art-forms/georgian-polyphonic-singing"
+        },
+        {
+          "label": "Rustavi & Basiani Ensembles",
+          "href": "/groups/rustavi-and-basiani-choirs"
+        },
+        {
+          "label": "World Listening Room",
+          "href": "/listen"
+        }
+      ],
+      "sources": [
+        {
+          "label": "UNESCO ICH Georgian Polyphonic Singing",
+          "url": "https://ich.unesco.org/en/RL/georgian-polyphonic-singing-00008"
+        }
+      ],
+      "keywords": [
+        "georgian polyphonic singing",
+        "krimanchuli",
+        "chakrulo voyager",
+        "unesco polyphony"
+      ],
+      "updatedIso": "2026-12-20",
+      "categoryLabel": "UNESCO Intangible Heritage",
+      "canonicalUrl": "https://folkroom.org/answers/what-is-georgian-polyphonic-singing",
+      "embedHtml": "<script src=\"https://folkroom.org/embed/folkroom-widget.js\" defer></script><folkroom-fact slug=\"what-is-georgian-polyphonic-singing\"></folkroom-fact>"
+    },
+    {
+      "slug": "what-is-pansori-korea",
+      "question": "What is Korean Pansori epic storytelling?",
+      "shortTitle": "Pansori — Korean One-Singer Epic Musical Drama",
+      "category": "world-traditions",
+      "directAnswer": "Pansori is a traditional Korean musical storytelling genre inscribed by UNESCO in 2008 in which a single vocalist (sorikkun) stands holding a folding fan and delivers an epic drama lasting up to eight hours, alternating sung arias (sori), spoken narration (aniri), and gesture (ballim) accompanied solely by a barrel drummer (gosu) playing the buk drum.",
+      "keyFacts": [
+        {
+          "label": "Origin",
+          "value": "Southwestern Korea (Jeolla Province, 17th century)"
+        },
+        {
+          "label": "Performers",
+          "value": "1 Sorikkun (singer) + 1 Gosu (buk barrel drummer) + audience chuimsae calls"
+        },
+        {
+          "label": "Surviving Five Epics (Madang)",
+          "value": "Chunhyangga, Simcheongga, Heungbuga, Sugungga, Jeokbyeokga"
+        },
+        {
+          "label": "UNESCO Status",
+          "value": "Representative List of Humanity (2008)"
+        }
+      ],
+      "deepExplanation": [
+        "Audience participation is structural to Pansori: listeners and the drummer shout rhythmic encouragements called chuimsae ('Eolssigu!', 'Jota!') that fuel the singer's husky, microtonally rich vocal timbre."
+      ],
+      "relatedLinks": [
+        {
+          "label": "Pansori Full Dossier",
+          "href": "/art-forms/pansori"
+        },
+        {
+          "label": "South Korea Heritage Hub",
+          "href": "/countries/south-korea"
+        }
+      ],
+      "sources": [
+        {
+          "label": "UNESCO ICH Pansori Epic Chant",
+          "url": "https://ich.unesco.org/en/RL/pansori-epic-chant-00070"
+        }
+      ],
+      "keywords": [
+        "pansori korea",
+        "sorikkun gosu buk",
+        "chuimsae",
+        "five surviving pansori"
+      ],
+      "updatedIso": "2026-12-20",
+      "categoryLabel": "World Living Traditions",
+      "canonicalUrl": "https://folkroom.org/answers/what-is-pansori-korea",
+      "embedHtml": "<script src=\"https://folkroom.org/embed/folkroom-widget.js\" defer></script><folkroom-fact slug=\"what-is-pansori-korea\"></folkroom-fact>"
+    },
+    {
+      "slug": "what-is-capoeira-and-berimbau",
+      "question": "What is Brazilian Capoeira and why is the berimbau central to the roda?",
+      "shortTitle": "Capoeira & Berimbau — Afro-Brazilian Martial Dance",
+      "category": "world-traditions",
+      "directAnswer": "Capoeira is an Afro-Brazilian martial art, acrobatic dance, and musical game developed by enslaved Africans in Brazil from the 16th century and inscribed by UNESCO in 2014. Played inside a circular human ring (roda), every match's speed, style, and combat intensity is commanded by the single-string musical bow called the berimbau, joined by atabaque drum and pandeiro tambourine.",
+      "keyFacts": [
+        {
+          "label": "Origin",
+          "value": "Bahia, Rio de Janeiro & Pernambuco, Brazil"
+        },
+        {
+          "label": "Lead Instrument",
+          "value": "Berimbau (gourd-resonated single-wire musical bow with caxixi rattle)"
+        },
+        {
+          "label": "Two Main Lineages",
+          "value": "Capoeira Angola (Mestre Pastinha) & Capoeira Regional (Mestre Bimba)"
+        },
+        {
+          "label": "UNESCO Status",
+          "value": "Capoeira Circle — Representative List (2014)"
+        }
+      ],
+      "deepExplanation": [
+        "Specific berimbau rhythmic patterns (toques) like São Bento Grande, Angola, and Cavalaria signal whether players should spar close to the ground, execute high kicks, or halt immediately."
+      ],
+      "relatedLinks": [
+        {
+          "label": "Capoeira Full Dossier",
+          "href": "/art-forms/capoeira"
+        },
+        {
+          "label": "Berimbau Instrument Dossier",
+          "href": "/instruments/berimbau"
+        },
+        {
+          "label": "Mestre Pastinha Profile",
+          "href": "/artists/mestre-pastinha"
+        },
+        {
+          "label": "Brazil Heritage Hub",
+          "href": "/countries/brazil"
+        }
+      ],
+      "sources": [
+        {
+          "label": "UNESCO ICH Capoeira Circle (2014)",
+          "url": "https://ich.unesco.org/en/RL/capoeira-circle-00892"
+        }
+      ],
+      "keywords": [
+        "capoeira roda",
+        "berimbau instrument",
+        "mestre pastinha angola",
+        "afro brazilian heritage"
+      ],
+      "updatedIso": "2026-12-20",
+      "categoryLabel": "World Living Traditions",
+      "canonicalUrl": "https://folkroom.org/answers/what-is-capoeira-and-berimbau",
+      "embedHtml": "<script src=\"https://folkroom.org/embed/folkroom-widget.js\" defer></script><folkroom-fact slug=\"what-is-capoeira-and-berimbau\"></folkroom-fact>"
+    },
+    {
+      "slug": "what-is-kalaripayattu-kerala",
+      "question": "What is Kalaripayattu and why is it called one of the oldest martial systems?",
+      "shortTitle": "Kalaripayattu — Traditional Martial Lineage of Kerala",
+      "category": "indian-classical-folk",
+      "directAnswer": "Kalaripayattu is a traditional martial and healing discipline of Kerala and southern Tamil Nadu practiced inside sunken earth arenas called kalaris. Its four-stage curriculum progresses from oil-massaged body conditioning (Meithari) to wooden staves (Kolthari), metal weapons including the flexible urumi sword (Ankathari), and empty-hand vital-point defense (Verumkai), paired with Ayurvedic bone-setting (Kalari Chikitsa).",
+      "keyFacts": [
+        {
+          "label": "Origin",
+          "value": "Kerala & Southern Tamil Nadu, India"
+        },
+        {
+          "label": "Two Major Schools",
+          "value": "Vadakkan (Northern Malabar) & Thekkan (Southern Travancore/Kanyakumari)"
+        },
+        {
+          "label": "Training Hall",
+          "value": "Kalari (traditionally 42×21 ft sunken clay floor with Poothara shrine)"
+        },
+        {
+          "label": "Signature Weapons",
+          "value": "Kettukari (long staff), Otta (curved tusk stick), Urumi (whip sword)"
+        }
+      ],
+      "deepExplanation": [
+        "Kalaripayattu's physical stances—named after the lion, elephant, horse, boar, and serpent—directly informed the martial legwork, oil-massage conditioning (uzichil), and stamina training of Kathakali and Theyyam artists."
+      ],
+      "relatedLinks": [
+        {
+          "label": "Kalaripayattu Full Dossier",
+          "href": "/art-forms/kalaripayattu"
+        },
+        {
+          "label": "Traditional Healing Systems",
+          "href": "/healing"
+        },
+        {
+          "label": "Kerala Heritage Hub",
+          "href": "/states/kerala"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Folkroom Kalaripayattu Dossier",
+          "url": "https://folkroom.org/art-forms/kalaripayattu"
+        }
+      ],
+      "examRelevance": "UPSC GS-1 · Defence & Culture GK",
+      "keywords": [
+        "kalaripayattu",
+        "vadakkan thekkan kalari",
+        "urumi sword",
+        "kerala martial art"
+      ],
+      "updatedIso": "2026-12-20",
+      "categoryLabel": "Indian Classical & Folk Arts",
+      "canonicalUrl": "https://folkroom.org/answers/what-is-kalaripayattu-kerala",
+      "embedHtml": "<script src=\"https://folkroom.org/embed/folkroom-widget.js\" defer></script><folkroom-fact slug=\"what-is-kalaripayattu-kerala\"></folkroom-fact>"
+    },
+    {
+      "slug": "what-is-al-sadu-bedouin-weaving",
+      "question": "What is Al-Sadu traditional Bedouin weaving?",
+      "shortTitle": "Al-Sadu Weaving — Arabian Peninsula Heritage",
+      "category": "unesco-heritage",
+      "directAnswer": "Al-Sadu is the traditional horizontal ground-loom weaving practiced by Bedouin women across Saudi Arabia, Kuwait, the United Arab Emirates, and Oman, inscribed by UNESCO in 2011 (Urgent Safeguarding, UAE) and 2020 (Representative List, Saudi Arabia & Kuwait). Hand-spun camel, sheep, and goat wool is woven into durable desert tent dividers (qata), saddlebags, and geometric shajarah motifs.",
+      "keyFacts": [
+        {
+          "label": "Region",
+          "value": "Saudi Arabia, Kuwait, UAE, Oman, Qatar, Jordan"
+        },
+        {
+          "label": "Loom Type",
+          "value": "Portable horizontal ground loom staked directly into desert sand"
+        },
+        {
+          "label": "Fibers & Palette",
+          "value": "Natural camel, sheep & goat wool in crimson, black, ivory, and saffron"
+        },
+        {
+          "label": "UNESCO Status",
+          "value": "Urgent Safeguarding (2011) & Representative List (2020)"
+        }
+      ],
+      "deepExplanation": [
+        "Al-Sadu motifs act as visual tribal signatures (wasm) and poetic records of desert ecology, woven collaboratively by women during communal gatherings that transmit oral poetry alongside warp-faced textile mastery."
+      ],
+      "relatedLinks": [
+        {
+          "label": "Al-Sadu Weaving Dossier",
+          "href": "/art-forms/al-sadu"
+        },
+        {
+          "label": "World Textiles Atlas",
+          "href": "/textiles"
+        }
+      ],
+      "sources": [
+        {
+          "label": "UNESCO ICH Traditional Weaving of Al Sadu (2020)",
+          "url": "https://ich.unesco.org/en/RL/traditional-weaving-of-al-sadu-01586"
+        }
+      ],
+      "keywords": [
+        "al sadu weaving",
+        "bedouin ground loom",
+        "saudi arabia uae unesco textile"
+      ],
+      "updatedIso": "2026-12-20",
+      "categoryLabel": "UNESCO Intangible Heritage",
+      "canonicalUrl": "https://folkroom.org/answers/what-is-al-sadu-bedouin-weaving",
+      "embedHtml": "<script src=\"https://folkroom.org/embed/folkroom-widget.js\" defer></script><folkroom-fact slug=\"what-is-al-sadu-bedouin-weaving\"></folkroom-fact>"
+    },
+    {
+      "slug": "what-is-jamdani-muslin-weaving",
+      "question": "What is Jamdani weaving and why is Dhaka Jamdani UNESCO-listed?",
+      "shortTitle": "Jamdani Muslin Weaving — Bengal & Bangladesh",
+      "category": "gi-tags-crafts",
+      "directAnswer": "Jamdani is a discontinuous supplementary-weft brocade weaving technique of Bengal and Dhaka (Bangladesh), inscribed on UNESCO's Representative List in 2013. Working without mechanical Jacquard cards, two weavers sit side-by-side at a handloom and manually interlace delicate geometric and floral motifs (panna hajar, tercha, jalar) thread by thread into sheer handspun cotton muslin.",
+      "keyFacts": [
+        {
+          "label": "Origin",
+          "value": "Narayanganj / Dhaka (Bangladesh) & Purba Bardhaman / Nadia (West Bengal, India)"
+        },
+        {
+          "label": "UNESCO Status",
+          "value": "Traditional Art of Jamdani Weaving — Representative List (2013)"
+        },
+        {
+          "label": "Technique",
+          "value": "Discontinuous supplementary weft inlaid by hand on fine muslin warp"
+        },
+        {
+          "label": "GI Recognition",
+          "value": "Dhakai Jamdani (Bangladesh) & Shantipur/Fulia/Dhaniakhali clusters (India)"
+        }
+      ],
+      "deepExplanation": [
+        "A single master-grade Jamdani saree can take between two and nine months of rhythmic synchronized labor between a master weaver (ostad) and apprentice (shagird), creating motifs that appear to float weightlessly on sheer cotton."
+      ],
+      "relatedLinks": [
+        {
+          "label": "Jamdani Muslin Weaving Dossier",
+          "href": "/art-forms/jamdani-muslin-weaving"
+        },
+        {
+          "label": "Biren Kumar Basak (Padma Shri)",
+          "href": "/artists/biren-kumar-basak"
+        },
+        {
+          "label": "World Textiles Atlas",
+          "href": "/textiles"
+        }
+      ],
+      "sources": [
+        {
+          "label": "UNESCO ICH Jamdani Weaving (2013)",
+          "url": "https://ich.unesco.org/en/RL/traditional-art-of-jamdani-weaving-00879"
+        }
+      ],
+      "examRelevance": "UPSC GS-1 · Textile History",
+      "keywords": [
+        "jamdani muslin weaving",
+        "dhakai jamdani unesco",
+        "supplementary weft bengal"
+      ],
+      "updatedIso": "2026-12-20",
+      "categoryLabel": "GI-Tagged Handlooms & Crafts",
+      "canonicalUrl": "https://folkroom.org/answers/what-is-jamdani-muslin-weaving",
+      "embedHtml": "<script src=\"https://folkroom.org/embed/folkroom-widget.js\" defer></script><folkroom-fact slug=\"what-is-jamdani-muslin-weaving\"></folkroom-fact>"
+    },
+    {
+      "slug": "what-is-srikalahasti-vs-machilipatnam-kalamkari",
+      "question": "What is the difference between Srikalahasti and Machilipatnam Kalamkari?",
+      "shortTitle": "Srikalahasti vs Machilipatnam Kalamkari (Andhra Pradesh)",
+      "category": "gi-tags-crafts",
+      "directAnswer": "Srikalahasti Kalamkari (Tirupati district, Andhra Pradesh) is entirely freehand-drawn using a split-bamboo pen (kalam) wrapped in wool to illustrate temple epics like the Ramayana and Mahabharata, whereas Machilipatnam / Pedana Kalamkari (Krishna district) uses hand-carved teakwood blocks to stamp Persian-influenced floral, paisley, and Tree of Life textiles with natural dyes.",
+      "keyFacts": [
+        {
+          "label": "Srikalahasti Style",
+          "value": "100% freehand bamboo kalam pen · mythological narrative panels · GI-tagged"
+        },
+        {
+          "label": "Machilipatnam (Pedana) Style",
+          "value": "Carved wooden block-printed · floral/chintz trade textiles · GI-tagged"
+        },
+        {
+          "label": "Natural Dye Process",
+          "value": "23-step process: buffalo milk + myrobalan (karakkaya), jaggery-iron black, madder red, indigo"
+        },
+        {
+          "label": "State",
+          "value": "Andhra Pradesh, India"
+        }
+      ],
+      "deepExplanation": [
+        "In both traditions, unbleached cotton is first soaked in a bath of myrobalan tannin and buffalo milk so the natural iron-acetate and alum mordants bind sharply without bleeding along the fibers."
+      ],
+      "relatedLinks": [
+        {
+          "label": "Srikalahasti Kalamkari Dossier",
+          "href": "/art-forms/srikalahasti-kalamkari"
+        },
+        {
+          "label": "Andhra Pradesh Heritage Hub",
+          "href": "/states/andhra-pradesh"
+        },
+        {
+          "label": "All-India GI-Tags Register",
+          "href": "/gi-tags"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Folkroom DPIIT GI Register",
+          "url": "https://folkroom.org/gi-tags"
+        }
+      ],
+      "examRelevance": "UPSC Prelims · APPSC · NIFT",
+      "keywords": [
+        "srikalahasti vs machilipatnam kalamkari",
+        "kalamkari natural dye",
+        "andhra pradesh gi tag"
+      ],
+      "updatedIso": "2026-12-20",
+      "categoryLabel": "GI-Tagged Handlooms & Crafts",
+      "canonicalUrl": "https://folkroom.org/answers/what-is-srikalahasti-vs-machilipatnam-kalamkari",
+      "embedHtml": "<script src=\"https://folkroom.org/embed/folkroom-widget.js\" defer></script><folkroom-fact slug=\"what-is-srikalahasti-vs-machilipatnam-kalamkari\"></folkroom-fact>"
+    },
+    {
+      "slug": "what-is-kalbelia-dance-rajasthan",
+      "question": "What is Kalbelia folk dance of Rajasthan and who popularized it globally?",
+      "shortTitle": "Kalbelia Folk Songs & Dances — Rajasthan",
+      "category": "unesco-heritage",
+      "directAnswer": "Kalbelia is the ecstatic folk song and dance tradition of the historically nomadic snake-charmer community of Rajasthan's Thar Desert, inscribed on UNESCO's Representative List in 2010. Dancers swirl in black mirror-embroidered angarakha and ghagra skirts mimicking sinuous serpent movements to the pungi (been) reed pipe and daph drum—brought to international stages by Padma Shri Gulabo Sapera.",
+      "keyFacts": [
+        {
+          "label": "Region",
+          "value": "Thar Desert (Pali, Ajmer, Jodhpur, Jaisalmer), Rajasthan, India"
+        },
+        {
+          "label": "UNESCO Status",
+          "value": "Representative List of Humanity (2010)"
+        },
+        {
+          "label": "Core Instruments",
+          "value": "Pungi / Been (gourd double-reed), Dholak, Khanjari, Daph, Morchang"
+        },
+        {
+          "label": "Pioneering Custodian",
+          "value": "Gulabo Sapera (Padma Shri, 2016)"
+        }
+      ],
+      "deepExplanation": [
+        "Kalbelia songs are improvised on the spot without written texts, celebrating desert resilience, humor, and social observation while men lead the musical accompaniment and women improvise ever-accelerating spins."
+      ],
+      "relatedLinks": [
+        {
+          "label": "Kalbelia Full Dossier",
+          "href": "/art-forms/kalbelia"
+        },
+        {
+          "label": "Gulabo Sapera Profile",
+          "href": "/artists/gulabo-sapera"
+        },
+        {
+          "label": "Rajasthan Heritage Hub",
+          "href": "/states/rajasthan"
+        }
+      ],
+      "sources": [
+        {
+          "label": "UNESCO ICH Kalbelia (2010)",
+          "url": "https://ich.unesco.org/en/RL/kalbelia-folk-songs-and-dances-of-rajasthan-00340"
+        }
+      ],
+      "examRelevance": "UPSC GS-1 · RPSC · SSC",
+      "keywords": [
+        "kalbelia dance rajasthan",
+        "gulabo sapera",
+        "pungi been",
+        "unesco rajasthan"
+      ],
+      "updatedIso": "2026-12-20",
+      "categoryLabel": "UNESCO Intangible Heritage",
+      "canonicalUrl": "https://folkroom.org/answers/what-is-kalbelia-dance-rajasthan",
+      "embedHtml": "<script src=\"https://folkroom.org/embed/folkroom-widget.js\" defer></script><folkroom-fact slug=\"what-is-kalbelia-dance-rajasthan\"></folkroom-fact>"
+    },
+    {
+      "slug": "what-is-garba-of-gujarat-unesco",
+      "question": "Why was Garba of Gujarat inscribed on the UNESCO Intangible Cultural Heritage list in 2023?",
+      "shortTitle": "Garba of Gujarat — UNESCO 2023 Inscription",
+      "category": "festivals-rituals",
+      "directAnswer": "Garba of Gujarat was inscribed on UNESCO's Representative List in December 2023 as India's 15th intangible cultural heritage element. Performed nightly during the nine-day autumn festival of Navratri, dancers move counter-clockwise in concentric circles around a perforated clay lantern (garbha deep) symbolizing cosmic life, feminine energy (Shakti), and egalitarian community cohesion.",
+      "keyFacts": [
+        {
+          "label": "State & Festival",
+          "value": "Gujarat, India · Navratri (Sharad Ashwin, September–October)"
+        },
+        {
+          "label": "UNESCO Inscription",
+          "value": "December 2023 (18th Session, Kasane, Botswana — India's 15th element)"
+        },
+        {
+          "label": "Etymology",
+          "value": "Sanskrit 'Garbha Deep' (womb lamp — perforated earthen pot housing a flame)"
+        },
+        {
+          "label": "Music & Rhythm",
+          "value": "Dhol, Dholak, Manjira, Shehnai · cyclical clapping & accelerating tempo"
+        }
+      ],
+      "deepExplanation": [
+        "UNESCO highlighted Garba's inclusive social fabric: rural village squares (sheri garba) and urban courtyards bring together women, men, children, and elders across socioeconomic lines in shared rhythmic devotion."
+      ],
+      "relatedLinks": [
+        {
+          "label": "Garba of Gujarat Dossier",
+          "href": "/art-forms/garba"
+        },
+        {
+          "label": "Gujarat Heritage Hub",
+          "href": "/states/gujarat"
+        },
+        {
+          "label": "12-Month Festival Calendar",
+          "href": "/festivals"
+        }
+      ],
+      "sources": [
+        {
+          "label": "UNESCO ICH Garba of Gujarat (2023)",
+          "url": "https://ich.unesco.org/en/RL/garba-of-gujarat-01962"
+        }
+      ],
+      "examRelevance": "UPSC Prelims & Mains · GPSC",
+      "keywords": [
+        "garba unesco 2023",
+        "garbha deep",
+        "navratri gujarat heritage"
+      ],
+      "updatedIso": "2026-12-20",
+      "categoryLabel": "Festivals & Ritual Calendars",
+      "canonicalUrl": "https://folkroom.org/answers/what-is-garba-of-gujarat-unesco",
+      "embedHtml": "<script src=\"https://folkroom.org/embed/folkroom-widget.js\" defer></script><folkroom-fact slug=\"what-is-garba-of-gujarat-unesco\"></folkroom-fact>"
+    },
+    {
+      "slug": "what-is-bihu-dance-and-husori-assam",
+      "question": "What are the three Bihu festivals of Assam and what is Husori?",
+      "shortTitle": "Bihu Dance, Husori & the Three Bihus of Assam",
+      "category": "festivals-rituals",
+      "directAnswer": "Assam celebrates three agricultural Bihu festivals: Bohag (Rongali) Bihu in mid-April marking the Assamese New Year and spring sowing, Kati (Kongali) Bihu in October during lean crop growth, and Magh (Bhogali) Bihu in January celebrating harvest feasts. During Rongali Bihu, community troupes perform Husori—carol-like blessings sung door to door with dhol, pepa buffalo-horn pipe, and gogona jaw harp.",
+      "keyFacts": [
+        {
+          "label": "Three Bihus",
+          "value": "Bohag/Rongali (April) · Kati/Kongali (October) · Magh/Bhogali (January)"
+        },
+        {
+          "label": "Core Instruments",
+          "value": "Bihu Dhol, Pepa (buffalo-horn pipe), Gogona (bamboo jaw harp), Taal, Toka"
+        },
+        {
+          "label": "Traditional Attire",
+          "value": "Muga silk Mekhela Sador & handwoven red-and-white Gamosa (GI-tagged)"
+        },
+        {
+          "label": "Husori Tradition",
+          "value": "Communal village blessing songs accompanied by circular dance"
+        }
+      ],
+      "deepExplanation": [
+        "Bohag Bihu links ecological renewal directly to music and textiles: gifting a handwoven Assamese Gamosa (Bihuwan) honours elders and guests while pepa melodies herald spring."
+      ],
+      "relatedLinks": [
+        {
+          "label": "Bihu Dance & Husori Dossier",
+          "href": "/art-forms/bihu-dance"
+        },
+        {
+          "label": "Assam Heritage Hub",
+          "href": "/states/assam"
+        },
+        {
+          "label": "All-India GI-Tags Register",
+          "href": "/gi-tags"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Folkroom Bihu Dance Dossier",
+          "url": "https://folkroom.org/art-forms/bihu-dance"
+        }
+      ],
+      "examRelevance": "UPSC GS-1 · APSC · SSC",
+      "keywords": [
+        "three bihu festivals assam",
+        "rongali kongali bhogali bihu",
+        "husori pepa gogona"
+      ],
+      "updatedIso": "2026-12-20",
+      "categoryLabel": "Festivals & Ritual Calendars",
+      "canonicalUrl": "https://folkroom.org/answers/what-is-bihu-dance-and-husori-assam",
+      "embedHtml": "<script src=\"https://folkroom.org/embed/folkroom-widget.js\" defer></script><folkroom-fact slug=\"what-is-bihu-dance-and-husori-assam\"></folkroom-fact>"
+    },
+    {
+      "slug": "what-is-gotipua-dance-odisha",
+      "question": "What is Gotipua dance of Odisha and how is it linked to Odissi?",
+      "shortTitle": "Gotipua — Precursor Acrobat Dance of Odisha",
+      "category": "indian-classical-folk",
+      "directAnswer": "Gotipua (literally 'single boy' in Odia) is a centuries-old temple dance tradition of Raghurajpur and Puri in Odisha in which young boys dress in traditional female attire to praise Jagannath and Krishna through lyrical song and breathtaking acrobatic pyramids called bandha nritya. Alongside Mahari temple dancers, Gotipua preserved the core vocabulary from which modern classical Odissi was reconstructed.",
+      "keyFacts": [
+        {
+          "label": "Origin",
+          "value": "Raghurajpur & Puri District, Odisha, India (16th century)"
+        },
+        {
+          "label": "Signature Element",
+          "value": "Bandha Nritya (intricate acrobatic yoga-based group formations)"
+        },
+        {
+          "label": "Link to Odissi",
+          "value": "Legendary Odissi gurus Kelucharan Mohapatra & Maguni Charan Das trained as Gotipuas"
+        },
+        {
+          "label": "Accompaniment",
+          "value": "Mardala drum, Gini cymbals, Harmonium, Violin, Bansuri flute"
+        }
+      ],
+      "deepExplanation": [
+        "Training begins in residential akhadas around age six, blending classical Odissi abhinaya with athletic flexibility before performers graduate into musicians or teachers in adolescence."
+      ],
+      "relatedLinks": [
+        {
+          "label": "Gotipua Full Dossier",
+          "href": "/art-forms/gotipua"
+        },
+        {
+          "label": "Maguni Charan Das Profile",
+          "href": "/artists/maguni-charan-das"
+        },
+        {
+          "label": "Odisha Heritage Hub",
+          "href": "/states/odisha"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Folkroom Gotipua Dossier",
+          "url": "https://folkroom.org/art-forms/gotipua"
+        }
+      ],
+      "examRelevance": "UPSC GS-1 · OPSC",
+      "keywords": [
+        "gotipua dance odisha",
+        "bandha nritya",
+        "raghurajpur",
+        "odissi precursor"
+      ],
+      "updatedIso": "2026-12-20",
+      "categoryLabel": "Indian Classical & Folk Arts",
+      "canonicalUrl": "https://folkroom.org/answers/what-is-gotipua-dance-odisha",
+      "embedHtml": "<script src=\"https://folkroom.org/embed/folkroom-widget.js\" defer></script><folkroom-fact slug=\"what-is-gotipua-dance-odisha\"></folkroom-fact>"
+    },
+    {
+      "slug": "what-is-danza-de-los-voladores-mexico",
+      "question": "What is the meaning of the 52 rotations in Mexico's Danza de los Voladores?",
+      "shortTitle": "Danza de los Voladores — Totonac Ritual of Papantla, Mexico",
+      "category": "unesco-heritage",
+      "directAnswer": "In the Totonac Danza de los Voladores of Papantla, Veracruz (Mexico)—inscribed by UNESCO in 2009—four flyers descend headfirst tied to a 30-metre timber pole, spinning 13 times each for a combined total of 52 rotations. That number represents the 52-year Mesoamerican Calendar Round uniting the 260-day ritual calendar and 365-day solar cycle to renew rain and fertility.",
+      "keyFacts": [
+        {
+          "label": "Custodian Community",
+          "value": "Totonac People of Totonacapan (Veracruz & Puebla, Mexico)"
+        },
+        {
+          "label": "Pole Height",
+          "value": "Up to 30 metres (traditionally harvested with forest apologies & offerings)"
+        },
+        {
+          "label": "Symbolic Math",
+          "value": "4 flyers × 13 revolutions = 52 (Mesoamerican Calendar Round)"
+        },
+        {
+          "label": "Fifth Performer (Caporal)",
+          "value": "Stands atop the rotating platform playing 3-hole reed flute & tabor drum"
+        },
+        {
+          "label": "UNESCO Status",
+          "value": "Representative List of Humanity (2009)"
+        }
+      ],
+      "deepExplanation": [
+        "Before climbing, the caporal plays melodies honoring the four cardinal directions and the sun, embodying a pre-Columbian cosmology still taught in Papantla's Escuela de Niños Voladores."
+      ],
+      "relatedLinks": [
+        {
+          "label": "Danza de los Voladores Dossier",
+          "href": "/art-forms/danza-de-los-voladores"
+        },
+        {
+          "label": "Totonac Community Profile",
+          "href": "/communities/totonac-people"
+        },
+        {
+          "label": "Mexico Heritage Hub",
+          "href": "/countries/mexico"
+        }
+      ],
+      "sources": [
+        {
+          "label": "UNESCO ICH Ritual Ceremony of the Voladores",
+          "url": "https://ich.unesco.org/en/RL/ritual-ceremony-of-the-voladores-00175"
+        }
+      ],
+      "keywords": [
+        "danza de los voladores",
+        "52 rotations totonac",
+        "papantla veracruz unesco"
+      ],
+      "updatedIso": "2026-12-20",
+      "categoryLabel": "UNESCO Intangible Heritage",
+      "canonicalUrl": "https://folkroom.org/answers/what-is-danza-de-los-voladores-mexico",
+      "embedHtml": "<script src=\"https://folkroom.org/embed/folkroom-widget.js\" defer></script><folkroom-fact slug=\"what-is-danza-de-los-voladores-mexico\"></folkroom-fact>"
+    },
+    {
+      "slug": "what-is-qeswachaka-inca-rope-bridge",
+      "question": "How is Peru's Q'eswachaka Inca rope bridge rebuilt every year?",
+      "shortTitle": "Q'eswachaka Bridge Weaving — Cusco, Peru",
+      "category": "unesco-heritage",
+      "directAnswer": "Every June across the Apurímac River gorge in Cusco, Peru, over 1,000 members of four Quechua communities (Huinchiri, Chaupibanda, Choccayhua, and Ccollana Quehue) hand-twist wild q'oya ichu grass into thick braided cables and completely reweave the 28-metre Q'eswachaka suspension bridge in three days without modern tools or metal nails—inscribed by UNESCO in 2013.",
+      "keyFacts": [
+        {
+          "label": "Location",
+          "value": "Quehue District, Canas Province, Cusco, Peru (3,700 m elevation)"
+        },
+        {
+          "label": "Material",
+          "value": "Hand-harvested & pounded q'oya ichu Andean highland grass"
+        },
+        {
+          "label": "Rebuild Cycle",
+          "value": "Annual 4-day communal mink'a ritual every June"
+        },
+        {
+          "label": "UNESCO Status",
+          "value": "Representative List of Humanity (2013)"
+        }
+      ],
+      "deepExplanation": [
+        "The bridge is the last surviving hand-woven Inca suspension span of the Qhapaq Ñan Andean road system; cutting down the weathered previous year's bridge before stringing the new cables reinforces collective solidarity (ayni)."
+      ],
+      "relatedLinks": [
+        {
+          "label": "Q'eswachaka Bridge Weaving",
+          "href": "/art-forms/qeswachaka-bridge"
+        },
+        {
+          "label": "Peru Heritage Hub",
+          "href": "/countries/peru"
+        }
+      ],
+      "sources": [
+        {
+          "label": "UNESCO ICH Q'eswachaka Bridge (2013)",
+          "url": "https://ich.unesco.org/en/RL/knowledge-skills-and-rituals-related-to-the-annual-renewal-of-the-qeswachaka-bridge-00594"
+        }
+      ],
+      "keywords": [
+        "qeswachaka bridge peru",
+        "inca rope bridge annual rebuild",
+        "quechua ichu grass"
+      ],
+      "updatedIso": "2026-12-20",
+      "categoryLabel": "UNESCO Intangible Heritage",
+      "canonicalUrl": "https://folkroom.org/answers/what-is-qeswachaka-inca-rope-bridge",
+      "embedHtml": "<script src=\"https://folkroom.org/embed/folkroom-widget.js\" defer></script><folkroom-fact slug=\"what-is-qeswachaka-inca-rope-bridge\"></folkroom-fact>"
+    },
+    {
+      "slug": "what-is-ca-tru-singing-vietnam",
+      "question": "Why is Vietnam's Ca Trù chamber singing on the UNESCO Urgent Safeguarding List?",
+      "shortTitle": "Ca Trù Singing of Vietnam — Urgent Safeguarding",
+      "category": "endangered-2050",
+      "directAnswer": "Ca Trù is a refined northern Vietnamese chamber-music art blending sung poetry (hat noi) by a female vocalist (ca nuong) playing bamboo clappers (phach), a three-string long-necked lute (dan day), and a praise drum (trong chau) struck by an educated listener. Inscribed on UNESCO's Urgent Safeguarding List in 2009, it remains vulnerable because few living elders hold its complex 56-melody oral repertoire.",
+      "keyFacts": [
+        {
+          "label": "Region",
+          "value": "Northern Vietnam (Hanoi, Ha Tinh, Hai Phong, Bac Ninh)"
+        },
+        {
+          "label": "UNESCO List",
+          "value": "List of Intangible Cultural Heritage in Need of Urgent Safeguarding (2009)"
+        },
+        {
+          "label": "Core Trio",
+          "value": "Ca nuong (singer + phach clappers), Kep (dan day lute), Quan vien (praise drum)"
+        },
+        {
+          "label": "Vitality Risk",
+          "value": "Aging master cohort & lengthy oral apprenticeship requirements"
+        }
+      ],
+      "deepExplanation": [
+        "Unique in world music, the educated patron or connoisseur actively performs on the trong chau drum—signaling praise or critique of poetic phrasing through codified drum strokes."
+      ],
+      "relatedLinks": [
+        {
+          "label": "Ca Trù Full Dossier",
+          "href": "/art-forms/ca-tru"
+        },
+        {
+          "label": "Đàn Đáy Lute Dossier",
+          "href": "/instruments/dan-day"
+        },
+        {
+          "label": "Global Vitality Red List",
+          "href": "/vitality"
+        }
+      ],
+      "sources": [
+        {
+          "label": "UNESCO Urgent Safeguarding Ca Trù (2009)",
+          "url": "https://ich.unesco.org/en/USL/ca-tru-singing-00309"
+        }
+      ],
+      "keywords": [
+        "ca tru vietnam",
+        "dan day lute",
+        "unesco urgent safeguarding vietnam"
+      ],
+      "updatedIso": "2026-12-20",
+      "categoryLabel": "Endangered Heritage & 2050 Red List",
+      "canonicalUrl": "https://folkroom.org/answers/what-is-ca-tru-singing-vietnam",
+      "embedHtml": "<script src=\"https://folkroom.org/embed/folkroom-widget.js\" defer></script><folkroom-fact slug=\"what-is-ca-tru-singing-vietnam\"></folkroom-fact>"
+    },
+    {
+      "slug": "what-is-zaouli-mask-dance-ivory-coast",
+      "question": "What is the Zaouli dance of Côte d'Ivoire?",
+      "shortTitle": "Zaouli — Gouro Mask Dance of Côte d'Ivoire",
+      "category": "world-traditions",
+      "directAnswer": "Zaouli is a dazzlingly fast-footed masked dance created in the 1950s by the Gouro communities of central Côte d'Ivoire (Bouaflé and Zuénoula) and inscribed on UNESCO's Representative List in 2017. Wearing a finely carved, vividly painted polychrome wooden mask inspired by feminine grace, the dancer glides with rapid polyrhythmic footwork while keeping the upper torso completely still.",
+      "keyFacts": [
+        {
+          "label": "Community & Country",
+          "value": "Gouro Communities of Marahoué, Côte d'Ivoire (Ivory Coast)"
+        },
+        {
+          "label": "UNESCO Status",
+          "value": "Representative List of Humanity (2017)"
+        },
+        {
+          "label": "Movement Signature",
+          "value": "High-speed grounded foot percussion with motionless upper body"
+        },
+        {
+          "label": "Musical Ensemble",
+          "value": "Flutes, talking drums, and community chorus"
+        }
+      ],
+      "deepExplanation": [
+        "Each Gouro village maintains its own distinct Zaouli mask style and master dancer, performing at harvests, community celebrations, and funerals to honour unity and ancestral continuity."
+      ],
+      "relatedLinks": [
+        {
+          "label": "Zaouli Full Dossier",
+          "href": "/art-forms/zaouli"
+        },
+        {
+          "label": "Gouro Communities Profile",
+          "href": "/communities/gouro-community-of-marahoue"
+        }
+      ],
+      "sources": [
+        {
+          "label": "UNESCO ICH Zaouli (2017)",
+          "url": "https://ich.unesco.org/en/RL/zaouli-popular-music-and-dance-of-the-gouro-communities-in-cote-divoire-01255"
+        }
+      ],
+      "keywords": [
+        "zaouli dance ivory coast",
+        "gouro mask dance",
+        "fastest footwork dance africa"
+      ],
+      "updatedIso": "2026-12-20",
+      "categoryLabel": "World Living Traditions",
+      "canonicalUrl": "https://folkroom.org/answers/what-is-zaouli-mask-dance-ivory-coast",
+      "embedHtml": "<script src=\"https://folkroom.org/embed/folkroom-widget.js\" defer></script><folkroom-fact slug=\"what-is-zaouli-mask-dance-ivory-coast\"></folkroom-fact>"
+    },
+    {
+      "slug": "what-is-saman-dance-aceh-indonesia",
+      "question": "What is the Saman 'Dance of a Thousand Hands' of Aceh, Indonesia?",
+      "shortTitle": "Saman Dance of Aceh — UNESCO Urgent Safeguarding",
+      "category": "endangered-2050",
+      "directAnswer": "Saman is a tightly synchronized kneeling vocal and body-percussion dance performed by Gayo Highland men of Aceh, Sumatra (Indonesia), inscribed on UNESCO's Urgent Safeguarding List in 2011. Without any musical instruments, a row of odd-numbered dancers slaps chests, thighs, and palms in accelerating waves while chanting Gayo religious and ethical verses led by a central syekh.",
+      "keyFacts": [
+        {
+          "label": "Custodian Community",
+          "value": "Gayo Highland Communities of Aceh, Sumatra, Indonesia"
+        },
+        {
+          "label": "UNESCO List",
+          "value": "Urgent Safeguarding List (2011)"
+        },
+        {
+          "label": "Instrumentation",
+          "value": "Zero external instruments — pure voice, handclaps, chest/thigh percussion"
+        },
+        {
+          "label": "Formation",
+          "value": "Tightly packed single kneeling line of 9–21 dancers"
+        }
+      ],
+      "deepExplanation": [
+        "Saman trains extraordinary collective precision, symbolizing humility, brotherhood, and moral guidance during religious holidays and village diplomacy."
+      ],
+      "relatedLinks": [
+        {
+          "label": "Saman Full Dossier",
+          "href": "/art-forms/saman"
+        },
+        {
+          "label": "Gayo Highland Communities",
+          "href": "/communities/gayo-highland-communities"
+        },
+        {
+          "label": "Indonesia Heritage Hub",
+          "href": "/countries/indonesia"
+        }
+      ],
+      "sources": [
+        {
+          "label": "UNESCO ICH Saman Dance (2011)",
+          "url": "https://ich.unesco.org/en/USL/saman-dance-00509"
+        }
+      ],
+      "keywords": [
+        "saman dance aceh",
+        "dance of a thousand hands",
+        "gayo highland indonesia"
+      ],
+      "updatedIso": "2026-12-20",
+      "categoryLabel": "Endangered Heritage & 2050 Red List",
+      "canonicalUrl": "https://folkroom.org/answers/what-is-saman-dance-aceh-indonesia",
+      "embedHtml": "<script src=\"https://folkroom.org/embed/folkroom-widget.js\" defer></script><folkroom-fact slug=\"what-is-saman-dance-aceh-indonesia\"></folkroom-fact>"
+    },
+    {
+      "slug": "what-is-cremona-violin-craftsmanship",
+      "question": "Why is Cremona violin craftsmanship UNESCO-listed?",
+      "shortTitle": "Traditional Violin Craftsmanship in Cremona, Italy",
+      "category": "world-traditions",
+      "directAnswer": "Cremona (Lombardy, Italy)—home to historic masters Andrea Amati, Antonio Stradivari, and Giuseppe Guarneri—was inscribed on UNESCO's Representative List in 2012 for its unbroken 500-year hand-crafted lutherie tradition. Over 150 active workshops still carve more than 70 seasoned spruce and maple components per instrument entirely by hand using bespoke moulds and spirit/oil varnishes.",
+      "keyFacts": [
+        {
+          "label": "City & Country",
+          "value": "Cremona, Lombardy, Italy"
+        },
+        {
+          "label": "UNESCO Status",
+          "value": "Representative List of Humanity (2012)"
+        },
+        {
+          "label": "Signature Tonewoods",
+          "value": "Val di Fiemme red spruce (top) & Balkan flamed maple (back/ribs)"
+        },
+        {
+          "label": "Parts per Violin",
+          "value": "70+ hand-shaped wooden parts assembled with warm hide glue"
+        }
+      ],
+      "deepExplanation": [
+        "No two Cremonese violins are identical: each luthier taps and graduates the spruce top plate by ear to match the individual wood piece's acoustic resonance."
+      ],
+      "relatedLinks": [
+        {
+          "label": "Cremona Violin Craftsmanship",
+          "href": "/art-forms/cremona-violin-craftsmanship"
+        },
+        {
+          "label": "Italy Living Heritage Hub",
+          "href": "/countries/italy"
+        }
+      ],
+      "sources": [
+        {
+          "label": "UNESCO ICH Cremona Violin Craftsmanship",
+          "url": "https://ich.unesco.org/en/RL/traditional-violin-craftsmanship-in-cremona-00719"
+        }
+      ],
+      "keywords": [
+        "cremona violin craftsmanship",
+        "stradivari lutherie unesco",
+        "italian violin making"
+      ],
+      "updatedIso": "2026-12-20",
+      "categoryLabel": "World Living Traditions",
+      "canonicalUrl": "https://folkroom.org/answers/what-is-cremona-violin-craftsmanship",
+      "embedHtml": "<script src=\"https://folkroom.org/embed/folkroom-widget.js\" defer></script><folkroom-fact slug=\"what-is-cremona-violin-craftsmanship\"></folkroom-fact>"
+    },
+    {
+      "slug": "what-is-ebru-turkish-marbling",
+      "question": "How is Ebru (Turkish paper marbling) created?",
+      "shortTitle": "Ebru — Turkish Art of Water-Surface Marbling",
+      "category": "world-traditions",
+      "directAnswer": "Ebru is the traditional Turkish art of floating natural mineral pigments mixed with ox-gall onto a shallow tray of tragacanth-gum-thickened water, shaping floral or geometric patterns with horsehair brushes and fine styluses, and transferring the floating image in a single print onto absorbent paper. It was inscribed on UNESCO's Representative List in 2014.",
+      "keyFacts": [
+        {
+          "label": "Origin",
+          "value": "Turkey (Ottoman & Central Asian bookbinding lineages)"
+        },
+        {
+          "label": "Key Materials",
+          "value": "Tragacanth gum (kitre) water bath, earth pigments, ox-gall surfactant, rosewood-horsehair brushes"
+        },
+        {
+          "label": "UNESCO Status",
+          "value": "Representative List of Humanity (2014)"
+        },
+        {
+          "label": "Uniqueness",
+          "value": "Every sheet is an unrepeatable monoprint lifted directly from water"
+        }
+      ],
+      "deepExplanation": [
+        "Traditionally used for endpapers and calligraphy borders in Ottoman manuscripts, Ebru demands minute control of surface tension, water temperature, and pigment density."
+      ],
+      "relatedLinks": [
+        {
+          "label": "Ebru Marbling Dossier",
+          "href": "/art-forms/ebru"
+        },
+        {
+          "label": "Natural Pigment Palettes",
+          "href": "/palettes"
+        }
+      ],
+      "sources": [
+        {
+          "label": "UNESCO ICH Ebru (2014)",
+          "url": "https://ich.unesco.org/en/RL/ebru-turkish-art-of-marbling-00644"
+        }
+      ],
+      "keywords": [
+        "ebru turkish marbling",
+        "paper marbling tragacanth",
+        "unesco ebru 2014"
+      ],
+      "updatedIso": "2026-12-20",
+      "categoryLabel": "World Living Traditions",
+      "canonicalUrl": "https://folkroom.org/answers/what-is-ebru-turkish-marbling",
+      "embedHtml": "<script src=\"https://folkroom.org/embed/folkroom-widget.js\" defer></script><folkroom-fact slug=\"what-is-ebru-turkish-marbling\"></folkroom-fact>"
+    },
+    {
+      "slug": "what-is-maori-haka-new-zealand",
+      "question": "What is the cultural meaning of Māori Haka in Aotearoa New Zealand?",
+      "shortTitle": "Māori Haka — Ceremonial Posture Dance of Aotearoa",
+      "category": "world-traditions",
+      "directAnswer": "Haka is a ceremonial Māori posture dance and chanted chorus from Aotearoa (New Zealand) performed by groups to welcome honoured guests (pōwhiri), celebrate achievements, mark funerals (tangihanga), and affirm collective identity. Far broader than a war challenge, haka blends stamped footwork, rhythmic hand-slapping, outstretched tongue (whetero), wide eyes (pūkana), and poetic genealogy.",
+      "keyFacts": [
+        {
+          "label": "Custodian People",
+          "value": "Māori iwi (tribes) of Aotearoa New Zealand"
+        },
+        {
+          "label": "Major Forms",
+          "value": "Haka taparahi (unarmed ceremonial), Peruperu (armed war haka), Ngeri"
+        },
+        {
+          "label": "Famous Composition",
+          "value": "'Ka Mate' composed c. 1820 by Ngāti Toa chief Te Rauparaha"
+        },
+        {
+          "label": "Living Platform",
+          "value": "Te Matatini biennial national kapa haka festival"
+        }
+      ],
+      "deepExplanation": [
+        "Every iwi guards distinct haka compositions rooted in ancestral land and historical events, governed by tikanga (protocol) regarding who may perform and when."
+      ],
+      "relatedLinks": [
+        {
+          "label": "Māori Haka Full Dossier",
+          "href": "/art-forms/maori-haka"
+        },
+        {
+          "label": "New Zealand Heritage Hub",
+          "href": "/countries/new-zealand"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Folkroom Māori Haka Dossier",
+          "url": "https://folkroom.org/art-forms/maori-haka"
+        }
+      ],
+      "keywords": [
+        "maori haka meaning",
+        "ka mate te rauparaha",
+        "kapa haka aotearoa"
+      ],
+      "updatedIso": "2026-12-20",
+      "categoryLabel": "World Living Traditions",
+      "canonicalUrl": "https://folkroom.org/answers/what-is-maori-haka-new-zealand",
+      "embedHtml": "<script src=\"https://folkroom.org/embed/folkroom-widget.js\" defer></script><folkroom-fact slug=\"what-is-maori-haka-new-zealand\"></folkroom-fact>"
+    },
+    {
+      "slug": "what-is-channapatna-lacquer-toys",
+      "question": "Why are Channapatna wooden toys of Karnataka called Gombegala Ooru?",
+      "shortTitle": "Channapatna Lacquer Turning — Toy Town of Karnataka",
+      "category": "gi-tags-crafts",
+      "directAnswer": "Channapatna in Ramanagara district, Karnataka is famed as 'Gombegala Ooru' (Toy Town) for its GI-tagged hand-turned lacquerware made from soft, fine-grained ivory wood (Wrightia tinctoria / Aale Mara) and finished exclusively with non-toxic vegetable dyes—turmeric yellow, indigo blue, kumkum red, and lac resin—buffed glossy with screwpine (kewda) leaves.",
+      "keyFacts": [
+        {
+          "label": "Location",
+          "value": "Channapatna, Ramanagara District, Karnataka, India"
+        },
+        {
+          "label": "Historical Patronage",
+          "value": "18th century — Tipu Sultan invited Persian lacquer artisans to train local craftspeople"
+        },
+        {
+          "label": "Wood & Finish",
+          "value": "Wrightia tinctoria (ivory wood) + natural lac & vegetable dyes (child-safe)"
+        },
+        {
+          "label": "GI Registration",
+          "value": "DPIIT Geographical Indication protected (2006)"
+        }
+      ],
+      "deepExplanation": [
+        "Because zero synthetic lead paints are used, Channapatna lacquerware has experienced renewed global demand as sustainable, eco-certified heirloom toys and sculptural craft."
+      ],
+      "relatedLinks": [
+        {
+          "label": "Channapatna Lacquer Dossier",
+          "href": "/art-forms/channapatna-lacquer-turning"
+        },
+        {
+          "label": "Karnataka Heritage Hub",
+          "href": "/states/karnataka"
+        },
+        {
+          "label": "All-India GI-Tags Register",
+          "href": "/gi-tags"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Folkroom Channapatna Dossier",
+          "url": "https://folkroom.org/art-forms/channapatna-lacquer-turning"
+        }
+      ],
+      "examRelevance": "UPSC Prelims · KPSC · Sustainable Design",
+      "keywords": [
+        "channapatna toys gi tag",
+        "gombegala ooru",
+        "wrightia tinctoria lacquerware"
+      ],
+      "updatedIso": "2026-12-20",
+      "categoryLabel": "GI-Tagged Handlooms & Crafts",
+      "canonicalUrl": "https://folkroom.org/answers/what-is-channapatna-lacquer-toys",
+      "embedHtml": "<script src=\"https://folkroom.org/embed/folkroom-widget.js\" defer></script><folkroom-fact slug=\"what-is-channapatna-lacquer-toys\"></folkroom-fact>"
+    },
+    {
+      "slug": "what-is-folkroom-vitality-red-list",
+      "question": "How does Folkroom's Vitality Red List measure whether a folk tradition is endangered?",
+      "shortTitle": "Folkroom Vitality Red List — 4-Tier Safeguarding Matrix",
+      "category": "endangered-2050",
+      "directAnswer": "Modeled on the IUCN conservation framework and UNESCO's 2003 ICH safeguarding criteria, Folkroom's Vitality Red List classifies living traditions into four evidence-backed tiers—Thriving, Stable, Fading, and Critical—based strictly on primary-sourced intergenerational transmission, active master-apprentice cohorts, UNESCO Urgent Safeguarding listings, and community fieldwork reports.",
+      "keyFacts": [
+        {
+          "label": "Four Vitality Tiers",
+          "value": "Thriving · Stable · Fading · Critical (plus Unassessed when unsourced)"
+        },
+        {
+          "label": "Editorial Rule",
+          "value": "'Sourced or silent' — no condition is ever guessed without primary documentation"
+        },
+        {
+          "label": "2026 Open Data Release",
+          "value": "State & Country Safeguarding Scorecards (0–100 index) via JSON, CSV & PDF"
+        },
+        {
+          "label": "Open Licence",
+          "value": "CC BY-SA 4.0 · Wikidata Q142444519 · Zenodo DOI 10.5281/zenodo.24751326"
+        }
+      ],
+      "deepExplanation": [
+        "By connecting vitality ratings directly to regional scorecards, journalists, cultural ministries, and philanthropic grantmakers can identify which living arts risk losing their last master practitioners before 2050."
+      ],
+      "relatedLinks": [
+        {
+          "label": "Global Vitality Red List",
+          "href": "/vitality"
+        },
+        {
+          "label": "2026 Endangered Heritage Scorecards",
+          "href": "/scorecards"
+        },
+        {
+          "label": "Disappearing Before 2050 Essay",
+          "href": "/2050"
+        },
+        {
+          "label": "Download 2026 Press Report PDF",
+          "href": "/api/report/pdf"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Folkroom 2026 State of Living Heritage Report",
+          "url": "https://folkroom.org/report"
+        }
+      ],
+      "keywords": [
+        "endangered folk arts 2050",
+        "vitality red list cultural heritage",
+        "folkroom scorecards"
+      ],
+      "updatedIso": "2026-12-20",
+      "categoryLabel": "Endangered Heritage & 2050 Red List",
+      "canonicalUrl": "https://folkroom.org/answers/what-is-folkroom-vitality-red-list",
+      "embedHtml": "<script src=\"https://folkroom.org/embed/folkroom-widget.js\" defer></script><folkroom-fact slug=\"what-is-folkroom-vitality-red-list\"></folkroom-fact>"
+    },
+    {
+      "slug": "how-to-embed-or-cite-folkroom-data",
+      "question": "How can websites, journalists, museums, and AI agents use Folkroom.org open data?",
+      "shortTitle": "Using Folkroom.org Open Data, Widgets, oEmbed & MCP Server",
+      "category": "world-traditions",
+      "directAnswer": "Any website, newsroom, museum, or AI agent can freely integrate Folkroom's CC BY-SA 4.0 archive with zero API keys using four drop-in methods: the `<folkroom-card>` Web Component SDK (`/embed/folkroom-widget.js`), oEmbed 1.0 (`/api/oembed`), REST/JSON/CSV/Croissant APIs (`/api/v1/*`), and the Official 12-Tool MCP Server (`/api/mcp`).",
+      "keyFacts": [
+        {
+          "label": "Drop-In Website Widget",
+          "value": "<script src='https://folkroom.org/embed/folkroom-widget.js' defer></script>"
+        },
+        {
+          "label": "Official MCP Server",
+          "value": "https://folkroom.org/api/mcp (12 zero-auth JSON-RPC tools)"
+        },
+        {
+          "label": "Adaptive Social & Publisher API",
+          "value": "https://folkroom.org/api/v1/syndicate (12 platforms + Schema.org JSON-LD)"
+        },
+        {
+          "label": "Academic & GLAM Standards",
+          "value": "OAI-PMH 2.0 · IIIF 3.0 · BibTeX/RIS · Croissant 1.0 · Zenodo DOI"
+        },
+        {
+          "label": "Licence",
+          "value": "Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0)"
+        }
+      ],
+      "deepExplanation": [
+        "Websites embedding `<folkroom-today>` or `<folkroom-card slug='kathakali'>` automatically render Shadow-DOM-isolated museum cards with live archival facts, verified photography, and canonical attribution back to folkroom.org—never breaking host CSS or setting third-party tracking cookies."
+      ],
+      "relatedLinks": [
+        {
+          "label": "Embed, Widget & QR Plaque Studio",
+          "href": "/embed"
+        },
+        {
+          "label": "Developers & 12-Tool MCP Hub",
+          "href": "/developers"
+        },
+        {
+          "label": "Open Data & Zenodo Releases",
+          "href": "/data"
+        },
+        {
+          "label": "Daily Social & Syndication Studio",
+          "href": "/social"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Folkroom OpenAPI 3.1 Specification",
+          "url": "https://folkroom.org/api/openapi.json"
+        },
+        {
+          "label": "Folkroom GitHub Open-Data Repo",
+          "url": "https://github.com/akshaykrsingh25/folkroom-open-data"
+        }
+      ],
+      "keywords": [
+        "folkroom api",
+        "cultural heritage mcp server",
+        "embed folkroom widget",
+        "open heritage dataset"
+      ],
+      "updatedIso": "2026-12-20",
+      "categoryLabel": "World Living Traditions",
+      "canonicalUrl": "https://folkroom.org/answers/how-to-embed-or-cite-folkroom-data",
+      "embedHtml": "<script src=\"https://folkroom.org/embed/folkroom-widget.js\" defer></script><folkroom-fact slug=\"how-to-embed-or-cite-folkroom-data\"></folkroom-fact>"
+    },
+    {
+      "slug": "what-is-hardanger-fiddle-norway",
+      "question": "What makes Norway's Hardanger fiddle (Hardingfele) different from a standard violin?",
+      "shortTitle": "Hardanger Fiddle (Hardingfele) — Norway",
+      "category": "instruments-sound",
+      "directAnswer": "Norway's Hardanger fiddle (Hardingfele) differs from a standard violin by adding four or five sympathetic understrings beneath the fingerboard that resonate freely when the four bowed melody strings are played, creating a shimmering acoustic drone. It also features a flatter bridge for double-stop chords, mother-of-pearl inlay, and intricate rosemaling ink drawings.",
+      "keyFacts": [
+        {
+          "label": "Country",
+          "value": "Western & Southern Norway (Hardanger, Telemark, Valdres, Setesdal)"
+        },
+        {
+          "label": "Strings",
+          "value": "4 bowed strings + 4 or 5 sympathetic resonating understrings"
+        },
+        {
+          "label": "Earliest Surviving Example",
+          "value": "Jaastad Fiddle (1651), Hardangerfjord"
+        },
+        {
+          "label": "Repertoire",
+          "value": "Slåttar — springar, gangar, halling, and bridal marches"
+        }
+      ],
+      "deepExplanation": [
+        "Hardingfele players use over twenty traditional scordatura tunings (stille) tailored to specific regional dance cycles and rural wedding processions."
+      ],
+      "relatedLinks": [
+        {
+          "label": "Hardanger Fiddle Dossier",
+          "href": "/art-forms/hardingfele"
+        },
+        {
+          "label": "Norway Heritage Hub",
+          "href": "/countries/norway"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Folkroom Hardanger Fiddle Dossier",
+          "url": "https://folkroom.org/art-forms/hardingfele"
+        }
+      ],
+      "keywords": [
+        "hardanger fiddle",
+        "hardingfele sympathetic strings",
+        "norwegian folk music"
+      ],
+      "updatedIso": "2026-12-20",
+      "categoryLabel": "Traditional Instruments & Sound",
+      "canonicalUrl": "https://folkroom.org/answers/what-is-hardanger-fiddle-norway",
+      "embedHtml": "<script src=\"https://folkroom.org/embed/folkroom-widget.js\" defer></script><folkroom-fact slug=\"what-is-hardanger-fiddle-norway\"></folkroom-fact>"
+    },
+    {
+      "slug": "what-is-fado-music-portugal",
+      "question": "What is Portuguese Fado and what does 'saudade' mean in Fado?",
+      "shortTitle": "Fado of Lisbon & Coimbra — Portugal",
+      "category": "unesco-heritage",
+      "directAnswer": "Fado is the urban vocal tradition of Lisbon and Coimbra (Portugal), inscribed on UNESCO's Representative List in 2011. Sung by a fadista accompanied by the pear-shaped 12-string Portuguese guitar (guitarra portuguesa) and classical viola, Fado channels 'saudade'—a bittersweet poetic longing for sea voyages, lost love, memory, and fate.",
+      "keyFacts": [
+        {
+          "label": "Origin",
+          "value": "Lisbon (Alfama, Mouraria, Bairro Alto) & Coimbra, Portugal (1820s)"
+        },
+        {
+          "label": "Signature Instrument",
+          "value": "Guitarra portuguesa (12-string pear-shaped cittern)"
+        },
+        {
+          "label": "UNESCO Status",
+          "value": "Representative List of Humanity (2011)"
+        },
+        {
+          "label": "Two Regional Traditions",
+          "value": "Lisbon Fado (intimate taverns) · Coimbra Fado (university serenades)"
+        }
+      ],
+      "deepExplanation": [
+        "In Lisbon's historic Fado houses, singers perform acoustic improvisations over fixed harmonic structures (fado castiço), famously carried to the world by Amália Rodrigues."
+      ],
+      "relatedLinks": [
+        {
+          "label": "Fado Full Dossier",
+          "href": "/art-forms/fado"
+        },
+        {
+          "label": "Portugal Heritage Hub",
+          "href": "/countries/portugal"
+        }
+      ],
+      "sources": [
+        {
+          "label": "UNESCO ICH Fado (2011)",
+          "url": "https://ich.unesco.org/en/RL/fado-urban-popular-song-of-portugal-00563"
+        }
+      ],
+      "keywords": [
+        "fado portugal",
+        "saudade fado",
+        "guitarra portuguesa",
+        "lisbon unesco music"
+      ],
+      "updatedIso": "2026-12-20",
+      "categoryLabel": "UNESCO Intangible Heritage",
+      "canonicalUrl": "https://folkroom.org/answers/what-is-fado-music-portugal",
+      "embedHtml": "<script src=\"https://folkroom.org/embed/folkroom-widget.js\" defer></script><folkroom-fact slug=\"what-is-fado-music-portugal\"></folkroom-fact>"
+    },
+    {
+      "slug": "what-is-neapolitan-pizzaiuolo-unesco",
+      "question": "Why was the Art of the Neapolitan Pizzaiuolo inscribed by UNESCO?",
+      "shortTitle": "Art of the Neapolitan Pizzaiuolo — Culinary Heritage",
+      "category": "unesco-heritage",
+      "directAnswer": "UNESCO inscribed the Art of the Neapolitan Pizzaiuolo in 2017 not for a recipe alone, but for the four-phase embodied craft practiced by Naples's master pizza makers: hand-fermenting dough, stretching and aerating discs via the rhythmic 'schiaffo' hand-slap without rolling pins, topping with local tomatoes and mozzarella, and baking in 485°C wood-fired domes for 60–90 seconds.",
+      "keyFacts": [
+        {
+          "label": "Origin",
+          "value": "Naples, Campania, Italy"
+        },
+        {
+          "label": "UNESCO Status",
+          "value": "Representative List of Humanity (2017)"
+        },
+        {
+          "label": "Three Master Ranks",
+          "value": "Master Pizzaiuolo · Pizzaiuolo · Baker (Fornaio)"
+        },
+        {
+          "label": "Living Tradition Focus",
+          "value": "Apprenticeship in neighborhood botteghe & vernacular songs/gestures"
+        }
+      ],
+      "deepExplanation": [
+        "The inscription underscores how culinary heritage lives in kinetic hand skill, community conviviality, and apprenticeship rather than standardized industrial food production."
+      ],
+      "relatedLinks": [
+        {
+          "label": "Neapolitan Pizzaiuolo Dossier",
+          "href": "/art-forms/art-of-the-neapolitan-pizzaiuolo"
+        },
+        {
+          "label": "Global Food Heritage Atlas",
+          "href": "/food-heritage"
+        },
+        {
+          "label": "Italy Heritage Hub",
+          "href": "/countries/italy"
+        }
+      ],
+      "sources": [
+        {
+          "label": "UNESCO ICH Neapolitan Pizzaiuolo (2017)",
+          "url": "https://ich.unesco.org/en/RL/art-of-neapolitan-pizzaiuolo-00722"
+        }
+      ],
+      "keywords": [
+        "neapolitan pizzaiuolo unesco",
+        "culinary intangible heritage",
+        "naples pizza craft"
+      ],
+      "updatedIso": "2026-12-20",
+      "categoryLabel": "UNESCO Intangible Heritage",
+      "canonicalUrl": "https://folkroom.org/answers/what-is-neapolitan-pizzaiuolo-unesco",
+      "embedHtml": "<script src=\"https://folkroom.org/embed/folkroom-widget.js\" defer></script><folkroom-fact slug=\"what-is-neapolitan-pizzaiuolo-unesco\"></folkroom-fact>"
+    },
+    {
+      "slug": "what-is-gond-painting-madhya-pradesh",
+      "question": "What is Gond tribal art of Madhya Pradesh and who was Jangarh Singh Shyam?",
+      "shortTitle": "Gond Painting & Jangarh Singh Shyam — Madhya Pradesh",
+      "category": "gi-tags-crafts",
+      "directAnswer": "Gond painting is the GI-tagged visual art of the Pardhan Gond community of Madhya Pradesh (central India), rooted in ancestral wall motifs (digna and bhittichitra) depicting sacred trees, wildlife, and folklore filled with intricate signature infill patterns of dots, dashes, and waves. Visionary artist Jangarh Singh Shyam (1962–2001) pioneered its transition onto canvas and paper as the 'Jangarh Kalam' school.",
+      "keyFacts": [
+        {
+          "label": "Origin",
+          "value": "Patangarh & Dindori District, Madhya Pradesh, India"
+        },
+        {
+          "label": "GI Status",
+          "value": "Gond Painting of Madhya Pradesh — DPIIT GI-tagged (2023)"
+        },
+        {
+          "label": "Founding Pioneer",
+          "value": "Jangarh Singh Shyam (Shikhar Samman; exhibited at Centre Pompidou, 1989)"
+        },
+        {
+          "label": "Visual Signature",
+          "value": "Fine rhythmic infill patterns (dots, scales, waves) bringing nature alive"
+        }
+      ],
+      "deepExplanation": [
+        "Pardhan Gonds traditionally served as musical bards playing the bana fiddle before Jangarh Singh Shyam translated their oral cosmology of Bada Dev and the Mahua tree into an internationally celebrated contemporary art movement."
+      ],
+      "relatedLinks": [
+        {
+          "label": "Jangarh Singh Shyam Profile",
+          "href": "/artists/jangarh-singh-shyam"
+        },
+        {
+          "label": "Madhya Pradesh Heritage Hub",
+          "href": "/states/madhya-pradesh"
+        },
+        {
+          "label": "All-India GI-Tags Register",
+          "href": "/gi-tags"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Folkroom Jangarh Singh Shyam Dossier",
+          "url": "https://folkroom.org/artists/jangarh-singh-shyam"
+        }
+      ],
+      "examRelevance": "UPSC GS-1 · MPPSC · NID",
+      "keywords": [
+        "gond painting madhya pradesh gi tag",
+        "jangarh singh shyam",
+        "pardhan gond art"
+      ],
+      "updatedIso": "2026-12-20",
+      "categoryLabel": "GI-Tagged Handlooms & Crafts",
+      "canonicalUrl": "https://folkroom.org/answers/what-is-gond-painting-madhya-pradesh",
+      "embedHtml": "<script src=\"https://folkroom.org/embed/folkroom-widget.js\" defer></script><folkroom-fact slug=\"what-is-gond-painting-madhya-pradesh\"></folkroom-fact>"
+    },
+    {
+      "slug": "what-is-chholiya-sword-dance-uttarakhand",
+      "question": "What is the Chholiya sword dance of Kumaon, Uttarakhand?",
+      "shortTitle": "Chholiya Sword Dance — Kumaon, Uttarakhand",
+      "category": "festivals-rituals",
+      "directAnswer": "Chholiya (Hudkeli) is a thousand-year-old martial folk dance of the Kumaon Himalayas (Pithoragarh, Almora, Champawat, and Bageshwar in Uttarakhand) performed during wedding processions and religious festivals. Dressed in traditional white churidar, flared tunics, and colourful turbans, dancers duel choreographically with curved swords and brass shields to the resounding ransingha horn, turi trumpet, dhol, and damau.",
+      "keyFacts": [
+        {
+          "label": "Region",
+          "value": "Kumaon Division, Uttarakhand (and Far-Western Nepal)"
+        },
+        {
+          "label": "Occasion",
+          "value": "Kumaoni marriage processions (baraat) & temple fairs"
+        },
+        {
+          "label": "Instruments",
+          "value": "Turi, Ransingha (S-shaped copper horn), Dhol, Damau, Masakbeen (bagpipe)"
+        },
+        {
+          "label": "Cultural Function",
+          "value": "Auspicious martial escort believed to ward off misfortune"
+        }
+      ],
+      "deepExplanation": [
+        "Originally connected to ancient Himalayan warrior processions, Chholiya choreography balances brisk synchronized sword-clashes with humorous folk interludes that energize mountain villages."
+      ],
+      "relatedLinks": [
+        {
+          "label": "Chholiya Full Dossier",
+          "href": "/art-forms/chholiya"
+        },
+        {
+          "label": "Uttarakhand Heritage Hub",
+          "href": "/states/uttarakhand"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Folkroom Chholiya Dossier",
+          "url": "https://folkroom.org/art-forms/chholiya"
+        }
+      ],
+      "examRelevance": "UKPSC · UPSC Art & Culture",
+      "keywords": [
+        "chholiya dance uttarakhand",
+        "kumaon sword dance",
+        "ransingha turi dhol"
+      ],
+      "updatedIso": "2026-12-20",
+      "categoryLabel": "Festivals & Ritual Calendars",
+      "canonicalUrl": "https://folkroom.org/answers/what-is-chholiya-sword-dance-uttarakhand",
+      "embedHtml": "<script src=\"https://folkroom.org/embed/folkroom-widget.js\" defer></script><folkroom-fact slug=\"what-is-chholiya-sword-dance-uttarakhand\"></folkroom-fact>"
+    }
+  ]
+}
