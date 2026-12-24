@@ -1,0 +1,912 @@
+{
+  "schema": "folkroom-vitality-explainability-v1",
+  "methodology": "Linear additive model calibrated with JAX ridge solver and exported to LiteRT (.tflite); every score equals bias + sum(feature_i * weight_i) with zero hidden layers.",
+  "model": {
+    "bias": 25.949,
+    "rSquared": 0.9718,
+    "mae": 1.34,
+    "scorecardsAnalyzed": 62,
+    "traditionsAudited": 120,
+    "components": [
+      {
+        "key": "thriving_ratio",
+        "label": "Thriving Transmission Share",
+        "description": "Fraction of documented traditions with thriving intergenerational continuity.",
+        "weight": 71.52
+      },
+      {
+        "key": "stable_ratio",
+        "label": "Stable Practice Share",
+        "description": "Fraction of documented traditions with active, stable practitioner transmission.",
+        "weight": 49.87
+      },
+      {
+        "key": "at_risk_ratio",
+        "label": "Endangered / Fading Risk Share",
+        "description": "Fraction of traditions in critical or fading condition (negative weight).",
+        "weight": -1.43
+      },
+      {
+        "key": "unesco_coverage_ratio",
+        "label": "UNESCO Inscription Coverage",
+        "description": "Share of regional traditions inscribed on UNESCO Intangible Cultural Heritage lists.",
+        "weight": 1.02
+      },
+      {
+        "key": "unesco_gap_ratio",
+        "label": "Unprotected At-Risk Gap",
+        "description": "Share of traditions that are at-risk yet lack international UNESCO protection (negative weight).",
+        "weight": 11.17
+      },
+      {
+        "key": "source_depth_norm",
+        "label": "Primary Citation Depth",
+        "description": "Normalized average cited primary sources per tradition (capped at 20 sources = 1.0).",
+        "weight": 2.28
+      }
+    ],
+    "tflite": {
+      "file": "data-release/folkroom-vitality-scorer.tflite",
+      "sizeBytes": 1176,
+      "maxParityError": 8e-06,
+      "tensorflowVersion": "2.22.1",
+      "jaxVersion": "0.12.2"
+    }
+  },
+  "urgentRegionalGaps": [
+    {
+      "slug": "india",
+      "name": "India",
+      "scope": "country",
+      "parentRegion": "Asia",
+      "totalDocumented": 25,
+      "atRiskCount": 2,
+      "unescoProtectionGapCount": 1,
+      "actualHealthIndex": 79,
+      "explainedScore": 80.0,
+      "urgencyTier": "Elevated Transmission Watch",
+      "canonicalUrl": "https://folkroom.org/scorecards/india",
+      "contributions": [
+        {
+          "key": "thriving_ratio",
+          "label": "Thriving Transmission Share",
+          "value": 0.48,
+          "weight": 71.52,
+          "contribution": 34.33
+        },
+        {
+          "key": "stable_ratio",
+          "label": "Stable Practice Share",
+          "value": 0.36,
+          "weight": 49.87,
+          "contribution": 17.95
+        },
+        {
+          "key": "at_risk_ratio",
+          "label": "Endangered / Fading Risk Share",
+          "value": 0.08,
+          "weight": -1.43,
+          "contribution": -0.11
+        },
+        {
+          "key": "unesco_coverage_ratio",
+          "label": "UNESCO Inscription Coverage",
+          "value": 0.16,
+          "weight": 1.02,
+          "contribution": 0.16
+        },
+        {
+          "key": "unesco_gap_ratio",
+          "label": "Unprotected At-Risk Gap",
+          "value": 0.04,
+          "weight": 11.17,
+          "contribution": 0.45
+        },
+        {
+          "key": "source_depth_norm",
+          "label": "Primary Citation Depth",
+          "value": 0.554,
+          "weight": 2.28,
+          "contribution": 1.27
+        }
+      ]
+    },
+    {
+      "slug": "india-jammu-and-kashmir",
+      "name": "Jammu & Kashmir",
+      "scope": "india-state",
+      "parentRegion": "North India",
+      "totalDocumented": 1,
+      "atRiskCount": 1,
+      "unescoProtectionGapCount": 1,
+      "actualHealthIndex": 38,
+      "explainedScore": 37.4,
+      "urgencyTier": "Urgent Safeguarding Priority",
+      "canonicalUrl": "https://folkroom.org/scorecards/india-jammu-and-kashmir",
+      "contributions": [
+        {
+          "key": "thriving_ratio",
+          "label": "Thriving Transmission Share",
+          "value": 0.0,
+          "weight": 71.52,
+          "contribution": 0.0
+        },
+        {
+          "key": "stable_ratio",
+          "label": "Stable Practice Share",
+          "value": 0.0,
+          "weight": 49.87,
+          "contribution": 0.0
+        },
+        {
+          "key": "at_risk_ratio",
+          "label": "Endangered / Fading Risk Share",
+          "value": 1.0,
+          "weight": -1.43,
+          "contribution": -1.43
+        },
+        {
+          "key": "unesco_coverage_ratio",
+          "label": "UNESCO Inscription Coverage",
+          "value": 0.0,
+          "weight": 1.02,
+          "contribution": 0.0
+        },
+        {
+          "key": "unesco_gap_ratio",
+          "label": "Unprotected At-Risk Gap",
+          "value": 1.0,
+          "weight": 11.17,
+          "contribution": 11.17
+        },
+        {
+          "key": "source_depth_norm",
+          "label": "Primary Citation Depth",
+          "value": 0.75,
+          "weight": 2.28,
+          "contribution": 1.71
+        }
+      ]
+    },
+    {
+      "slug": "italy",
+      "name": "Italy",
+      "scope": "country",
+      "parentRegion": "Europe",
+      "totalDocumented": 6,
+      "atRiskCount": 2,
+      "unescoProtectionGapCount": 0,
+      "actualHealthIndex": 79,
+      "explainedScore": 75.4,
+      "urgencyTier": "Elevated Transmission Watch",
+      "canonicalUrl": "https://folkroom.org/scorecards/italy",
+      "contributions": [
+        {
+          "key": "thriving_ratio",
+          "label": "Thriving Transmission Share",
+          "value": 0.667,
+          "weight": 71.52,
+          "contribution": 47.68
+        },
+        {
+          "key": "stable_ratio",
+          "label": "Stable Practice Share",
+          "value": 0.0,
+          "weight": 49.87,
+          "contribution": 0.0
+        },
+        {
+          "key": "at_risk_ratio",
+          "label": "Endangered / Fading Risk Share",
+          "value": 0.333,
+          "weight": -1.43,
+          "contribution": -0.48
+        },
+        {
+          "key": "unesco_coverage_ratio",
+          "label": "UNESCO Inscription Coverage",
+          "value": 0.833,
+          "weight": 1.02,
+          "contribution": 0.85
+        },
+        {
+          "key": "unesco_gap_ratio",
+          "label": "Unprotected At-Risk Gap",
+          "value": 0.0,
+          "weight": 11.17,
+          "contribution": 0.0
+        },
+        {
+          "key": "source_depth_norm",
+          "label": "Primary Citation Depth",
+          "value": 0.625,
+          "weight": 2.28,
+          "contribution": 1.43
+        }
+      ]
+    },
+    {
+      "slug": "mongolia",
+      "name": "Mongolia",
+      "scope": "country",
+      "parentRegion": "Asia",
+      "totalDocumented": 2,
+      "atRiskCount": 1,
+      "unescoProtectionGapCount": 0,
+      "actualHealthIndex": 56,
+      "explainedScore": 63.4,
+      "urgencyTier": "Urgent Safeguarding Priority",
+      "canonicalUrl": "https://folkroom.org/scorecards/mongolia",
+      "contributions": [
+        {
+          "key": "thriving_ratio",
+          "label": "Thriving Transmission Share",
+          "value": 0.5,
+          "weight": 71.52,
+          "contribution": 35.76
+        },
+        {
+          "key": "stable_ratio",
+          "label": "Stable Practice Share",
+          "value": 0.0,
+          "weight": 49.87,
+          "contribution": 0.0
+        },
+        {
+          "key": "at_risk_ratio",
+          "label": "Endangered / Fading Risk Share",
+          "value": 0.5,
+          "weight": -1.43,
+          "contribution": -0.72
+        },
+        {
+          "key": "unesco_coverage_ratio",
+          "label": "UNESCO Inscription Coverage",
+          "value": 1.0,
+          "weight": 1.02,
+          "contribution": 1.02
+        },
+        {
+          "key": "unesco_gap_ratio",
+          "label": "Unprotected At-Risk Gap",
+          "value": 0.0,
+          "weight": 11.17,
+          "contribution": 0.0
+        },
+        {
+          "key": "source_depth_norm",
+          "label": "Primary Citation Depth",
+          "value": 0.6,
+          "weight": 2.28,
+          "contribution": 1.37
+        }
+      ]
+    },
+    {
+      "slug": "vietnam",
+      "name": "Vietnam",
+      "scope": "country",
+      "parentRegion": "Asia",
+      "totalDocumented": 2,
+      "atRiskCount": 1,
+      "unescoProtectionGapCount": 0,
+      "actualHealthIndex": 56,
+      "explainedScore": 62.8,
+      "urgencyTier": "Urgent Safeguarding Priority",
+      "canonicalUrl": "https://folkroom.org/scorecards/vietnam",
+      "contributions": [
+        {
+          "key": "thriving_ratio",
+          "label": "Thriving Transmission Share",
+          "value": 0.5,
+          "weight": 71.52,
+          "contribution": 35.76
+        },
+        {
+          "key": "stable_ratio",
+          "label": "Stable Practice Share",
+          "value": 0.0,
+          "weight": 49.87,
+          "contribution": 0.0
+        },
+        {
+          "key": "at_risk_ratio",
+          "label": "Endangered / Fading Risk Share",
+          "value": 0.5,
+          "weight": -1.43,
+          "contribution": -0.72
+        },
+        {
+          "key": "unesco_coverage_ratio",
+          "label": "UNESCO Inscription Coverage",
+          "value": 0.5,
+          "weight": 1.02,
+          "contribution": 0.51
+        },
+        {
+          "key": "unesco_gap_ratio",
+          "label": "Unprotected At-Risk Gap",
+          "value": 0.0,
+          "weight": 11.17,
+          "contribution": 0.0
+        },
+        {
+          "key": "source_depth_norm",
+          "label": "Primary Citation Depth",
+          "value": 0.55,
+          "weight": 2.28,
+          "contribution": 1.26
+        }
+      ]
+    },
+    {
+      "slug": "saudi-arabia",
+      "name": "Saudi Arabia",
+      "scope": "country",
+      "parentRegion": "Middle East",
+      "totalDocumented": 2,
+      "atRiskCount": 1,
+      "unescoProtectionGapCount": 0,
+      "actualHealthIndex": 58,
+      "explainedScore": 52.1,
+      "urgencyTier": "Urgent Safeguarding Priority",
+      "canonicalUrl": "https://folkroom.org/scorecards/saudi-arabia",
+      "contributions": [
+        {
+          "key": "thriving_ratio",
+          "label": "Thriving Transmission Share",
+          "value": 0.0,
+          "weight": 71.52,
+          "contribution": 0.0
+        },
+        {
+          "key": "stable_ratio",
+          "label": "Stable Practice Share",
+          "value": 0.5,
+          "weight": 49.87,
+          "contribution": 24.94
+        },
+        {
+          "key": "at_risk_ratio",
+          "label": "Endangered / Fading Risk Share",
+          "value": 0.5,
+          "weight": -1.43,
+          "contribution": -0.72
+        },
+        {
+          "key": "unesco_coverage_ratio",
+          "label": "UNESCO Inscription Coverage",
+          "value": 1.0,
+          "weight": 1.02,
+          "contribution": 1.02
+        },
+        {
+          "key": "unesco_gap_ratio",
+          "label": "Unprotected At-Risk Gap",
+          "value": 0.0,
+          "weight": 11.17,
+          "contribution": 0.0
+        },
+        {
+          "key": "source_depth_norm",
+          "label": "Primary Citation Depth",
+          "value": 0.4,
+          "weight": 2.28,
+          "contribution": 0.91
+        }
+      ]
+    },
+    {
+      "slug": "turkey",
+      "name": "Turkey",
+      "scope": "country",
+      "parentRegion": "Middle East",
+      "totalDocumented": 3,
+      "atRiskCount": 1,
+      "unescoProtectionGapCount": 0,
+      "actualHealthIndex": 72,
+      "explainedScore": 68.2,
+      "urgencyTier": "Elevated Transmission Watch",
+      "canonicalUrl": "https://folkroom.org/scorecards/turkey",
+      "contributions": [
+        {
+          "key": "thriving_ratio",
+          "label": "Thriving Transmission Share",
+          "value": 0.333,
+          "weight": 71.52,
+          "contribution": 23.84
+        },
+        {
+          "key": "stable_ratio",
+          "label": "Stable Practice Share",
+          "value": 0.333,
+          "weight": 49.87,
+          "contribution": 16.62
+        },
+        {
+          "key": "at_risk_ratio",
+          "label": "Endangered / Fading Risk Share",
+          "value": 0.333,
+          "weight": -1.43,
+          "contribution": -0.48
+        },
+        {
+          "key": "unesco_coverage_ratio",
+          "label": "UNESCO Inscription Coverage",
+          "value": 1.0,
+          "weight": 1.02,
+          "contribution": 1.02
+        },
+        {
+          "key": "unesco_gap_ratio",
+          "label": "Unprotected At-Risk Gap",
+          "value": 0.0,
+          "weight": 11.17,
+          "contribution": 0.0
+        },
+        {
+          "key": "source_depth_norm",
+          "label": "Primary Citation Depth",
+          "value": 0.533,
+          "weight": 2.28,
+          "contribution": 1.22
+        }
+      ]
+    },
+    {
+      "slug": "india-kerala",
+      "name": "Kerala",
+      "scope": "india-state",
+      "parentRegion": "South India",
+      "totalDocumented": 5,
+      "atRiskCount": 1,
+      "unescoProtectionGapCount": 0,
+      "actualHealthIndex": 79,
+      "explainedScore": 75.7,
+      "urgencyTier": "Elevated Transmission Watch",
+      "canonicalUrl": "https://folkroom.org/scorecards/india-kerala",
+      "contributions": [
+        {
+          "key": "thriving_ratio",
+          "label": "Thriving Transmission Share",
+          "value": 0.4,
+          "weight": 71.52,
+          "contribution": 28.61
+        },
+        {
+          "key": "stable_ratio",
+          "label": "Stable Practice Share",
+          "value": 0.4,
+          "weight": 49.87,
+          "contribution": 19.95
+        },
+        {
+          "key": "at_risk_ratio",
+          "label": "Endangered / Fading Risk Share",
+          "value": 0.2,
+          "weight": -1.43,
+          "contribution": -0.29
+        },
+        {
+          "key": "unesco_coverage_ratio",
+          "label": "UNESCO Inscription Coverage",
+          "value": 0.2,
+          "weight": 1.02,
+          "contribution": 0.2
+        },
+        {
+          "key": "unesco_gap_ratio",
+          "label": "Unprotected At-Risk Gap",
+          "value": 0.0,
+          "weight": 11.17,
+          "contribution": 0.0
+        },
+        {
+          "key": "source_depth_norm",
+          "label": "Primary Citation Depth",
+          "value": 0.57,
+          "weight": 2.28,
+          "contribution": 1.3
+        }
+      ]
+    },
+    {
+      "slug": "indonesia",
+      "name": "Indonesia",
+      "scope": "country",
+      "parentRegion": "Asia",
+      "totalDocumented": 5,
+      "atRiskCount": 1,
+      "unescoProtectionGapCount": 0,
+      "actualHealthIndex": 83,
+      "explainedScore": 80.9,
+      "urgencyTier": "Elevated Transmission Watch",
+      "canonicalUrl": "https://folkroom.org/scorecards/indonesia",
+      "contributions": [
+        {
+          "key": "thriving_ratio",
+          "label": "Thriving Transmission Share",
+          "value": 0.6,
+          "weight": 71.52,
+          "contribution": 42.91
+        },
+        {
+          "key": "stable_ratio",
+          "label": "Stable Practice Share",
+          "value": 0.2,
+          "weight": 49.87,
+          "contribution": 9.97
+        },
+        {
+          "key": "at_risk_ratio",
+          "label": "Endangered / Fading Risk Share",
+          "value": 0.2,
+          "weight": -1.43,
+          "contribution": -0.29
+        },
+        {
+          "key": "unesco_coverage_ratio",
+          "label": "UNESCO Inscription Coverage",
+          "value": 1.0,
+          "weight": 1.02,
+          "contribution": 1.02
+        },
+        {
+          "key": "unesco_gap_ratio",
+          "label": "Unprotected At-Risk Gap",
+          "value": 0.0,
+          "weight": 11.17,
+          "contribution": 0.0
+        },
+        {
+          "key": "source_depth_norm",
+          "label": "Primary Citation Depth",
+          "value": 0.57,
+          "weight": 2.28,
+          "contribution": 1.3
+        }
+      ]
+    },
+    {
+      "slug": "india-bihar",
+      "name": "Bihar",
+      "scope": "india-state",
+      "parentRegion": "East India",
+      "totalDocumented": 3,
+      "atRiskCount": 0,
+      "unescoProtectionGapCount": 0,
+      "actualHealthIndex": 59,
+      "explainedScore": 67.6,
+      "urgencyTier": "Active Stewardship",
+      "canonicalUrl": "https://folkroom.org/scorecards/india-bihar",
+      "contributions": [
+        {
+          "key": "thriving_ratio",
+          "label": "Thriving Transmission Share",
+          "value": 0.333,
+          "weight": 71.52,
+          "contribution": 23.84
+        },
+        {
+          "key": "stable_ratio",
+          "label": "Stable Practice Share",
+          "value": 0.333,
+          "weight": 49.87,
+          "contribution": 16.62
+        },
+        {
+          "key": "at_risk_ratio",
+          "label": "Endangered / Fading Risk Share",
+          "value": 0.0,
+          "weight": -1.43,
+          "contribution": -0.0
+        },
+        {
+          "key": "unesco_coverage_ratio",
+          "label": "UNESCO Inscription Coverage",
+          "value": 0.0,
+          "weight": 1.02,
+          "contribution": 0.0
+        },
+        {
+          "key": "unesco_gap_ratio",
+          "label": "Unprotected At-Risk Gap",
+          "value": 0.0,
+          "weight": 11.17,
+          "contribution": 0.0
+        },
+        {
+          "key": "source_depth_norm",
+          "label": "Primary Citation Depth",
+          "value": 0.517,
+          "weight": 2.28,
+          "contribution": 1.18
+        }
+      ]
+    },
+    {
+      "slug": "india-odisha",
+      "name": "Odisha",
+      "scope": "india-state",
+      "parentRegion": "East India",
+      "totalDocumented": 4,
+      "atRiskCount": 0,
+      "unescoProtectionGapCount": 0,
+      "actualHealthIndex": 64,
+      "explainedScore": 70.2,
+      "urgencyTier": "Active Stewardship",
+      "canonicalUrl": "https://folkroom.org/scorecards/india-odisha",
+      "contributions": [
+        {
+          "key": "thriving_ratio",
+          "label": "Thriving Transmission Share",
+          "value": 0.25,
+          "weight": 71.52,
+          "contribution": 17.88
+        },
+        {
+          "key": "stable_ratio",
+          "label": "Stable Practice Share",
+          "value": 0.5,
+          "weight": 49.87,
+          "contribution": 24.94
+        },
+        {
+          "key": "at_risk_ratio",
+          "label": "Endangered / Fading Risk Share",
+          "value": 0.0,
+          "weight": -1.43,
+          "contribution": -0.0
+        },
+        {
+          "key": "unesco_coverage_ratio",
+          "label": "UNESCO Inscription Coverage",
+          "value": 0.25,
+          "weight": 1.02,
+          "contribution": 0.26
+        },
+        {
+          "key": "unesco_gap_ratio",
+          "label": "Unprotected At-Risk Gap",
+          "value": 0.0,
+          "weight": 11.17,
+          "contribution": 0.0
+        },
+        {
+          "key": "source_depth_norm",
+          "label": "Primary Citation Depth",
+          "value": 0.5,
+          "weight": 2.28,
+          "contribution": 1.14
+        }
+      ]
+    },
+    {
+      "slug": "india-karnataka",
+      "name": "Karnataka",
+      "scope": "india-state",
+      "parentRegion": "South India",
+      "totalDocumented": 4,
+      "atRiskCount": 0,
+      "unescoProtectionGapCount": 0,
+      "actualHealthIndex": 70,
+      "explainedScore": 75.1,
+      "urgencyTier": "Active Stewardship",
+      "canonicalUrl": "https://folkroom.org/scorecards/india-karnataka",
+      "contributions": [
+        {
+          "key": "thriving_ratio",
+          "label": "Thriving Transmission Share",
+          "value": 0.5,
+          "weight": 71.52,
+          "contribution": 35.76
+        },
+        {
+          "key": "stable_ratio",
+          "label": "Stable Practice Share",
+          "value": 0.25,
+          "weight": 49.87,
+          "contribution": 12.47
+        },
+        {
+          "key": "at_risk_ratio",
+          "label": "Endangered / Fading Risk Share",
+          "value": 0.0,
+          "weight": -1.43,
+          "contribution": -0.0
+        },
+        {
+          "key": "unesco_coverage_ratio",
+          "label": "UNESCO Inscription Coverage",
+          "value": 0.0,
+          "weight": 1.02,
+          "contribution": 0.0
+        },
+        {
+          "key": "unesco_gap_ratio",
+          "label": "Unprotected At-Risk Gap",
+          "value": 0.0,
+          "weight": 11.17,
+          "contribution": 0.0
+        },
+        {
+          "key": "source_depth_norm",
+          "label": "Primary Citation Depth",
+          "value": 0.4,
+          "weight": 2.28,
+          "contribution": 0.91
+        }
+      ]
+    }
+  ],
+  "thinDocumentationQueue": [
+    {
+      "slug": "channapatna-lacquer-turning",
+      "title": "Channapatna Wood & Lac Turning",
+      "country": "India",
+      "vitalityCondition": "unknown",
+      "citedSourcesCount": 4,
+      "url": "https://folkroom.org/art-forms/channapatna-lacquer-turning"
+    },
+    {
+      "slug": "zapotec-pedal-loom-weaving",
+      "title": "Zapotec Pedal-Loom Weaving",
+      "country": "Mexico",
+      "vitalityCondition": "unknown",
+      "citedSourcesCount": 4,
+      "url": "https://folkroom.org/art-forms/zapotec-pedal-loom-weaving"
+    },
+    {
+      "slug": "pattachitra-scroll-painting",
+      "title": "Raghurajpur Pattachitra",
+      "country": "India",
+      "vitalityCondition": "unknown",
+      "citedSourcesCount": 5,
+      "url": "https://folkroom.org/art-forms/pattachitra-scroll-painting"
+    },
+    {
+      "slug": "chholiya",
+      "title": "Chholiya",
+      "country": "India",
+      "vitalityCondition": "stable",
+      "citedSourcesCount": 6,
+      "url": "https://folkroom.org/art-forms/chholiya"
+    },
+    {
+      "slug": "danza-de-los-viejitos",
+      "title": "Danza de los Viejitos",
+      "country": "Mexico",
+      "vitalityCondition": "thriving",
+      "citedSourcesCount": 6,
+      "url": "https://folkroom.org/art-forms/danza-de-los-viejitos"
+    },
+    {
+      "slug": "biyelgee",
+      "title": "Mongolian Biyelgee",
+      "country": "Mongolia",
+      "vitalityCondition": "critical",
+      "citedSourcesCount": 6,
+      "url": "https://folkroom.org/art-forms/biyelgee"
+    },
+    {
+      "slug": "ca-tru",
+      "title": "Ca trù",
+      "country": "Vietnam",
+      "vitalityCondition": "critical",
+      "citedSourcesCount": 8,
+      "url": "https://folkroom.org/art-forms/ca-tru"
+    },
+    {
+      "slug": "saman",
+      "title": "Saman",
+      "country": "Indonesia",
+      "vitalityCondition": "fading",
+      "citedSourcesCount": 8,
+      "url": "https://folkroom.org/art-forms/saman"
+    },
+    {
+      "slug": "al-sadu-weaving",
+      "title": "Al Sadu Weaving",
+      "country": "Saudi Arabia",
+      "vitalityCondition": "fading",
+      "citedSourcesCount": 9,
+      "url": "https://folkroom.org/art-forms/al-sadu-weaving"
+    },
+    {
+      "slug": "karagoz",
+      "title": "Karagöz Turkish Shadow Play",
+      "country": "Turkey",
+      "vitalityCondition": "fading",
+      "citedSourcesCount": 9,
+      "url": "https://folkroom.org/art-forms/karagoz"
+    },
+    {
+      "slug": "koodiyattam",
+      "title": "Koodiyattam",
+      "country": "India",
+      "vitalityCondition": "fading",
+      "citedSourcesCount": 9,
+      "url": "https://folkroom.org/art-forms/koodiyattam"
+    },
+    {
+      "slug": "kashmir-kani-pashmina",
+      "title": "Kashmiri Kani Pashmina",
+      "country": "India",
+      "vitalityCondition": "fading",
+      "citedSourcesCount": 15,
+      "url": "https://folkroom.org/art-forms/kashmir-kani-pashmina"
+    },
+    {
+      "slug": "opera-dei-pupi",
+      "title": "Opera dei Pupi Sicilian Marionettes",
+      "country": "Italy",
+      "vitalityCondition": "fading",
+      "citedSourcesCount": 15,
+      "url": "https://folkroom.org/art-forms/opera-dei-pupi"
+    },
+    {
+      "slug": "murano-glassblowing",
+      "title": "Venetian Murano Glassmaking",
+      "country": "Italy",
+      "vitalityCondition": "fading",
+      "citedSourcesCount": 17,
+      "url": "https://folkroom.org/art-forms/murano-glassblowing"
+    }
+  ],
+  "coverageByContinent": [
+    {
+      "region": "Asia",
+      "count": 52
+    },
+    {
+      "region": "Americas",
+      "count": 22
+    },
+    {
+      "region": "Europe",
+      "count": 21
+    },
+    {
+      "region": "Middle East",
+      "count": 10
+    },
+    {
+      "region": "Africa",
+      "count": 10
+    },
+    {
+      "region": "Oceania",
+      "count": 5
+    }
+  ],
+  "coverageByDiscipline": [
+    {
+      "discipline": "dance",
+      "count": 44
+    },
+    {
+      "discipline": "music",
+      "count": 24
+    },
+    {
+      "discipline": "craft",
+      "count": 16
+    },
+    {
+      "discipline": "textile",
+      "count": 11
+    },
+    {
+      "discipline": "painting",
+      "count": 11
+    },
+    {
+      "discipline": "food",
+      "count": 8
+    },
+    {
+      "discipline": "oral",
+      "count": 6
+    }
+  ]
+}

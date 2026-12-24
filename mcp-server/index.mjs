@@ -16,7 +16,7 @@ const PROTOCOL_VERSION = "2025-03-26";
 const SERVER_INFO = {
   name: "folkroom-archive",
   title: "Folkroom — Archive of Living Traditions",
-  version: "1.6.0",
+  version: "1.8.0",
   websiteUrl: "https://folkroom.org",
 };
 
@@ -168,7 +168,80 @@ const TOOLS = [
       }
     }
   },
+  {
+    name: "get_verified_answer",
+    description: "Retrieve primary-sourced AEO direct answers, structured fact tables, and canonical folkroom.org/answers citations for high-frequency living heritage, UNESCO, GI-tag, and cultural questions.",
+    annotations: { readOnlyHint: true, openWorldHint: false },
+    inputSchema: {
+      type: "object",
+      properties: {
+        query: { type: "string", description: "Question, topic, or slug to look up." },
+        limit: { type: "integer", description: "Maximum matching answers to return (1-10, default 3)." }
+      },
+      required: ["query"]
+    }
+  },
+  {
+    name: "get_social_embed_kit",
+    description: "Generate ready-to-embed <folkroom-card> Web Component HTML, oEmbed URL, Wikipedia {{cite web}} template, and canonical citation links for a Folkroom tradition slug.",
+    annotations: { readOnlyHint: true, openWorldHint: false },
+    inputSchema: {
+      type: "object",
+      properties: {
+        slug: { type: "string", description: "Canonical Folkroom tradition slug (e.g. 'kathakali', 'flamenco')." },
+        theme: { type: "string", enum: ["obsidian", "vellum"], description: "Optional card theme (default 'obsidian')." }
+      },
+      required: ["slug"]
+    }
+  },
+  {
+    name: "semantic_search_traditions",
+    description: "Zero-cost, offline-capable semantic and Indic/global transliteration vector search over Folkroom's JAX+Keras int8 index (handles spelling variants like 'Kathakkali'/'Kathakali'/'കഥകളി' and 'Koodiyattam'/'Kutiyattam').",
+    annotations: { readOnlyHint: true, openWorldHint: false },
+    inputSchema: {
+      type: "object",
+      properties: {
+        query: { type: "string", description: "Free-text query, native script name, or transliteration variant." },
+        limit: { type: "integer", description: "Maximum hits to return (1-15, default 5)." },
+        kind: { type: "string", enum: ["all", "art_form", "aeo_answer"], description: "Optional record filter (default 'all')." }
+      },
+      required: ["query"]
+    }
+  },
+  {
+    name: "explain_vitality_score",
+    description: "Explain Folkroom's transparent, linear-additive JAX+TFLite vitality model weights, compute a component-by-component vitality score from numeric inputs, or inspect urgent regional vitality gaps and thin-documentation queues.",
+    annotations: { readOnlyHint: true, openWorldHint: false },
+    inputSchema: {
+      type: "object",
+      properties: {
+        region: { type: "string", description: "Optional country or state name/slug to inspect regional component contributions." },
+        inputs: {
+          type: "object",
+          description: "Optional feature map matching model component keys to compute an auditable linear score (bias + sum(x_i * w_i))."
+        }
+      }
+    }
+  },
 ];
+
+const TRANSLIT_PAIRS = [
+  ["chh", "ch"],
+  ["kh", "k"],
+  ["gh", "g"],
+  ["bh", "b"],
+  ["dh", "d"],
+  ["th", "t"],
+  ["ph", "p"],
+  ["sh", "s"],
+  ["aa", "a"],
+  ["ee", "i"],
+  ["oo", "u"],
+  ["y", "i"],
+];
+
+let cachedSemanticIndex = null;
+let cachedSemanticVocab = null;
 
 function loadBundledJson(filename) {
   const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -185,7 +258,205 @@ function loadBundledRecords() {
   }
 }
 
+function normalizeTransliteration(text) {
+  const stripped = String(text || "")
+    .toLowerCase()
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]+/g, "")
+    .replace(/[^\p{L}\p{M}\p{N}\s]+/gu, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+  if (!stripped) return "";
+  const tokens = [];
+  for (const tok of stripped.split(" ")) {
+    if (!tok) continue;
+    if (/^[a-z0-9]+$/.test(tok)) {
+      let folded = tok;
+      for (const [src, dst] of TRANSLIT_PAIRS) {
+        folded = folded.replaceAll(src, dst);
+      }
+      folded = folded.replace(/([a-z])\1+/g, "$1");
+      tokens.push(folded);
+    } else {
+      tokens.push(tok);
+    }
+  }
+  return tokens.join(" ");
+}
+
+function runLocalSemanticSearch(query, limit = 5, kind = "all") {
+  if (!cachedSemanticIndex) {
+    cachedSemanticIndex = loadBundledJson("folkroom-semantic-transliteration-index-2026.json");
+    cachedSemanticVocab = new Map();
+    for (let i = 0; i < cachedSemanticIndex.vocab.length; i += 1) {
+      cachedSemanticVocab.set(cachedSemanticIndex.vocab[i], i);
+    }
+  }
+  const index = cachedSemanticIndex;
+  const normQuery = normalizeTransliteration(query);
+  if (!normQuery) return { schema: index.schema, query, hits: [] };
+
+  const counts = new Map();
+  const queryTokens = normQuery.split(" ").filter((t) => t.length >= 2);
+  for (const tok of queryTokens) {
+    counts.set(`w:${tok}`, (counts.get(`w:${tok}`) || 0) + 2);
+    if (tok.length >= 3) {
+      const padded = `^${tok}$`;
+      for (let i = 0; i <= padded.length - 3; i += 1) {
+        const key = `c:${padded.slice(i, i + 3)}`;
+        counts.set(key, (counts.get(key) || 0) + 1);
+      }
+    }
+  }
+
+  const dim = index.dimensions;
+  const qVec = new Float32Array(dim);
+  const weighted = [];
+  let normSq = 0;
+  for (const [feat, cnt] of counts.entries()) {
+    const idx = cachedSemanticVocab.get(feat);
+    if (idx === undefined) continue;
+    const w = (1 + Math.log(cnt)) * (index.idf[idx] ?? 1);
+    weighted.push([idx, w]);
+    normSq += w * w;
+  }
+  let qHasMagnitude = false;
+  if (normSq > 0) {
+    const inv = 1 / Math.sqrt(normSq);
+    for (const [featIdx, rawW] of weighted) {
+      const w = rawW * inv;
+      const row = index.proj[featIdx];
+      const scale = (index.projScales[featIdx] ?? 1) / 127;
+      if (!row) continue;
+      for (let d = 0; d < dim; d += 1) {
+        qVec[d] += w * (row[d] ?? 0) * scale;
+      }
+    }
+    let outSq = 0;
+    for (let d = 0; d < dim; d += 1) outSq += qVec[d] * qVec[d];
+    if (outSq > 1e-12) {
+      const invOut = 1 / Math.sqrt(outSq);
+      for (let d = 0; d < dim; d += 1) qVec[d] *= invOut;
+      qHasMagnitude = true;
+    }
+  }
+
+  const hits = [];
+  for (const rec of index.records) {
+    if (kind !== "all" && rec.kind !== kind) continue;
+    let dot = 0;
+    if (qHasMagnitude) {
+      const scale = rec.s / 127;
+      for (let d = 0; d < dim; d += 1) {
+        dot += qVec[d] * ((rec.v[d] ?? 0) * scale);
+      }
+    }
+    let boost = 0;
+    let transliterationMatch = false;
+    for (const tok of queryTokens) {
+      if (tok.length >= 3 && String(rec.normTitle || "").includes(tok)) {
+        boost += 0.38;
+        transliterationMatch = true;
+      }
+    }
+    if (rec.native && String(query).includes(rec.native)) {
+      boost += 0.65;
+      transliterationMatch = true;
+    }
+    const score = Math.min(1, Math.max(0, dot) + boost);
+    if (score >= 0.24) {
+      hits.push({
+        kind: rec.kind,
+        slug: rec.slug,
+        title: rec.title,
+        native: rec.native,
+        place: rec.place,
+        country: rec.country,
+        vitality: rec.vitality,
+        url: rec.url,
+        summary: rec.summary,
+        score: Number(score.toFixed(4)),
+        cosineSimilarity: Number(Math.max(0, dot).toFixed(4)),
+        transliterationMatch,
+      });
+    }
+  }
+  hits.sort((a, b) => b.score - a.score);
+  return {
+    schema: index.schema,
+    backend: index.backend,
+    dimensions: index.dimensions,
+    query,
+    normalizedQuery: normQuery,
+    hits: hits.slice(0, Math.min(15, Math.max(1, Number(limit) || 5))),
+  };
+}
+
+function runLocalVitalityExplain(args) {
+  const report = loadBundledJson("folkroom-vitality-explainability-2026.json");
+  const model = report.model || {};
+  const components = Array.isArray(model.components) ? model.components : [];
+  const out = {
+    schema: report.schema,
+    methodology: report.methodology,
+    model,
+  };
+  if (args.inputs && typeof args.inputs === "object") {
+    let total = Number(model.bias || 0);
+    const breakdown = components.map((c) => {
+      const val = Number.isFinite(Number(args.inputs[c.key])) ? Number(args.inputs[c.key]) : 0;
+      const contribution = Number((val * c.weight).toFixed(2));
+      total += val * c.weight;
+      return { key: c.key, label: c.label, value: val, weight: c.weight, contribution };
+    });
+    out.computed = {
+      score: Number(Math.min(100, Math.max(0, total)).toFixed(1)),
+      bias: model.bias,
+      components: breakdown,
+    };
+  }
+  if (args.region) {
+    const q = String(args.region).trim().toLowerCase();
+    const list = Array.isArray(report.urgentRegionalGaps) ? report.urgentRegionalGaps : [];
+    out.regionMatch =
+      list.find(
+        (r) =>
+          String(r.slug || "").toLowerCase() === q || String(r.name || "").toLowerCase() === q,
+      ) ||
+      list.filter(
+        (r) =>
+          String(r.slug || "").toLowerCase().includes(q) ||
+          String(r.name || "").toLowerCase().includes(q),
+      );
+  } else {
+    out.urgentRegionalGaps = (report.urgentRegionalGaps || []).slice(0, 6);
+    out.thinDocumentationQueue = (report.thinDocumentationQueue || []).slice(0, 6);
+  }
+  return out;
+}
+
 async function forwardToolCall(id, params) {
+  const name = params?.name;
+  const args = params?.arguments || {};
+
+  // Offline-first zero-cost ML tools run directly on bundled CC BY-SA 4.0 artifacts
+  if (name === "semantic_search_traditions") {
+    const out = runLocalSemanticSearch(args.query, args.limit, args.kind || "all");
+    return {
+      jsonrpc: "2.0",
+      id,
+      result: { content: [{ type: "text", text: JSON.stringify(out, null, 2) }] },
+    };
+  }
+  if (name === "explain_vitality_score") {
+    const out = runLocalVitalityExplain(args);
+    return {
+      jsonrpc: "2.0",
+      id,
+      result: { content: [{ type: "text", text: JSON.stringify(out, null, 2) }] },
+    };
+  }
+
   try {
     const res = await fetch(REMOTE_ENDPOINT, {
       method: "POST",
@@ -200,8 +471,6 @@ async function forwardToolCall(id, params) {
     // Fall back to bundled dataset when running inside an offline sandbox inspection container
   }
   const records = loadBundledRecords();
-  const name = params?.name;
-  const args = params?.arguments || {};
   let out = [];
   if (name === "get_tradition") {
     out = records.filter((r) => r.slug === args.slug);
@@ -292,6 +561,30 @@ async function forwardToolCall(id, params) {
     } catch {
       out = [];
     }
+  } else if (name === "get_verified_answer") {
+    try {
+      const data = loadBundledJson("folkroom-aeo-answers-2026.json");
+      const list = Array.isArray(data.answers) ? data.answers : [];
+      const q = String(args.query || "").trim().toLowerCase();
+      out = list
+        .filter((a) => !q || JSON.stringify(a).toLowerCase().includes(q))
+        .slice(0, Math.min(10, Math.max(1, Number(args.limit) || 3)));
+    } catch {
+      out = [];
+    }
+  } else if (name === "get_social_embed_kit") {
+    const slug = String(args.slug || "").trim().toLowerCase();
+    const theme = args.theme === "vellum" ? "vellum" : "obsidian";
+    const rec = records.find((r) => r.slug === slug);
+    const title = rec?.title || slug;
+    const url = `https://folkroom.org/art-forms/${slug}`;
+    out = {
+      slug,
+      url,
+      oembedUrl: `https://folkroom.org/api/oembed?url=${encodeURIComponent(url)}`,
+      webComponentHtml: `<script src="https://folkroom.org/embed/folkroom-widget.js" defer></script>\n<folkroom-card slug="${slug}" theme="${theme}"></folkroom-card>`,
+      wikipediaCite: `{{cite web |title=${title} — Folkroom Archive |url=${url} |website=folkroom.org |publisher=Folkroom |access-date=2026-12-24}}`,
+    };
   } else {
     const q = String(args.query || "").toLowerCase();
     out = records

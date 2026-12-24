@@ -30,7 +30,7 @@ AI agents (Claude Desktop, Claude Code, Cursor, Windsurf, VS Code Copilot, OpenA
 - **Official MCP Registry:** `org.folkroom/archive` ([registry.modelcontextprotocol.io](https://registry.modelcontextprotocol.io/v0/servers?search=folkroom))
 - **Claude Code CLI:** `claude mcp add --transport http folkroom https://folkroom.org/api/mcp`
 - **Cursor 1-Click Deep Link:** `cursor://anysphere.cursor-deeplink/mcp/install?name=folkroom&config=eyJ1cmwiOiJodHRwczovL2ZvbGtyb29tLm9yZy9hcGkvbWNwIn0%3D`
-- **12 Live Zero-Auth Tools (`v1.6.0`):** `search_traditions`, `get_tradition`, `list_by_country`, `get_vitality_red_list`, `get_daily_featured`, `compare_traditions`, `get_endangered_scorecard`, `get_heritage_report`, `search_indian_artists`, `lookup_india_gi_tags`, `get_verified_answer`, `get_social_embed_kit`
+- **14 Live Zero-Auth Tools (`v1.8.0`):** `search_traditions`, `get_tradition`, `list_by_country`, `get_vitality_red_list`, `get_daily_featured`, `compare_traditions`, `get_endangered_scorecard`, `get_heritage_report`, `search_indian_artists`, `lookup_india_gi_tags`, `get_verified_answer`, `get_social_embed_kit`, `semantic_search_traditions`, `explain_vitality_score`
 
 ### Connect via Streamable HTTP (Claude Code / Cursor / VS Code)
 
@@ -58,7 +58,7 @@ AI agents (Claude Desktop, Claude Code, Cursor, Windsurf, VS Code Copilot, OpenA
 }
 ```
 
-### Exposed MCP Tools (12)
+### Exposed MCP Tools (14)
 - `search_traditions` — Full-text & geographic search across living folk music, dance-drama, textile, craft, painting, culinary, and oral traditions.
 - `get_tradition` — Retrieve the source-cited dossier, native script, WGS84 coordinates, Wikidata QID, UNESCO status, instruments, materials, and transmission vitality tier for any tradition slug.
 - `list_by_country` — List verified living traditions documented in Folkroom for any ISO alpha-2 country code or country name.
@@ -71,6 +71,8 @@ AI agents (Claude Desktop, Claude Code, Cursor, Windsurf, VS Code Copilot, OpenA
 - `lookup_india_gi_tags` — Look up official DPIIT Geographical Indication (GI) tagged crafts, handlooms, paintings, instruments, and food heritage across 28 Indian states & UTs.
 - `get_verified_answer` — Retrieve primary-sourced AEO direct answers, structured fact tables, and canonical `folkroom.org/answers` citations for high-frequency heritage, UNESCO, GI-tag, and exam queries.
 - `get_social_embed_kit` — Generate ready-to-embed `<folkroom-card>` Web Component HTML, oEmbed URL, Wikipedia `{{cite web}}`, and UTM-tracked social syndication links.
+- `semantic_search_traditions` — Zero-cost, offline-capable semantic and Indic/global transliteration vector search over Folkroom's JAX + Keras 3 int8 index (`Kathakkali`/`Kathakali`/`കഥകളി`, `Koodiyattam`/`Kutiyattam`).
+- `explain_vitality_score` — Inspect Folkroom's transparent linear-additive JAX + TFLite vitality model weights, compute auditable component scores, and query urgent regional documentation gaps.
 
 ### Drop-In Website Web Component SDK (Power Your Site with `folkroom.org`)
 
@@ -107,17 +109,20 @@ You can also run the bundled zero-dependency Node.js `stdio` MCP server locally 
 
 ---
 
-## 3. Direct Open Dataset Downloads (No Login Required)
+## 3. Direct Open Dataset & Open ML Model Downloads (No Login Required)
 
 | File / Endpoint | Format | Description |
 | :--- | :--- | :--- |
+| [`models/folkroom-vitality-scorer.tflite`](./models/folkroom-vitality-scorer.tflite) | TensorFlow Lite (`1.2 KB`) | Zero-cost on-device explainable linear-additive vitality scorer exported via JAX + TensorFlow Lite |
+| [`folkroom-vitality-explainability-2026.json`](./folkroom-vitality-explainability-2026.json) | JSON (UTF-8) | Transparent vitality component weights, per-region contribution audits, and thin-documentation queues |
+| [`folkroom-semantic-transliteration-index-2026.json`](./folkroom-semantic-transliteration-index-2026.json) | JSON (UTF-8, int8) | JAX + Keras 3 quantized semantic & Indic/global transliteration vector index for `$0` offline retrieval |
 | [`folkroom-aeo-answers-2026.json`](./folkroom-aeo-answers-2026.json) | JSON (UTF-8) | Verified Living Heritage Direct-Answer & AEO Q&A Corpus with structured fact tables & embed HTML |
 | [`folkroom-aeo-answers-2026.csv`](./folkroom-aeo-answers-2026.csv) | CSV (UTF-8) | Tabular AEO Q&A dataset for RAG evaluation, educators & cultural journalism |
 | [`folkroom-living-traditions-120.parquet`](./folkroom-living-traditions-120.parquet) | Apache Parquet (Snappy) | Typed columnar archive for DuckDB, Polars, PyArrow, Spark, BigQuery & Hugging Face |
 | [`folkroom-living-traditions-120.csv`](./folkroom-living-traditions-120.csv) | CSV (UTF-8) | 120 flagship traditions across 6 continents with 100% API-verified Wikidata QIDs & WGS84 coords |
 | [`folkroom-living-traditions-120.jsonl`](./folkroom-living-traditions-120.jsonl) | JSON Lines | Streaming / Hugging Face `datasets` ready records |
 | [`folkroom-living-traditions-120.json`](./folkroom-living-traditions-120.json) | JSON | Structured array with nested provenance & 15-language metadata |
-| [`croissant.json`](./croissant.json) | Croissant 1.0 JSON-LD | MLCommons Croissant 1.0 machine-learning dataset descriptor (`v1.2.0`) |
+| [`croissant.json`](./croissant.json) | Croissant 1.0 JSON-LD | MLCommons Croissant 1.0 machine-learning dataset descriptor (`v1.4.0`) |
 | [`wikidata-quickstatements.v1.tsv`](./wikidata-quickstatements.v1.tsv) | TSV | 164 bidirectional Wikidata `P973` ("described at URL") statements |
 | [`docs/WIKIDATA_PROPERTY_PROPOSAL.md`](./docs/WIKIDATA_PROPERTY_PROPOSAL.md) | Markdown | Wikidata External Identifier Property Proposal (`Folkroom tradition ID`) |
 | [`https://folkroom.org/api/v1/export?format=parquet`](https://folkroom.org/api/v1/export?format=parquet) | Live API (Parquet) | Direct Apache Parquet binary download (`CORS: *`) |

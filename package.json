@@ -1,7 +1,7 @@
 {
   "name": "folkroom-mcp-server",
-  "version": "1.6.0",
-  "description": "Zero-auth Model Context Protocol (MCP) server for Folkroom (folkroom.org) — 10 tools for 13,600+ living folk traditions, 1,186 Wikidata-verified Indian artists, 28-state GI tags, comparisons, 2026 Endangered Heritage Scorecards, and UNESCO ICH records.",
+  "version": "1.8.0",
+  "description": "Zero-auth Model Context Protocol (MCP) server for Folkroom (folkroom.org) — 14 tools for 13,600+ living folk traditions, JAX+Keras semantic/transliteration search, explainable JAX+TFLite vitality scoring, 1,186 Wikidata-verified Indian artists, 28-state GI tags, verified AEO answers, 2026 Endangered Heritage Scorecards, and UNESCO ICH records.",
   "type": "module",
   "license": "CC-BY-SA-4.0",
   "author": "Akshay KR Singh <archive@folkroom.org> (https://folkroom.org/founder)",
@@ -23,14 +23,21 @@
     "folklore",
     "open-data",
     "ethnomusicology",
-    "ai-agents"
+    "ai-agents",
+    "tflite",
+    "jax",
+    "explainable-ai"
   ],
   "files": [
     "mcp-server",
+    "models",
     "folkroom-living-traditions-120.json",
     "folkroom-endangered-scorecards-2026.json",
     "folkroom-indian-artists-1186.json",
     "folkroom-india-gi-tags-2026.json",
+    "folkroom-aeo-answers-2026.json",
+    "folkroom-vitality-explainability-2026.json",
+    "folkroom-semantic-transliteration-index-2026.json",
     "README.md",
     "LICENSE"
   ],

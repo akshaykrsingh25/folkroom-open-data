@@ -171,7 +171,22 @@
     },
     {
       "path": "croissant.json",
-      "description": "MLCommons Croissant 1.0 JSON-LD machine-actionable dataset descriptor."
+      "description": "MLCommons Croissant 1.0 JSON-LD machine-actionable dataset descriptor (v1.4.0)."
+    },
+    {
+      "path": "folkroom-vitality-explainability-2026.json",
+      "description": "Transparent linear-additive JAX+TFLite vitality weights, regional component breakdowns, and thin-documentation queues (CC BY-SA 4.0).",
+      "totalBytes": 24957
+    },
+    {
+      "path": "folkroom-semantic-transliteration-index-2026.json",
+      "description": "JAX+Keras 3 int8-quantized semantic & Indic/global transliteration vector index for zero-cost offline retrieval.",
+      "totalBytes": 257730
+    },
+    {
+      "path": "models/folkroom-vitality-scorer.tflite",
+      "description": "1.2 KB open TensorFlow Lite (TFLite) linear-additive vitality scorer exported with zero black-box layers.",
+      "totalBytes": 1176
     }
   ]
 }
