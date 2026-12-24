@@ -3,7 +3,7 @@
     "folkroom": {
       "type": "http",
       "url": "https://folkroom.org/api/mcp",
-      "description": "Zero-auth MCP server for Folkroom — 13,440+ source-cited living cultural traditions, master artists, UNESCO ICH inscriptions, and vitality assessments across 15 languages (CC BY-SA 4.0)."
+      "description": "Zero-auth MCP v1.8.0 server (14 tools) for Folkroom — 13,860+ source-cited living cultural traditions, 45 Verified AEO Answers, master artists, UNESCO ICH inscriptions, GI tags, and vitality assessments across 15 languages (CC BY-SA 4.0)."
     }
   }
 }
